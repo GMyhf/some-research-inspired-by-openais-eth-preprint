@@ -76,7 +76,6 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small Exact Computation at Finite Precision}
-\fancyhead[R]{\small Formal companion}
 \fancyfoot[C]{\thepage}
 \setlength{\headheight}{15pt}
 \setlength{\emergencystretch}{3em}
@@ -115,7 +114,7 @@
 \makeatother
 \subtitle{Algebraic Interfaces and Resource Bounds}
 \author{Chuhang Ding\thanks{AI assistance. Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing.} \\ Peking University}
-\date{CP131}
+\date{November 30, 2026}
 
 \begin{document}
 \frontmatter
@@ -131,8 +130,8 @@
 
 \section{Scope and verification}\label{status-of-this-reconstruction}
 
-This paper integrates the v10, v11, v12 and v16 research on
-finite-precision computation. Its mathematical statements specify the
+This paper studies exact computation with finite-precision algebraic data.
+Its mathematical statements specify the
 input representation, numerical hypotheses and resource model to which
 they apply. The accompanying Lean project and theorem index identify
 the corresponding checked declarations and state the scope of the
@@ -144,7 +143,7 @@ its output is a different object. The paper studies the precise
 circumstances in which these objects can be connected, and the
 counterexamples that prevent their unconditional identification.
 
-The organization is by mathematical dependency rather than by revision.
+The chapters are organized by mathematical dependency.
 The finite-box Newton theorem provides the starting point for exact
 division normal forms. Observable module structure then controls fixed
 two-sided interfaces. Polynomial parameter capacity controls some signed
@@ -219,10 +218,8 @@ complicated local computations unless a separate cost condition is
 stated. Bounds on \(h\) are therefore representation bounds at the
 specified cut.
 
-The formal project uses Lean 4.24.0 and mathlib commit
-\path|f897ebcf72cd16f89ab4577d0c826cd14afaafc7|. The allowed
-foundational axioms are \path|propext|, \path|Classical.choice|, and
-\path|Quot.sound|. Formalization of a conditional theorem retains its
+The accompanying repository provides the Lean toolchain versions, theorem index,
+and axiom audit. Formalization of a conditional theorem retains its
 mathematical hypothesis explicitly; it does not introduce an axiom
 asserting an unverified lower bound.
 
@@ -400,7 +397,7 @@ basis. Public exact division at the output checks and shifts every
 coordinate of the actual extension numerator, then reassembles the
 output in \(A_p\).
 
-\textbf{Corollary (extension-coordinate optimum, v12 P1).} For
+\textbf{Corollary (extension-coordinate optimum).} For
 \(F:B\to A_p\), let \(F_j\) be its \(j\)th coordinate represented by its
 unsigned integer. The least common terminal exponent is
 \[\PaperFitMath[\linewidth]{\max_{j\in J}a_*(F_j),}\] with maximum zero
@@ -615,7 +612,7 @@ limited\_profile and \path|least_active_width.|
 \subsection{Literal digit circuits and atomic counting
 pins}\label{literal-digit-circuits-and-atomic-counting-pins}
 
-\textbf{Corollary (literal digits, v11 E1).} For \(0\le j<p\), one
+\textbf{Corollary (literal digits).} For \(0\le j<p\), one
 common straight-line circuit returns bit \(j\) of an input in \(R_p\) as
 the literal zero or one in \(R_{p-j}\). It performs exactly \(j\)
 successive public halvings. Its word instruction count is at most
@@ -679,7 +676,7 @@ The finite-word proofs are
 \path|verified_correct,| verified\_cost and
 \path|quadraticInstructions_bound.|
 
-\textbf{Corollary (atomic counting, v12 U1 and v16 N2).} Let \(u_i,v_i\)
+\textbf{Corollary (atomic counting).} Let \(u_i,v_i\)
 independently range over the full \(P\)-bit words. For \(j<P\), set
 \(C=\sum_{i=1}^r2^{s_i}u_iv_i\) and \(f=\operatorname{bit}_j C\). If
 \(b=\min_i s_i\le j\), write \(t=j-b\). The exact terminal exponent for
@@ -730,7 +727,7 @@ schoolbook\_bound give the common parameter and cost correspondences.
 \subsection{Control, sections and sharp two-point
 tests}\label{control-sections-and-sharp-two-point-tests}
 
-\textbf{Corollary (realized control prefixes, v12 P2).} At a prefix let
+\textbf{Corollary (realized control prefixes).} At a prefix let
 \(P\) be its set of original inputs, constant on residue classes of raw
 depth \(C\). An operand of radius \(u\) has a polynomial representative
 on the normalized coordinates of each depth-\(u\) cell, agreeing with
@@ -784,7 +781,7 @@ zero and one.
 \path|FinitePrecisionDivisors.proper_promise_counterexample| proves this
 with the actual finite subtraction and shift.
 
-\textbf{Corollary (a prescribed sharp chain, v12 P2).} Given nonnegative
+\textbf{Corollary (a prescribed sharp chain).} Given nonnegative
 integer weights \(s_1,\ldots,s_d\) in execution order, set
 \(a_i=2^{s_i}-1\), \(L=\sum_i s_i\). Starting with \(y\), successively
 replace it by \(\binom{y}{2^{s_i}}\). For every odd \(z\) and \(t\ge0\)
@@ -1861,9 +1858,7 @@ full typed program, shared matrix and uniform growth statements are
 checked by \path|CorrelatedDegree.integral_degree|, \path|common_rank|,
 \path|basis_degree|, \path|phase_degree|, \path|program_polynomial|,
 \path|program_matrix|, \path|column_domains| and \path|rank_logarithm|.
-These are the source N9 claims of \path|nonlinear_theory.md|. Its N9C
-extension is proved next; the particular creation-table optima in its
-N10 are proved in Theorem N13 below.
+The next theorem extends these bounds to bounded observations. Theorem N13 gives the sharp prices for the specified creation table.
 
 \section{Theorem N12. Bounded observations, creation sections and
 guarded
@@ -1972,15 +1967,14 @@ one-phase composition are \path|Guarded.cellwise|,
 \path|Controlled.restrict| transports the actual program to a chosen
 sender subdomain. The original native private grammar embeds by
 \path|native_controlled|, with observation width zero. Together these
-prove source N9C's bounded-observation degree and rank statements,
+prove the bounded-observation degree and rank statements,
 including the specified conditional-phase padding rule.
 
 \section{Theorem N13. Exact prices of the actual P5 creation
 table}\label{theorem-n13.-exact-prices-of-the-actual-p5-creation-table}
 
-This theorem proves source N10 of \path|nonlinear_theory.md| on the
-selected entries of the actual creation-time canonical-representative
-table from Chapter 13. Let \(t\ge1\), \(b\ge0\) and
+This theorem gives exact prices for selected entries of the creation-time
+canonical-representative table in Chapter 13. Let \(t\ge1\), \(b\ge0\) and
 
 \[\PaperFitMath[\linewidth]{q=2^t,\qquad a_0=2^{t+1},\qquad \beta=b+2t,\qquad p_0=b+4t+1.}\]
 
@@ -4251,10 +4245,7 @@ onto the realized trace family supplies a realizing input. \(\square\)
 in \path|AlgebraMultiaffineAdaptive| and
 \path|AlgebraMultiaffinePrimitive|, using the original pointwise shadow,
 correctness and selector. The foundational files are
-\path|AlgebraMultiaffine| and \path|AlgebraMultiaffineDigits|. This
-closes the multiaffine extension of revision 11,
-\path|barrier_nonunits.md|, Section 1, while retaining separate affinity
-in every coordinate.
+\path|AlgebraMultiaffine| and \path|AlgebraMultiaffineDigits|. The extraction retains separate affinity in every coordinate.
 
 \section{Descent on an actual tensor
 tree}\label{descent-on-an-actual-tensor-tree}
@@ -4439,7 +4430,7 @@ Taylor and port construction, are developed in Chapter 20.
 \section{Numerical errors on the actual shared
 trace}\label{numerical-errors-on-the-actual-shared-trace}
 
-\textbf{Theorem T8 (signed absolute precision, v11 §5).} Let \(K\) be a
+\textbf{Theorem T8 (signed absolute precision).} Let \(K\) be a
 field with an additive valuation \(v:K\to\mathbb Z\cup\{\infty\}\). An
 exact register \(x\) and its stored value \(\widehat x\) have accuracy
 \(r\) when \(v(\widehat x-x)\ge r\), where \(r\) may be negative.
@@ -4565,7 +4556,7 @@ the interface.
 \section{Public shifts and the maximum loss on a dependency
 path}\label{public-shifts-and-the-maximum-loss-on-a-dependency-path}
 
-\textbf{Theorem T10 (v11 §5, public shifts).} Fix a shared DAG, a
+\textbf{Theorem T10 (public shifts).} Fix a shared DAG, a
 particular output wire \(o\), and a requested precision \(p\ge 0\).
 Label an edge of an addition, subtraction or multiplication with zero.
 Label the incoming numerator edge of an exact division by \(\pi^a\) with
@@ -5074,7 +5065,7 @@ together with \path|unpack_correct|, \path|dropBit_value|, and
 \section{Uniformity, advice and exact
 counting}\label{uniformity-advice-and-exact-counting}
 
-\textbf{Theorem W4 (v11 M2).} On any pointwise promise, the freely
+\textbf{Theorem W4 (word-circuit equivalence).} On any pointwise promise, the freely
 composable bounded-word families of polynomial description, precision,
 time and input/output length compute exactly the bounded-fan-in
 polynomial-size Boolean circuit families. A polynomial-time constructor
@@ -7210,7 +7201,7 @@ constant.
 \section{Digit boxes and exact
 precision}\label{digit-boxes-and-exact-precision}
 
-\textbf{Theorem F1 (dilated coefficient tests, v10 X4).} Let \(b\ge1\).
+\textbf{Theorem F1 (dilated coefficient tests).} Let \(b\ge1\).
 Two polynomials in \((O/(\pi^p))[X_1,\ldots,X_m]\) that agree at all
 \(x_i=\pi^b a_{u_i}\) with \(0\le u_i\le\alpha_i\) have equal
 \(X^\alpha\) coefficients in \(k\) if
@@ -7376,7 +7367,7 @@ integral factorizations.
 \section{Arbitrary control and one realized formal
 jet}\label{arbitrary-control-and-one-realized-formal-jet}
 
-\textbf{Theorem F4 (bounded traces, v10 BT).} Suppose an input-dependent
+\textbf{Theorem F4 (bounded traces).} Suppose an input-dependent
 computation may select among \(J\) arithmetic traces, each with an
 integral error polynomial \(E_t\). Control may inspect arbitrary input
 information. Fix \(K\ge0\), put \(D_K=\lfloor Jd/q^K\rfloor\), and take
@@ -7445,7 +7436,7 @@ the endpoint of each branch.
 \section{Circuit extraction and low-digit
 control}\label{circuit-extraction-and-low-digit-control}
 
-\textbf{Theorem F5 (shared unit-division traces, v10 X5 and BT).} Put
+\textbf{Theorem F5 (shared unit-division traces).} Put
 \(R_p=O/(\pi^p)\). A trace is an indexed register program with input,
 constant, addition, subtraction, multiplication, and unit-division
 instructions. Division is legal exactly when its divisor is a unit in
@@ -7559,7 +7550,7 @@ trace returned on the zero input and counts its binary operations.
 \section{Fraction-field shadows with unrestricted
 poles}\label{fraction-field-shadows-with-unrestricted-poles}
 
-\textbf{Theorem F6 (v11 A4).} Let \(O\) be a discrete valuation ring
+\textbf{Theorem F6.} Let \(O\) be a discrete valuation ring
 with fraction field \(F\) and uniformizer \(\pi\). Write
 \(E_t=P_t-H\in F[X]\) for the selected polynomial errors. Fix \(b\ge0\),
 \(h\ge1\) and desired order \(d_0\). On each trace with an error
@@ -7642,7 +7633,7 @@ the two consequences over the original discrete valuation ring.
 \subsection{Primitive denominators at the residue
 origin}\label{primitive-denominators-at-the-residue-origin}
 
-\textbf{Theorem F7 (v11 A5).} Let \(O\) be a discrete valuation ring,
+\textbf{Theorem F7.} Let \(O\) be a discrete valuation ring,
 let \(K\) be its fraction field, and let \(k=O/(\pi)\). Keep the digit
 alphabet and mixed test domain of Theorem F4. Let \(H\in O[X]\), with
 \(\bar H\) homogeneous of degree \(d\). For each realized trace \(i\)
@@ -7742,8 +7733,7 @@ in this circuit bound.
 \subsection{Product-table contractions with modular
 promises}\label{product-table-contractions-with-modular-promises}
 
-\textbf{Theorems F8 and F9 (v11 E3 and Late division, numerical
-algorithms).} Let a finite bipartite graph have parts \(L,U\), edge set
+\textbf{Theorems F8 and F9 (numerical algorithms).} Let a finite bipartite graph have parts \(L,U\), edge set
 \(E\), \(m=|E|\), and \(D=|L|+|U|>0\). Assume every vertex has positive
 degree. Each edge carries one of \(q\) labels. Vertex \(v\) supplies a
 full array \(X_v\) indexed by the labels on its actual incident edges.
@@ -7857,8 +7847,7 @@ these statements for the original raw variables.
 \subsection{The dense product promise and the independent-edge
 tensor}\label{the-dense-product-promise-and-the-independent-edge-tensor}
 
-\textbf{Theorem F10 (first visible precision and slot extraction, v11
-E3).} Use the graph of F8, with no isolated vertex. Partition its color
+\textbf{Theorem F10 (first visible precision and slot extraction).} Use the graph of F8, with no isolated vertex. Partition its color
 set into an ordinary alphabet \(A\) and two distinct special colors. For
 each vertex tuple \(\rho\) put
 \[\PaperFitMath[\linewidth]{d_\rho(z)=\prod_{i\sim v}(2+\mathbf1_{z_i=\rho_i}).}\]
@@ -7974,7 +7963,7 @@ restrictions.
 \subsection{Native root probes on binary-port product
 tables}\label{native-root-probes-on-binary-port-product-tables}
 
-\textbf{Theorem F11 (v11 E4, creation-time entries and retained root
+\textbf{Theorem F11 (creation-time entries and retained root
 jets).} Fix a printed root packing, \(\ell=1\), \(L=2^a\) and
 \(\alpha=2L\). Each packet has its actual sets of real row and column
 slots with their injective maps into \([0,L)\). Let \(M\) be the number
@@ -8251,7 +8240,7 @@ reconstruction.
 \subsection{Sparse slot boxes at the exact
 precision}\label{sparse-slot-boxes-at-the-exact-precision}
 
-\textbf{Theorem F14 (v10 SF).} Partition the scalar inputs into \(D\)
+\textbf{Theorem F14.} Partition the scalar inputs into \(D\)
 table slots. Let \(\pi\ne0\) belong to the maximal ideal of an integral
 local ring \(A\), let \(c\in A^\times\) and let \(b\ge1\). Test all
 masks that select at most one coordinate per slot. Give every selected
@@ -8374,7 +8363,7 @@ assignments on its actual scalar coordinates.
 \subsection{Scalar changes for a rational
 program}\label{scalar-changes-for-a-rational-program}
 
-\textbf{Proposition F15 (v10 X3).} Let \(\phi:A\to S\) and
+\textbf{Proposition F15.} Let \(\phi:A\to S\) and
 \(\psi:S\to T\) be unital homomorphisms of commutative rings. At any
 input where a unit-rational straight-line program succeeds over \(S\)
 with output \(y\), changing the coefficients by \(\psi\phi\) sends its
@@ -8429,7 +8418,7 @@ model count of an ordinary pinned CNF, the actual instructions of a
 central NAND program, and an independently checked proof from finite
 permutations to the quantified representation bound. The direct proof
 for nonsmooth shared circuits and the constants below specify the
-version used in Paper VII. The finite-permutation construction gives one
+precise separation proved here. The finite-permutation construction gives one
 proof of existence. A second proof below uses the four explicit modular
 maps on \((\mathbb Z/q\mathbb Z)^2\) from the source manuscript. It
 proves their expansion, prints the actual edge records and the
@@ -12289,8 +12278,8 @@ The proofs use the definitions of factors and layouts in MAIN, lines
 Taylor corrections in lines 1891--2038. The sparse parity construction
 is in lines 2847--3041. The independent literal markers, the comparison
 with a characteristic-zero alternative, and the formal upper-bound
-application appear in v12 AL4--AL6. The finite reconstruction and
-counting arguments below are proved in the current Lean development.
+application are documented in the companion materials. The finite
+reconstruction and counting arguments below are checked in Lean.
 
 \section{16.1. Data and the recovered
 value}\label{data-and-the-recovered-value}
@@ -12485,7 +12474,7 @@ factor evaluations in \(A\) and shared uses of the marked coordinates in
 \path|MainMarkedReuse.original_coordinates| and
 \path|original_overhead|.
 
-For the v10 N2 scalar compiler, let \(A\) and \(R\) now denote the
+For the scalar compiler, let \(A\) and \(R\) now denote the
 actual scalar acquisition and readout circuits of an arbitrary supplied
 implementation, and let \(t\) count its additional jet arithmetic nodes.
 A coordinate read selects a wire. For jets of length \(J\ge1\),
@@ -13898,7 +13887,7 @@ rank as \(\binom rd\), giving
 \[\PaperFitMath[\linewidth]{\binom rd\le\operatorname{rank}_{\mathbb F_2} C
  \le\binom{r+d}{d}-1.}\]
 
-For the Boolean-pin instance of v12 U1, take \(r=2^{j+1}\) and
+For the Boolean-pin instance, take \(r=2^{j+1}\) and
 \(P=j+1\). The exact count of the original pinned width-three CNF is
 \(|x\cap y|\) on any two subsets of the \(r\) coordinates. To compute
 the entire integer on one Boolean machine, reserve
@@ -14266,12 +14255,8 @@ standard Gaussian on \(E\): their characteristic functions agree because
 change-of-variables formula therefore give \(W(L(S))=W(S)\), including
 embeddings into a larger dimension. The isometric-equivalence case gives
 the same identity for a change of coordinates.
-\path|ExternalWidthIsometry| and \path|ExternalWidthEmbedding| have an
-independent five-declaration, five-theorem native audit with no
-nonstandard axiom dependency; the original upstream Gaussian-width
-module has its own 21-declaration, 18-theorem audit. The
-product-Gaussian identification is now checked on the original models as
-well. The pushforward of the product of the \(|E|\) scalar standard
+The isometry and embedding statements are formally checked. The
+product-Gaussian identification is checked for the original models. The pushforward of the product of the \(|E|\) scalar standard
 Gaussian laws under the coordinate-to-Euclidean map is exactly the
 standard Gaussian in the Euclidean chart. Substituting the verified
 support identity into the defining integral gives
@@ -14282,14 +14267,9 @@ positive and is at most \(2\sqrt{\pi\log(2|E|)}\).
 \path|ExternalGaussianWidth.original_gaussian_map|,
 \path|original_meanWidth_eq_premium|, \path|original_meanWidth_pos| and
 \path|original_meanWidth_upper| verify these statements using the
-original normalization. The historical native reconstruction covered six
-model and application modules, audited all 100 declarations and 84
-theorems, and rechecked 18,986 upstream source and object files; it
-found no nonstandard axiom dependency. These scoped checks identify the
-numerical width used by the paper. They are separate from the main Lean
-4.24.0 project replay and do not verify the published full-Hilbert
-existence theorem in that kernel. The main transfer uses the explicit
-mathematical input in Chapter 19.
+original normalization. The scope of these checks is the numerical
+width used here, not the published full-Hilbert existence theorem.
+The main transfer uses the explicit mathematical input in Chapter 19.
 
 \chapter{A tight interface separation and local weighted
 tables}\label{a-tight-interface-separation-and-local-weighted-tables}
@@ -14592,7 +14572,7 @@ merely from the number of arithmetic gates.
 \section{Adaptive calls on the original input
 scale}\label{adaptive-calls-on-the-original-input-scale}
 
-\textbf{Theorem L6 (actual call composition, v16 R1).} Fix the
+\textbf{Theorem L6 (actual call composition).} Fix the
 elementary transition relation of a machine and one finite adaptive
 interaction. At a local instruction, charge its actual elementary
 transition. At a query \(q\), require a certified finite execution from
@@ -14638,7 +14618,7 @@ promised actual numerical interface and its own time bound.
 \section{Polynomial changes of the input
 length}\label{polynomial-changes-of-the-input-length}
 
-\textbf{Theorem L7 (exact stability of a fixed exponent, v16 R3).} Let
+\textbf{Theorem L7 (exact stability of a fixed exponent).} Let
 \(f:[1,\infty)\to[0,\infty)\) be nondecreasing. The following conditions
 are equivalent:
 
@@ -14683,7 +14663,7 @@ optimal.
 \section{Recursive evaluation and the cost of its actual
 descendants}\label{recursive-evaluation-and-the-cost-of-its-actual-descendants}
 
-\textbf{Theorem L8 (path budget, v16 R5).} Consider a finite execution
+\textbf{Theorem L8 (path budget).} Consider a finite execution
 tree. A vertex \(v\) uses \(l_v\le2^{a_v}\) local elementary operations
 and makes \(m_v\le2^{b_v}\) actual recursive calls. Define the total
 work by adding the local work and the work of all those calls. Put
@@ -14712,7 +14692,7 @@ requires a changed implementation or a smaller proved call budget.
 \section{Transferring logarithmic savings without changing the length
 parameter}\label{transferring-logarithmic-savings-without-changing-the-length-parameter}
 
-\textbf{Theorem L9 (the three displayed budgets, v16 R4).} Let \(b\) be
+\textbf{Theorem L9 (the three displayed budgets).} Let \(b\) be
 any fixed nonnegative integer and let \(v(N)\) be a natural-valued size
 function, eventually at most \(N^k\) for a fixed \(k\). Set
 \[\PaperFitMath[\linewidth]{e_b(v)=\frac{v\,|\log\log v|^b}{\sqrt{\log v}}.}\]
@@ -14815,7 +14795,7 @@ that interface.
 \section{Compiler budgets on a fixed ordinary
 machine}\label{compiler-budgets-on-a-fixed-ordinary-machine}
 
-\textbf{Theorem L11 (conditional compiler transfer, v16 R1/R2).} Let a
+\textbf{Theorem L11 (conditional compiler transfer).} Let a
 fixed ordinary decider execute a finite adaptive call plan on each
 original input \(x\). Every local transition is a transition of that
 machine; every solver call supplies a genuine execution from its call
@@ -14972,8 +14952,7 @@ internal wire assignments. A bound at the common output placement
 therefore applies even when individual constructions use different
 auxiliary sites.
 
-The finite Euclidean theorem is an external input of revision 10. At its
-specified upstream commit, \path|OAI.Hierarchy.prime_flats| supplies
+The finite Euclidean theorem is an external input. In the cited source, \path|OAI.Hierarchy.prime_flats| supplies
 unbounded prime-field flats and
 \path|UnboundedPrimeFieldFlats.all_dimensions| passes to all fields and
 dimensions. \path|homogeneousFlat_of_flat| gives a coherent flat with
@@ -15271,7 +15250,7 @@ quotient rings.
 ports}\label{regular-rational-marking-ports}
 
 The local table theorem in Chapter 18 obtains literal marks by explicit
-enumeration. This chapter proves the other part of v12 AL3: a finite
+enumeration. This chapter gives a finite
 test for a rational marking interface, followed by a costed compiler for
 its initial homogeneous component. The construction retains shared
 registers both inside the ports and in the subsequent arithmetic
@@ -15555,8 +15534,8 @@ characteristic-two residue field.
 \chapter{Exact graph polynomials as bounded-occurrence CNF
 counts}\label{exact-graph-polynomials-as-bounded-occurrence-cnf-counts}
 
-This chapter supplies the concrete sparse encodings used by v10 G3 and
-v11 M3. The construction starts with a Boolean adjacency matrix,
+This chapter gives concrete sparse encodings for the arithmetic lower-bound
+and extraction arguments. The construction starts with a Boolean adjacency matrix,
 generates the actual incident-edge lists, verifies selections and
 nonwrapping clocks, and then applies truth-table and occurrence
 encodings. Every equality holds over an arbitrary commutative semiring.
@@ -16366,8 +16345,6 @@ in \path|AlgebraParameterHeight.lean|,
 \path|AlgebraMinorSelection.lean|, \path|AlgebraCofactor.lean|, and
 \path|AlgebraMinorHeight.lean|.
 
-The original statements and frozen-precision qualification are in
-\path|research_v10/theory/native_transfer.md|, N7, equations (6)--(7).
 For the classical algebraic and determinant results, see David Hilbert,
 ``Ueber die vollen Invariantensysteme,'' \emph{Mathematische Annalen}
 \textbf{42} (1893), 313--373, and Jacques Hadamard, ``Résolution d'une
@@ -19166,12 +19143,10 @@ design need not contain this particular address. The formal statements
 are \path|Paper7.NativeTail.mesh_derivative|, \path|prefactor|,
 \path|reciprocal_tail|, and \path|crossing| in
 \path|AlgebraFiniteTail.lean|. The primary expressions are in
-\path|research_work/sources/quantitative-contraction.tex|, equations
-labeled \path|eq:tensor-cauchy| and \path|eq:tensor-mode-expansion|, and
-\path|research_v10/theory/native_transfer.md|, N5.
+Appendix D of the analyzed preprint, equations
+labeled \path|eq:tensor-cauchy| and \path|eq:tensor-mode-expansion|.
 
-\subsection{25.1.1. The two conditional tests in
-N5}\label{the-two-conditional-tests-in-n5}
+\subsection{25.1.1. Two conditional tests}\label{the-two-conditional-tests-in-n5}
 
 The following tests concern a different or simplified implementation of
 the coefficientwise lift. They do not assert that the unsummed Hermite
@@ -19282,9 +19257,9 @@ different algorithm that evaluates a selected leaf symbolically or
 short-circuits it. The lower bounds are
 \path|Paper7.NativeVisits.main_ceiling|, \path|direct_leaf|, and
 \path|exponent_bound| in \path|AlgebraNativeVisits.lean|. The source
-instructions are \path|research_work/sources/main_full_version.tex|,
+instructions are the analyzed preprint's MAIN construction,
 lines 1964--1997, and
-\path|research_work/sources/quantitative-contraction.tex|, lines
+Appendix D of the analyzed preprint, lines
 487--529 and 560--590.
 
 \subsection{25.2.1. Coefficients at the same root
@@ -19541,9 +19516,8 @@ files are \path|AlgebraExactTile|, \path|AlgebraPacketTiles|,
 \path|AlgebraGroupDeformation|, \path|AlgebraChildPackets|,
 \path|AlgebraPacketDeformation|, \path|AlgebraNativeNetwork|,
 \path|AlgebraNativeChild|, \path|AlgebraNativeSizes|,
-\path|AlgebraTaperedMesh| and \path|AlgebraTaperedOrigin|. The source is
-\path|research_v10/theory/native_transfer.md|, N3, and
-\path|research_work/sources/quantitative-contraction.tex|, sections on
+\path|AlgebraTaperedMesh| and \path|AlgebraTaperedOrigin|. For the original construction, see Appendix D of the analyzed preprint,
+in the sections on
 the deformation, Hermite recovery and child construction.
 
 \subsection{25.3.1. Generated depth-first scan of the original mode
@@ -24108,8 +24082,8 @@ actual renumbering and multiplicity preservation.
 \chapter{27. Canonical representatives and the Hamiltonian extraction
 obstruction}\label{canonical-representatives-and-the-hamiltonian-extraction-obstruction}
 
-This chapter reconstructs the Boolean and larger-grid constructions in
-v10 X2 and v11 E2. The input is an ordinary scalar arithmetic circuit.
+This chapter treats Boolean and larger-grid constructions. The input
+is an ordinary scalar arithmetic circuit.
 Independent arc weights are circuit inputs. The conclusions distinguish
 an unconditional reduction to the Hamiltonian-cycle polynomial from a
 conditional lower bound obtained by supplying a Hamiltonian lower-bound
@@ -24759,7 +24733,7 @@ specified size family.
 \chapter{28. A concrete universal verifier and its independent-pair
 polynomial}\label{a-concrete-universal-verifier-and-its-independent-pair-polynomial}
 
-This chapter reconstructs v11 M4. It gives a single explicit family
+This chapter gives a single explicit family
 whose fixed Boolean inputs have zero or one accepting extension, while
 its formal independent-pair polynomial contains the corresponding
 polynomial of every polynomial-size Boolean verifier by an actual
@@ -32586,7 +32560,7 @@ source family and one verified input-length convention.
 \subsection{31.51a Hard pins on the original sparse-clause
 graph}\label{a-hard-pins-on-the-original-sparse-clause-graph}
 
-For Proposition 3 of \path|native_barrier.md|, let the input contain
+For the hard-pin construction, let the input contain
 \(w\) primary-bit records, \(g\) noninput records in topological order
 and one output designation. Write \(S=w+g+1\). A binary record
 \(y=f(a,b)\) contributes one clause for each forbidden local triple.
