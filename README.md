@@ -96,7 +96,9 @@ This paper studies what finite-precision interfaces can compute and what their a
 
 For each fixed clause width, an ordinary file-tape machine computes the exact model count from canonical CNF bytes and uses polynomial visited-tape space. The time bound is a polynomial factor times $2^{O(n/\sqrt{\log n})}$ at fixed clause density and $2^{O(n\log\log n/\sqrt{\log n})}$ at arbitrary density. The general theorem uses the same machine for both regimes; the machine is chosen before the density constant.
 
-[Paper (PDF)](eth-sharp-upper-bounds/paper.pdf) · [LaTeX](eth-sharp-upper-bounds/paper.tex) · [Lean theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) · [Targeted replay](eth-sharp-upper-bounds/AUDIT/FINAL_FRESH/receipt.json)
+[Paper (PDF)](eth-sharp-upper-bounds/paper.pdf) · [LaTeX](eth-sharp-upper-bounds/paper.tex) · [Lean theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) · [Standalone Lean sources and replay instructions](eth-sharp-upper-bounds/rebuild/README.md)
+
+A clean project replay on Lean 4.24.0 with pinned Mathlib built all 4,063 source modules. Both main theorems passed the standard-axiom check. [Replay receipt](eth-sharp-upper-bounds/rebuild/receipt.json) · [Axiom log](eth-sharp-upper-bounds/rebuild/axioms.log)
 
 ## Sharp sample bounds for sparse interpolation on prescribed arithmetic progressions
 
