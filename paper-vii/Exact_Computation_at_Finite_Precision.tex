@@ -28362,9 +28362,20 @@ answers on the actual unmarked diagonal child and complete probe, and
 count, the core group has exactly \(M/128-2h_1\) ordinary filler
 columns. The exterior contributes \(63M/128\) additional factors of
 three. \path|PermissionDiagonalCensus.three_count/all_other| proves
-these prices from the physical columns. The header-generation cost from
-the original signed formula is part of the remaining forward
-construction.
+these prices from the physical columns.
+
+Clone occurrences in input clause order, with literal order within each
+clause. For each fixed \((\mathrm{rank},p,H,dt,\mathrm{full})\),
+\path|HistogramNativeCompose.compact_chronological_count| gives an ordinary
+machine that takes the original signed CNF and writes the exact \(n+1\)-bit
+count in one run, including header generation, actual evaluation and
+Lucas readout. For an input of bit length \(N\), its time is at most
+\(C(N+1)^e\operatorname{Rate.gain}(K,\max(1,E),\Delta)\), with polynomial
+space. Here \(E\) is the compact graph's edge count and \(\Delta\) is its
+incidence degree with a floor of one. A separate machine,
+\path|HistogramNativeCompose.compact_chronological_packet|, writes the
+complete \(p_t\)-bit child or probe word selected by \(\mathrm{full}\) with
+the same form of bounds. The word uses this chronological numbering.
 
 \section{30.15. Which divisions an actual receiver must
 use}\label{which-divisions-an-actual-receiver-must-use}

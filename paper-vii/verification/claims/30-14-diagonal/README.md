@@ -23,4 +23,4 @@ Also include any pinned dependency package paths required by these objects (for 
 
 This clean replay does not recompile previously pinned external or CP131 dependencies.
 
-The §30.14 Lean endpoint checks exact counting for the chronological literal numbering, via the actual child or complete probe and the Lucas decoder. Its same-run clock uses direct enumeration and includes a factor `2^E + 1`, where `E` is the query graph's edge count. It does not certify the original fast recursive clock for this exact query.
+The direct execution verified in this directory includes the `2^E + 1` enumeration factor for a compact graph with `E` edges. The [recursive chronological execution](../30-14-chronological-execution/README.md) proves the degree-sensitive bound for the same chronological child or probe word and for the decoded exact count.
