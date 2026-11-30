@@ -22,7 +22,7 @@ python check_all.py --logs ./finite-replay
 
 The first script runs `lake build`, enumerates the public theorem declarations, and executes `#print axioms` for those declarations and the [named checks](named-declarations.txt). The recorded run includes the [build log](verification/build.txt), [axiom output](verification/axioms.txt) and [source hashes](verification/source-sha256.txt). The scripts in [tests](tests) run additional finite examples, including examples from the research leading to this paper.
 
-The finite checker verifies [the release manifest](SOURCE_MANIFEST.json) before and after its run. Its optional `--upstream-sources DIR` compares a directory of upstream TeX files with the four [reference hashes](upstream.json) and writes its report under `--logs`. [Recorded finite checks](verification/finite/result.txt)
+The finite checker runs all five scripts in [tests](tests) and verifies [the current source manifest](SOURCE_MANIFEST.json) before and after the run. Its optional `--upstream-sources DIR` compares a directory of upstream TeX files with the four [reference hashes](upstream.json) and writes its report under `--logs`. [Historical finite-check record](verification/finite/result.txt)
 
 ## Research status and attribution
 

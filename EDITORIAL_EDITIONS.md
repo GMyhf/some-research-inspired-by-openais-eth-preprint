@@ -5,7 +5,7 @@ These editions clarify the exposition without replacing the published manuscript
 | Paper | Editorial edition | Pages | Changes |
 | --- | --- | ---: | --- |
 | Boolean-cube reconstruction | [PDF](boolean-cube/paper/editorial/paper.pdf) · [LaTeX](boolean-cube/paper/editorial/paper.tex) | 12 | Makes the fixed measurement row space and the zero-error case explicit. |
-| Node-dependent reconstruction | [PDF](node-dependent-reconstruction/paper/editorial/paper_polynomial_recovery.pdf) · [LaTeX](node-dependent-reconstruction/paper/editorial/paper_polynomial_recovery.tex) | 8 | Adds a proof roadmap and separates visit counts from bit complexity. |
+| Node-dependent reconstruction | [PDF](node-dependent-reconstruction/paper/editorial/paper_polynomial_recovery.pdf) · [LaTeX](node-dependent-reconstruction/paper/editorial/paper_polynomial_recovery.tex) | 9 | Adds a proof roadmap and separates visit counts from bit complexity. |
 | Ternary local recovery | [PDF](ternary-local-recovery/paper/editorial/paper_ternary_codes.pdf) · [LaTeX](ternary-local-recovery/paper/editorial/paper_ternary_codes.tex) | 7 | Makes the fixed-output lower-bound argument explicit. |
 | Root-separation barrier | [PDF](root-separation/paper/editorial/root_separation.pdf) · [LaTeX](root-separation/paper/editorial/root_separation.tex) | 21 | Separates the representation lower bound from the charged execution in Appendix C. |
 | Rank-budget barriers | [PDF](rank-budget-barriers/paper/editorial/rank_budget_barriers.pdf) · [LaTeX](rank-budget-barriers/paper/editorial/rank_budget_barriers.tex) | 45 | Clarifies the formalization scope and the preprocessing boundary of the Section 8 scan; theorem numbering differs from the verification edition. |

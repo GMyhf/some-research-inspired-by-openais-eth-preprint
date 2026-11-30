@@ -2983,10 +2983,11 @@ The accompanying source index gives the module and declaration for each of the f
 \subsection{A witness in the window read by direct MAIN}
 For the bounded-occurrence direct input in display (M.7), write \(n\) for
 the variable count, \(Q\) for the number of nodes and \(R\) for the
-printed interpolation width. The direct polynomial has degree \(3n-2\)
-on the family under consideration. The source allocates the nominal cap
-\(3n\). At cap \(d\) the orders kept at each node are \(0\le j<J(d)\),
-where \(J(d)=\lfloor dR/Q\rfloor+1\).
+printed interpolation width. The sum of the actual factor arities
+gives the total input-degree bound \(3n-2\). The source uses the nominal
+cap \(3n\). An input-degree cap \(d\) bounds the substituted degree by
+\(dR\), retaining orders \(0\le j<J(d)\) at each node, where
+\(J(d)=\lfloor dR/Q\rfloor+1\).
 
 \textbf{Window lemma.} Each high-rank coefficient witness for cap \(d\)
 is a witness for every cap \(d'\ge d\) of the same recipe, with the same

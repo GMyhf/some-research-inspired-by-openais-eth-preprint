@@ -40,11 +40,11 @@
     {
       "paper": "rank-budget-barriers/paper/editorial/rank_budget_barriers",
       "pages": 45,
-      "sha256": "09c93332a55388d11f583a17507fa73afa5600620c7ab87b4c8a855e8ecc5feb",
-      "tex_sha256": "c3bdb6c5f9741d1c5f495b43b971b14e2f8ee835a0edad908e665a6d462bc69f",
-      "compiler": "XeLaTeX/XDVIPDFMX",
+      "sha256": "9b879b0ad6c7b1850ade8074acce0e1daf8fc6ec78eaee38134f07b2ebdeb450",
+      "tex_sha256": "89e46fa9d34844b84bb7325995ea0b6e071e379cc7b7c01e2450dafd085237a0",
+      "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source; reader-facing verification wording"
+      "flags": "cached TeX bundle; revised input-degree bound in §18.1; only page 43 text changed"
     },
     {
       "paper": "checked-retained-execution/paper/Paper6_Reading",
@@ -59,14 +59,15 @@
     {
       "paper": "sparse-interpolation/paper/editorial/Grenet",
       "pages": 7,
-      "sha256": "6c9b9e874c686cbfd137bf7e4633c3052367aba608c011898e7c640f000d72dd",
-      "tex_sha256": "c4bb6d6e8bed7ff4aee8945ebee4bc9fa1f87fb7d483672a813e03d1bab759ad",
+      "sha256": "841761c10c39ab0be55f98272981ea6c4160f15688ff437844f81a917ff04b0c",
+      "tex_sha256": "6d2f210d5b8bbef8396d2c516680fedeb1e54cf87edfb8923729f89995cdf58f",
       "compiler": "Tectonic XeTeX/XDVIPDFMX",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source"
+      "flags": "Section 4 forced-factor degree proof for either parity majority"
     }
   ],
-  "lean": "Published Lean sources and replay evidence were not modified or recompiled.",
+  "lean": "The original editorial build reused published proofs. The subsequent corrections checked P5DirectSourceWindow and GrenetEditorial.forced_degree_budget using Lean 4.24.0.",
   "notes": "Compilation detects TeX/reference errors; it is not a new mathematical or Lean audit.",
-  "display_revision_parent": "ffc507f96080f5f110d995c233130f38444fa90a"
+  "display_revision_parent": "ffc507f96080f5f110d995c233130f38444fa90a",
+  "correction_parent": "41fd3594a14f8231fb3355b4c5a288ceef883928"
 }

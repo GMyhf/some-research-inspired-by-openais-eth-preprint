@@ -20,7 +20,8 @@
 | §3.1 归一化常数项 | 在零处降阶乘变为首一三角基，$N_E(0)=1$ | `SharpDifference.localRowMatrix_det_atZero`、`normalized_atZero`、`GrenetResidue.normalized_at_zero`。 |
 | §3.2 对称行及重数 | 对称配对造成奇偶列限制和秩亏；每个中心精确保证所写的因子整除下界，各中心因子可合乘 | `SharpFactor.opposite_powers_rank_deficiency`、`pow_X_sub_C_dvd_det_of_rank`、`halfSample_factor`、`GrenetResidue.factor_dvd_normalized`、`all_factors_dvd`。归一化中分母与该因子互素。 |
 | §3.2 配对计数 | 奇中心阶梯与偶中心阶梯，亏数和分别为 $m^2$、$m(m-1)$，极端空区间允许 | `HalfBlockCount.pairs_as_interval`、`first_odd`、`second_odd`、`first_even`、`second_even`、`odd_multiplicity`、`even_multiplicity`。 |
-| §3.3 最小代表、度数饱和与奇偶交换 | 对应指数代表的次数预算，代表变成完整因子积，平移 1 不改约化 | `GrenetResidue.representative_injective`、`representative_sum`、`representative_factor_exact`、`normalized_shift_one_residue`、`normalized_residue`。 |
+| §3.3 代表、度数饱和与奇偶交换 | 偶数指数占多数时，所选代表的归一化行列式等于完整因子积。平移 1 给出奇数指数占多数时具有所需模 2 约化的代表 | `GrenetResidue.representative_injective`、`representative_sum`、`representative_factor_exact`、`normalized_shift_one_residue`、`normalized_residue`。 |
+| §4 两种奇偶分布的次数下界 | 归一化行列式在零点为 1，全部强制因子之积整除它。因此 $D_0\ge\deg N_E\ge m^2+m(m-1)\ge m^2$ | [GrenetEditorial.forced_degree_budget](verification/EditorialDegree.lean) 使用 `allFactorsQ_dvd`、`allFactorsQ_natDegree`、`lift_normalized_eval_zero` 和 `natDegree_lift_normalized_bound`。 |
 | §3.3 局部环奇因子和剩余商 | $N=F A$，奇因子首项系数为单位，$\bar A=1$，中心乘积的多余尾项指数为零 | `oddFactors_unit_leadingCoeff`、`normalized_odd_dvd`、`normalized_odd_part`、`multiplicity_zero_of_large`。 |
 | §4 反射、多项式恒等式 | 不仅在非零 $Z$ 上成立。实际偶半块是归一化倒数；余式用真实 $d=\sum e_i-\binom{2t}{2}-m^2$ | `GrenetPaper.reflect_source_det` 和 `evenPolynomialMatrix_factor` 对应实际符号矩阵及显式乘积。度数和首一性来自 `GrenetRankArendt.normalized_residual_budget`、`GrenetRankAlgebra.reflect_monic_degree`。 |
 | §4 两个余式互素及显式异常 | 约化为 $Z^d$、$(Z+1)^d$，首一公因子下沉，两半块共同零点只能落在显式奇中心或其平移处 | `GrenetRankArendt.normalized_residual_reductions`、`GrenetRankAlgebra.isCoprime_reflect_shift`、`GrenetPaper.even_and_odd_common_root`。 |

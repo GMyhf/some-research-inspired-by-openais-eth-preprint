@@ -218,10 +218,11 @@ in $\Fp_2[U]$.
 \section{Full rank and sharpness}\label{sec:full}
 Let $D_0=\sum_\ell e_\ell-K$. The unnormalized half-block determinant
 has degree at most $\sum_\ell e_\ell$, so division by $(2U)^K V(E)$
-gives $\deg N_E\le D_0$. Choosing the smallest exponents of each
-parity minimizes the sum, with the odd-majority case obtained by
-shifting the even-majority representative by $1$. Thus
-$D_0\ge 2m^2-m\ge m^2$. Reversing the normalized polynomial gives
+gives $\deg N_E\le D_0$. By \eqref{eq:forced}, the product of the
+forced factors divides $N_E$ over $\Q$. The odd and even factors
+contribute degrees $m^2$ and $m(m-1)$, respectively. Since $N_E(0)=1$,
+it follows that $D_0\ge\deg N_E\ge 2m^2-m\ge m^2$ for either parity
+majority. Reversing the normalized polynomial gives
 \[
  B_E(Z)=\frac{\det[(Z+2j)^{e_\ell}]_{j,\ell}}{2^K V(E)}
        = Z^{D_0}N_E(1/Z).
