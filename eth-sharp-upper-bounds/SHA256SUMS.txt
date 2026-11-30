@@ -920,5 +920,5 @@ a1f8abbfe7cdcce8cb31cdd78cf5a8ac11d24349cf6f6bd116c11c34dd7d750f  ./T2/SOURCE_OV
 6443cb9811dd30994d1eb97d2429fb10365ef929b241a88e57aeaed02cdbcfbe  ./T2/SOURCE_OVERLAY/checked-sources/WireRate.lean
 c2507f2d013499f76b66e7aa022b238677d6a097e2190f772074d70eb67ab568  ./T2/SOURCE_OVERLAY/source-overlay-report.json
 adca5ab4cf0f090bd0e2673eb00c2dad2f7559bebca8c7d86e1ad81d36c8be69  ./THEOREM_CROSSWALK.md
-dbd58b809b3e65f1346cd470f3a80b7220bdb5a9aa73fd19519a47c1de916f7c  ./paper.pdf
-bbda86ad5428ed9e89c98e282746099eccc3c6856636f2e11ae94772c29d8a20  ./paper.tex
+f9632fd352df7f4aafc7f12cf22f2188236188a75350865d4e5c4cef4692613d  ./paper.pdf
+52bcdccfbb2d3fe93b027ff072cde383e00522946f7b7dde2b735def6d8dff52  ./paper.tex

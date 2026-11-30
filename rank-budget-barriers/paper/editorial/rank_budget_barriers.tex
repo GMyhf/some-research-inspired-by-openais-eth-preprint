@@ -103,7 +103,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small Rank-Budget Barriers for Interpolation Algorithms}
-\fancyhead[R]{\small Research draft}
+\fancyhead[R]{}
 \fancyfoot[C]{\thepage}
 \setlength{\headheight}{14pt}
 \renewcommand{\headrulewidth}{0.3pt}
@@ -293,7 +293,7 @@ class.
 
 \subsection{Provenance and review}\label{provenance-and-review}
 
-Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing. A separate source replay and a joint kernel audit accompany this edition. The final section names the Lean declarations for the direct MAIN window and the Appendix D layout quantifier.
+Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing. A separate source replay and a joint kernel audit accompany this paper. The verification discussion names the Lean declarations for the direct MAIN window and the Appendix D layout quantifier.
 
 \section{Hermite transport, precision and matrix
 degree}\label{hermite-transport-precision-and-matrix-degree}
@@ -360,7 +360,7 @@ identical scalar entrance matrices \(U_c\) reused across coefficients
 combine to one \(H_c\otimes U_c\), with \(H_c=\sum_{tj}u_{tj,c}G_{tj}\)
 for fixed coefficients \(u_{tj,c}\). This gives
 \(bN\le\sum_c\operatorname{rank}H_c\operatorname{rank}U_c\). Counting a
-reused entrance several times is unnecessary in this version. For a
+reused entrance several times is unnecessary in this bound. For a
 rank-\(r\) residue anchor, restricting to an invertible \(r\)-minor
 gives \(br\) on the left. The same restriction works for rectangular
 matrices.
@@ -491,7 +491,7 @@ modes}\label{sharpness-and-failure-modes}
 \item
   A globally singular matrix with a zero column may have positive
   deficiency at every node without any determinant degree available to
-  spend. The normal-rank version is the proper correction. An anchor of
+  spend. The normal-rank bound accounts for this case. An anchor of
   residue rank zero can also hide a nonzero constant matrix, for
   instance \(\pi I_N\pmod\pi\).
 \item
@@ -742,7 +742,7 @@ the positive clause \(x_v\lor x_w\). For the bounded-occurrence main
 algorithm, make four copies of each variable, assign its one pin and
 three edge occurrences to different copies, and join the four copies in
 a directed cycle of implications. This is exactly the copy gadget in the
-frozen main TeX, lines 1465--1485. Each cycle has precisely the two
+OpenAI main TeX, lines 1465--1485. Each cycle has precisely the two
 constant assignments. All its copies therefore receive the pinned value,
 and the final count is
 
@@ -762,7 +762,7 @@ Appendix D clause-network branch, whose equality stars have three
 external ports each and no internal edge. Subdivision gives \(M_D=24N\)
 wires and \(s_D=n+m=21N/2\). The original uncloned formulas give the
 smaller \(M_D=10N\) instance of that branch.
-\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex\#L553-L594}{Frozen
+\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex\#L553-L594}{OpenAI
 main TeX} ·
 \href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex\#L1465-L1485}{Copy
 gadget} ·
@@ -1486,7 +1486,7 @@ variable batch version counts \(\sum_e W_ec_e\) over actual paid events
 of cost \(c_e\), with \(W_e\) a per-unit delivery rate and requires
 coverage by their returned values. Distinct outputs of a batch or cached
 vector must be accounted for under that interface.
-\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/main/rank-budget-barriers}{Source and runtime ledger} ·
+\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/main/rank-budget-barriers}{Source and runtime accounting} ·
 \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/main/rank-budget-barriers}{Concrete escapes on these
 CNFs}
 
@@ -1791,7 +1791,7 @@ local coordinates \(T=t+\alpha z\). The target coordinate is
 uniformizer 2, with the field of fractions used for the interpolation
 maps. The original source establishes the arithmetic, grid, degree,
 integral disks, and single-value reconstruction.
-\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex\#L173-L323}{Frozen
+\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex\#L173-L323}{OpenAI Appendix D
 contraction, lines 173--323}
 
 Choose \textbf{an arbitrary integer \(0\le q_t\le k_i\) at every native
@@ -2782,7 +2782,7 @@ inspected}\label{primary-references-inspected}
   Robbins, uniform Stirling bounds:
   \url{https://www.jstor.org/stable/2308012}
 \item
-  OpenAI frozen manuscript:
+  OpenAI manuscript (October 25, 2026):
   \url{https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026}
 \item
   OpenAI formalization scope:
@@ -2790,7 +2790,7 @@ inspected}\label{primary-references-inspected}
 \end{itemize}
 
 \section{Formal verification and reproduction}\label{formal-verification-and-statement-coverage}
-The Lean source index and tooling accompany the paper. The frozen replay counts and axiom audit are recorded in Appendix~\ref{app:frozen-replay-audit} and refer to the archived verification bundle. External expander existence and the source evaluator's published bit-time upper bound enter as cited mathematical results. Sections 11 and \ref{sec:window-and-layout} give the literal visit bound under the stated layout hypotheses.
+The Lean source index and tooling accompany the paper. Appendix~\ref{app:replay-axiom-audit} points to the source replay and axiom audit records. External expander existence and the source evaluator's published bit-time upper bound enter as cited mathematical results. Sections 11 and \ref{sec:window-and-layout} give the literal visit bound under the stated layout hypotheses.
 
 \section{Source coverage matrix}\label{source-coverage-matrix}
 
@@ -2958,12 +2958,12 @@ parity row as a single original unary factor does not supply such a
 proof. \\
 \end{longtable}
 
-\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex}{Frozen
+\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex}{OpenAI
 MAIN source} ·
-\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex}{Frozen
-D contraction} ·
-\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-reduction.tex}{Frozen
-D reductions} ·
+\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex}{OpenAI
+Appendix D contraction} ·
+\href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-reduction.tex}{OpenAI
+Appendix D reductions} ·
 \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/main/root-separation}{Prior D precision
 analysis}
 
@@ -3122,7 +3122,12 @@ agenda are linked by
 
 
 \appendix
-\section{Frozen replay and axiom audit}\label{app:frozen-replay-audit}
-The verification record covers 643 modules using Lean 4.24.0 and the pinned Mathlib revision. A clean source replay of 609 modules produced 2,908 named axiom reports. The five modules on the direct MAIN window and Appendix D packing produced ten named reports, and the 29 modules on the same-route constructions produced 125. All 643 project modules were imported into one environment. The combined audit traversed 12,664 declarations, including 8,370 theorem declarations. It found zero locally declared axioms. The complete transitive axiom set is \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The source bundle includes toolchain pins, the audit driver, and the output.
+\section{Source replay and axiom audit}\label{app:replay-axiom-audit}
+The \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/main/rank-budget-barriers/verification}{verification directory}
+contains the replay results, toolchain pins, and declaration-level axiom
+audit. No project-defined axioms occur. The transitive axiom set is
+\texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}.
+The expander existence result and the published bit-time upper bound for
+the source evaluator are cited mathematical results.
 
 \end{document}

@@ -171,15 +171,11 @@ discharge the other intermediate premises; the final endpoint
 assumes no query oracle.
 \end{description}
 
-The verified environment uses Lean 4.24.0, the pinned Mathlib
-revision \code{f897ebcf72cd}, and the Paper~VII CP74 proof baseline.
-The T1 extension was rebuilt in two empty extension object
-directories; its audit covered 2,832 kernel declarations.
-The four final T2 modules were rebuilt in a fresh extension object
-directory with warnings treated as errors; 13 named declarations
-were audited. These replays reused pinned prerequisite objects.
-Both endpoints depend only on \code{propext}, \code{Classical.choice},
-and \code{Quot.sound}, with no dependency on \code{sorryAx}.
+Both endpoints were checked in Lean and depend only on
+\code{propext}, \code{Classical.choice}, and \code{Quot.sound}.
+The accompanying verification records specify the pinned dependencies
+and distinguish the checked endpoints from the scope of the standalone
+source build.
 
 The rates in this note match the upper bounds already stated in
 \cite{eth}; sharp here refers to those rates, without an optimality

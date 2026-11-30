@@ -828,22 +828,17 @@ hypotheses. The constants for the graph argument in Appendix B use the
 rational edge theorem. The external real-variable arctangent comparison
 is due to Nazarov.
 
-\paragraph{Revision note.}
-This revision adds Appendix~C, with the direct sparse entry and its
-subsumption counterexample, sufficient numerical thresholds throughout
-the recursion, the native probe and Hermite correctness proof, and the
-root trace bound. The count and the charged digits are projections of
-the same formal run. The original representation theorems, the
-derivations in Appendices A and B, and their references are retained.
-The scope of the execution result is the semantics translated from
-the frozen Appendix~D, as specified in Appendix~C.
+\paragraph{Verification of the sparse execution.}
+Appendix~C gives the direct sparse entry, a subsumption counterexample,
+and sufficient numerical thresholds throughout the recursion. It
+proves native probe and Hermite correctness and bounds the root digit
+trace. The count and the charged digits are projections of the same
+formal run in the translated Appendix~D semantics specified there.
 
-The formalizations use Lean 4.24.0 and the pinned Mathlib dependencies.
-Verification of this revision covers the representation results,
-the sparse entry, recursive count correctness, and the root digit
-trace in Appendix~C. For release-source hashes, consult
-\href{../verification/source-sha256.txt}{\nolinkurl{verification/source-sha256.txt}}. The five baseline finite test
-suites supply additional examples. Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing.
+The Lean formalization covers the representation results, the sparse
+entry, recursive count correctness, and the root digit trace. The
+accompanying \href{../verification/source-sha256.txt}{file checksums} identify the verified
+sources. Five finite test suites give additional examples. Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing.
 Publication priority and independent human peer review remain open.
 
 \clearpage
@@ -973,9 +968,9 @@ existence argument; the rank comparison is for the original integral output.
 \renewcommand*{\theHequation}{appendixC.\arabic{equation}}
 
 This appendix uses the clause-network branch of the 25 October 2026
-source, with auxiliary order one. By the \emph{frozen source} we mean the
-four TeX inputs identified by SHA-256 in the \texttt{upstream.json}
-manifest of the Root-Separation baseline \texttt{adbffd95}. The branch and
+source, with auxiliary order one. Here the \emph{frozen source} means the
+four TeX inputs identified by SHA-256 in the accompanying
+\texttt{upstream.json} manifest. The branch and
 network construction are in \texttt{quantitative-reduction.tex},
 lines 65--94 and 363--369. The contraction rules are in
 \texttt{quantitative-contraction.tex}, lines 11--71, 76--171, 176--346,
