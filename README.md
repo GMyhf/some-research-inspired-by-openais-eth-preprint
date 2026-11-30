@@ -1,12 +1,10 @@
 # Some Research Inspired by OpenAI’s ETH Preprint
 
-These papers study local polynomial reconstruction, shared measurements, rank bounds for interpolation algorithms that count satisfying assignments, and sample bounds for sparse interpolation. The starting point is the interpolation method in OpenAI’s [preprint on the Exponential Time Hypothesis](https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026).
+This repository collects nine papers on polynomial reconstruction, interpolation-based exact counting, and sparse interpolation. The counting papers study the algorithmic ideas in OpenAI’s [ETH preprint](https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026), giving time upper bounds for specified machines and lower bounds for specified representations or executions.
 
 **Author:** Chuhang Ding (Peking University). [AI contribution disclosure](AI_DISCLOSURE.md).
 
-Each paper has its own directory. Papers 2 and 3 share a [Lean project](shared/reconstruction/README.md). [Cross-paper audit records](shared/README.md) are kept separately. [Previous repository layout](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/8e4dc6406471869332fa103c5f4339baa26d8ae6).
-
-Additional machine-checked results: [Paper 5 outer-center fibers](rank-budget-barriers/supplements/outer-center-native-fibers/README.md), [Paper 6 same-layout receipts](checked-retained-execution/supplements/same-layout-native-receipts/README.md), and [Paper 6 joint acquisition under supplied plans](checked-retained-execution/supplements/joint-native-acquisition/README.md).
+Each paper has its own directory. Papers 2 and 3 share a [Lean project](shared/reconstruction/README.md). [Cross-paper verification records](shared/README.md) are kept separately.
 
 [Editorial editions (PDF and LaTeX)](EDITORIAL_EDITIONS.md) are available alongside the original verification editions and reuse the same Lean projects.
 
@@ -18,7 +16,7 @@ Additional machine-checked results: [Paper 5 outer-center fibers](rank-budget-ba
 | [A Root-Separation Barrier for Tensor-Interpolation SAT Algorithms](root-separation/paper/root_separation.pdf) | [Paper 4](root-separation/README.md) | [Theorem index](root-separation/THEOREMS.md) · [Verification record](root-separation/verification/result.txt) |
 | [Rank-Budget Barriers for Interpolation Algorithms](rank-budget-barriers/paper/rank_budget_barriers.pdf) | [Paper 5](rank-budget-barriers/README.md) | [Theorem index](rank-budget-barriers/THEOREMS.md) · [Kernel audit](rank-budget-barriers/verification/joint-kernel.txt) |
 | [Native Information and Nonlinear Reconstruction in Interpolation Counting](checked-retained-execution/paper/Paper6.pdf) | [Paper 6](checked-retained-execution/README.md) | [Theorem index](checked-retained-execution/THEOREMS.md) · [Verification record](checked-retained-execution/VERIFICATION.md) |
-| [Exact Computation at Finite Precision: Algebraic Interfaces and Resource Bounds](paper-vii/Exact_Computation_at_Finite_Precision.pdf) | [Paper and Lean](paper-vii/README.md) | [Theorem map](paper-vii/verification/theorem-map.tsv) · [Verification scope](paper-vii/verification/SCOPE.md) |
+| [Exact Computation at Finite Precision: Algebraic Interfaces and Resource Bounds](paper-vii/Exact_Computation_at_Finite_Precision.pdf) | [Paper 7](paper-vii/README.md) | [Theorem map](paper-vii/verification/theorem-map.tsv) · [Verification scope](paper-vii/verification/SCOPE.md) |
 | [Sharp Time Upper Bounds for Exact Counting of Bounded-Width CNFs](eth-sharp-upper-bounds/paper.pdf) | [Sharp upper bounds](eth-sharp-upper-bounds/README.md) | [Theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) |
 | [Sharp Sample Bounds for Sparse Interpolation on Prescribed Arithmetic Progressions](sparse-interpolation/paper/Grenet.pdf) | [Sparse interpolation](sparse-interpolation/README.md) | [Theorem index](sparse-interpolation/COVERAGE.md) · [Verification record](sparse-interpolation/VERIFICATION.md) |
 
@@ -80,13 +78,25 @@ This paper asks how much rank local interpolation data can retain when an algori
 
 Section 8 shows how one multiplication can recover the exact SAT count from two products of local functions. On the cloned input, both coordinates can come from one MAIN layout, both from one Appendix D packing, or one from each method. On the original uncloned input, levels 0 and 1 of a single Appendix D root suffice. Each local function reads only the signs in its assigned group. The linear evaluation cost applies to the terminal scan after preprocessing.
 
-The Section 8 update independently recompiled 29 Lean modules and checked 125 named declarations for axiom dependencies. The combined audit imported all 643 modules of this paper and found no project-defined axioms. [Section 8 replay](rank-budget-barriers/verification/section8-replay.json) · [LaTeX source](rank-budget-barriers/paper/rank_budget_barriers.tex) · [Reproduction instructions](rank-budget-barriers/README.md#reproduction)
+The Section 8 update independently recompiled 29 Lean modules and checked 125 named declarations for axiom dependencies. The combined audit checked 12,664 declarations and found no project-defined axioms. [Section 8 replay](rank-budget-barriers/verification/section8-replay.json) · [LaTeX source](rank-budget-barriers/paper/rank_budget_barriers.tex) · [Reproduction instructions](rank-budget-barriers/README.md#reproduction)
 
 ## Native Information and Nonlinear Reconstruction in Interpolation Counting
 
 Which information survives finite-precision interpolation, and how much does it cost to acquire the registers used for counting? The paper gives exact capacity results for specified decoder interfaces. For two prescribed probe orders, it also connects the returned value to the original CNF model count and bounds the measured steps of that same execution under explicit preparation, width and local cost assumptions.
 
 [Paper (PDF)](checked-retained-execution/paper/Paper6.pdf) · [LaTeX source](checked-retained-execution/paper/Paper6.tex) · [Browse all Lean modules](checked-retained-execution/formal/module-index/README.md) · [Verification](checked-retained-execution/VERIFICATION.md)
+
+## Exact Computation at Finite Precision: Algebraic Interfaces and Resource Bounds
+
+This paper studies what finite-precision interfaces can compute and what their actual executions cost. The O2 theorem gives a two-way equivalence: under the stated source-table assumptions, the specified family of addressed values has a fixed polynomial-time evaluator exactly when exact Boolean witness counting is in FP. Section 30.14 gives an ordinary-machine exact counting bound for the clone layout numbered in input clause order, with a separate endpoint for the full high-precision word.
+
+[Paper (PDF)](paper-vii/Exact_Computation_at_Finite_Precision.pdf) · [LaTeX](paper-vii/Exact_Computation_at_Finite_Precision.tex) · [Lean sources](paper-vii/formal/) · [Verification scope](paper-vii/verification/SCOPE.md)
+
+## Sharp Time Upper Bounds for Exact Counting of Bounded-Width CNFs
+
+For each fixed clause width, an ordinary file-tape machine computes the exact model count from canonical CNF bytes and uses polynomial visited-tape space. The time bound is a polynomial factor times $2^{O(n/\sqrt{\log n})}$ at fixed clause density and $2^{O(n\log\log n/\sqrt{\log n})}$ at arbitrary density. The general theorem uses the same machine for both regimes; the machine is chosen before the density constant.
+
+[Paper (PDF)](eth-sharp-upper-bounds/paper.pdf) · [LaTeX](eth-sharp-upper-bounds/paper.tex) · [Lean theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) · [Targeted replay](eth-sharp-upper-bounds/AUDIT/FINAL_FRESH/receipt.json)
 
 ## Sharp sample bounds for sparse interpolation on prescribed arithmetic progressions
 
