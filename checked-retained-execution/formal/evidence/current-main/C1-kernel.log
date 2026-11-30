@@ -1,0 +1,55 @@
+AUDITED declarations=461 theoremDeclarations=232 localAxioms=0 transitiveAxioms=[propext, Quot.sound, Classical.choice]
+Paper6.C1.local_table_universality.{u, a} {J : Type u} {A : Type a} {n : ℕ} [Fintype J]
+  (table : Paper6.C1.FixedRawTable J A) (C : Paper6.C1.BoolCircuit J n) : Paper6.C1.LocalTableGuarantee table C
+'Paper6.C1.local_table_universality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Paper6.C1.original_f1_uncontracted_c1 {n : ℕ} {V E T : Type} [Fintype V] [DecidableEq V] [DecidableEq T]
+  (G : F5R60.RequestGraph V E T) (vs : F5R61.Listing V) (es : F5R61.Listing E) (ts : F5R61.Listing T)
+  (C : Paper6.C1.BoolCircuit V n) :
+  (∀ (s : V → Bool),
+      Paper6.C1.clausePorts (F5R62.PhysicalEmit.f1ActualCNF (Paper6.C1.withSwitchBits G s) vs es ts) =
+        Paper6.C1.clausePorts (F5R62.PhysicalEmit.f1ActualCNF G vs es ts)) ∧
+    (∀ (a : V),
+        Paper6.C1.NativeRails.switchAddress true 0 = true ∧
+          Paper6.C1.NativeRails.switchAddress true 1 = true ∧
+            Paper6.C1.NativeRails.switchAddress false 0 = true ∧
+              Paper6.C1.NativeRails.switchAddress false 1 = false ∧
+                ∀ (s : V → Bool) (b : F5R60.PrivatePos V E T → Bool) (d : Bool × Bool),
+                  b (F5R60.PrivatePos.sw a 0) = true →
+                    b (F5R60.PrivatePos.sw a 1) = false →
+                      ¬F5R60.PhysicalPrinted (Paper6.C1.withSwitchBits G s)
+                          (F5R61.generatedPrintedCycles (Paper6.C1.withSwitchBits G s) vs es ts) b d) ∧
+      Paper6.C1.LocalTableGuarantee (Paper6.C1.originalF1Table G vs es ts) C
+'Paper6.C1.original_f1_uncontracted_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Paper6.C1.original_oriented_pin_c1 {n : ℕ} {Packet U S V G : Type} {P : V → Type} {L : ℕ} [Fintype S]
+  (d : J8Physical.Layout Packet U S V G P L) (f : Polynomial ℤ) (ell p : ℕ) (F : J8Physical.OldTables d) (hf : f.Monic)
+  (C : Paper6.C1.BoolCircuit S n) :
+  (∀ (a : S), Paper6.C1.NativeRails.nativePinAddress d a true ≠ Paper6.C1.NativeRails.nativePinAddress d a false) ∧
+    (∀ (s : S → Bool) (i : Fin n),
+        Paper6.C1.runPreloaded C (Paper6.C1.fixedReadOrder S) (Paper6.C1.pinQuery d f ell p F hf s) i =
+          Paper6.C1.bitPair (Paper6.C1.BoolCircuit.eval s C i)) ∧
+      Paper6.C1.tableWork C ≤ 2 * Fintype.card S + 3 * Paper6.C1.logicCount C
+'Paper6.C1.original_oriented_pin_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Paper6.C1.run_preloaded_correct_and_cost.{u_1, u_2} {J : Type u_1} {n : ℕ} {R : Type u_2} [Semiring R] [Fintype J]
+  {m : ℕ} (C : Paper6.C1.BoolCircuit J n) (order : J × Bool ≃ Fin m) (query : J × Bool → R) (bits : J → Bool)
+  (hquery : ∀ (j : J), (query (j, true), query (j, false)) = Paper6.C1.bitPair (bits j)) (i : Fin n) :
+  Paper6.C1.runPreloaded C order query i = Paper6.C1.bitPair (Paper6.C1.BoolCircuit.eval bits C i) ∧
+    (Paper6.C1.rawKeyStream order).toArray.size + (Paper6.C1.compile C).slots ≤
+      2 * Fintype.card J + 3 * Paper6.C1.logicCount C
+'Paper6.C1.run_preloaded_correct_and_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Paper6.C1.compile_work_exact.{u_1} {J : Type u_1} {n : ℕ} [Fintype J] (C : Paper6.C1.BoolCircuit J n) :
+  Paper6.C1.compileWork C = 2 * Fintype.card J + 3 * Paper6.C1.andCount C
+'Paper6.C1.compile_work_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Paper6.C1.same_schedule_nat_mod.{u} {J : Type u} {n : ℕ} (C : Paper6.C1.BoolCircuit J n) (raw : J → Bool → ℕ) (p : ℕ) :
+  have cast := Nat.castRingHom (ZMod (2 ^ p));
+  (∀ (i : Fin (Paper6.C1.compile C).slots),
+      Paper6.C1.ArithCircuit.eval (fun j b => cast (raw j b)) (Paper6.C1.compile C).code i =
+        cast (Paper6.C1.ArithCircuit.eval raw (Paper6.C1.compile C).code i)) ∧
+    ∀ (i : Fin n),
+      (Paper6.C1.compile C).read (fun j b => cast (raw j b)) i =
+        (cast ((Paper6.C1.compile C).read raw i).1, cast ((Paper6.C1.compile C).read raw i).2)
+'Paper6.C1.same_schedule_nat_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Paper6.C1.Regression.physical_shared_dag_one_bit_words :
+  Paper6.C1.Regression.modRun false false 5 = (0, 1) ∧
+    Paper6.C1.Regression.modRun false true 5 = (0, 1) ∧
+      Paper6.C1.Regression.modRun true false 5 = (0, 1) ∧ Paper6.C1.Regression.modRun true true 5 = (1, 0)
+'Paper6.C1.Regression.physical_shared_dag_one_bit_words' depends on axioms: [propext, Classical.choice, Quot.sound]

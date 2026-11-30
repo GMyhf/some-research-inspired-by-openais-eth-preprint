@@ -1,8 +1,12 @@
 # Paper 6 Lean sources and replay
 
-The directories below contain the complete source bytes of both verified Lean variants and their official endpoint audit sources. Main has 3,136 project modules. Binary J6 has 1,483. They share 1,479 byte-identical modules, stored once. The only module present in both variants with different bytes is `NativeProbeRing`. `manifest.json` selects the correct source layer for each variant and pins every source by SHA-256. It also records imports, ordered named axiom queries, endpoint declarations and the binary same-run checks.
+The directories below contain the complete source bytes of both verified Lean variants and their official endpoint audit sources. The historical R119 Main plan has 3,136 project modules. Binary J6 has 1,483. They share 1,479 byte-identical modules, stored once. The only module present in both variants with different bytes is `NativeProbeRing`. `manifest.json` selects the correct source layer for each variant and pins every source by SHA-256. It also records imports, ordered named axiom queries, endpoint declarations and the binary same-run checks.
 
 [Browse all modules by name](module-index/README.md) · [Shared sources](sources/shared/) · [Main sources](sources/main/) · [Binary sources](sources/binary/) · [Main endpoint checks](checks/main/R119ReplayEndpointAudit.lean) · [Binary endpoint checks](checks/binary/R119ReplayEndpointAudit.lean)
+
+## Current Main statements
+
+The [C1 and J8 theorem index](CURRENT_THEOREMS.md) links the current formal statements and their [independent replay record](evidence/current-main-replay.json). The 12 files registered in `current-main.json` are part of Main replay and export. The R119 plan and historical receipts are preserved.
 
 ## Verify and reconstruct
 

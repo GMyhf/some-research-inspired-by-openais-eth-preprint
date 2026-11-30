@@ -1,0 +1,3 @@
+'Paper6.C1.FixedRawTable.rail' does not depend on any axioms
+'Paper6.C1.FixedRawTable.two_rails' depends on axioms: [propext]
+'Paper6.C1.FixedRawTable.arithmetic_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'Paper6.C1.ArithCircuit.eval_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.agrees_with_published_and' depends on axioms: [propext]
+'Paper6.C1.same_schedule_nat_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.c1_nat_and_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

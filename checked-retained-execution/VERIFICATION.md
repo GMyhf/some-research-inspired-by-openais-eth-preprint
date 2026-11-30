@@ -1,4 +1,8 @@
-# Verification of R119
+# Verification
+
+The [current C1 and J8 statements](formal/CURRENT_THEOREMS.md) were independently rebuilt from empty module-output directories against matching, previously verified R119 prerequisites. The [current replay record](formal/evidence/current-main-replay.json) covers 9 C1 and 3 J8 modules. Their all-declaration audits admit only the three standard Lean axioms.
+
+## Verification of R119
 
 The two release plans were independently checked with Lean 4.24.0 (commit `797c613eb9b6d4ec95db23e3e00af9ac6657f24b`) and Mathlib `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. Each route was reconstructed from local source replay records. The final incremental run verifies the source, dependencies, command, object and axiom log of each retained module, recompiles the corrected leaves with warnings treated as errors, and executes the complete endpoint checks.
 

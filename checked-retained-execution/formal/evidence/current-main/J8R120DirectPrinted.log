@@ -1,0 +1,2 @@
+'J9R20SameFile.fullPrintedRoster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J9R20SameFile.fixed_printed_full_roster_decodes_all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]

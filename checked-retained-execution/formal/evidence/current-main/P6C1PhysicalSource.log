@@ -1,0 +1,6 @@
+'Paper6.C1.vertexPosition_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.recordedBinaryTableRead_at' depends on axioms: [propext]
+'Paper6.C1.physicalAddress_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.physicalAddress_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.originalF1Table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.originalF1_off_diagonal_legal_and_inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound]

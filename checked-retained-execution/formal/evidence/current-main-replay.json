@@ -1,0 +1,120 @@
+{
+  "R119_manifest_blob": "d86738de7fad3d411d4334a71d3dd92a9c9355e8",
+  "format": 1,
+  "runs": {
+    "c1-exact-with-original-fixture": {
+      "counts": {
+        "declarations": 461,
+        "project_axioms": 0,
+        "theorems": 232,
+        "transitive_axioms": "propext, Quot.sound, Classical.choice"
+      },
+      "dependencies_pinned": 123,
+      "endpoint_names": [
+        "Paper6.C1.local_table_universality",
+        "Paper6.C1.original_f1_uncontracted_c1",
+        "Paper6.C1.original_oriented_pin_c1",
+        "Paper6.C1.run_preloaded_correct_and_cost",
+        "Paper6.C1.compile_work_exact",
+        "Paper6.C1.same_schedule_nat_mod",
+        "Paper6.C1.Regression.physical_shared_dag_one_bit_words"
+      ],
+      "modules": {
+        "P6C1DualRailCompiler": {
+          "fresh_source_sha256": "5d9ea0fab515c6bc012b94f6439b157815bea85754a046d90b740ac039aa3975",
+          "log_sha256": "879fc34016249203cd804abca26e6717babdb172452bed0bd4bf34f53b5d2f33",
+          "olean_sha256": "db2f0d66afb1df5bbcec8318fcb9d6f9feab477161b942d8c54b6746676590b3",
+          "returncode": 0
+        },
+        "P6C1DualRailReduction": {
+          "fresh_source_sha256": "124c8dd81bd985110d55a7b003e768671453a431537caefec6128ed22dfd5cb0",
+          "log_sha256": "6c5c93ab7c7fd6fe1069d17d49f5d11496354aa6ce5c5fa8ec088c5eb28ad300",
+          "olean_sha256": "6ac717b93eeab80e78c5677241f42ac35571d6e2c200fb004d4323b1f587950e",
+          "returncode": 0
+        },
+        "P6C1LegalSource": {
+          "fresh_source_sha256": "9de26cadbf5b28e390db380f87a86e8674f68f4eb32bd26e2f9205ed3771bfcc",
+          "log_sha256": "3e6895b9f66c8c6f5b2e1910c5f9e6d9775602877e0803ce5f543ec22a89ba83",
+          "olean_sha256": "d096a6e6fe3d435be08494171710f0ef15b293eca3e4d6166e75a5feeed16154",
+          "returncode": 0
+        },
+        "P6C1LinearBounds": {
+          "fresh_source_sha256": "4267bbae94a5f8531a1c129e340d6442015d3c99ffb160bdf596bde3242c9c04",
+          "log_sha256": "d540294dca3010efcdf4e0240d353d107ae3c242498b799c6fb48523df8d926d",
+          "olean_sha256": "346f5f8c7e765b6e2550e7c578fdc8bec2dce46b2f00aef541799f3ac468f1d2",
+          "returncode": 0
+        },
+        "P6C1NativeCompiler": {
+          "fresh_source_sha256": "9db984a7a01e732e081cb84eb88cba9d53a44881cd0ebe267c67fe8f2ae419b5",
+          "log_sha256": "6579e3046dcb1ce58a3a668d9fe1f07e991397e4949eae3b87fdf1974b469e44",
+          "olean_sha256": "1eb641061a0f56528182d391956cc16f564e3968bc97363fce9d09571329e50d",
+          "returncode": 0
+        },
+        "P6C1NativeCompilerFixtures": {
+          "fresh_source_sha256": "f7ab41a99a7042ea773d5f7f927e3244579e809a576265f74b487b82e161a44f",
+          "log_sha256": "7e1568c69df810aadb037e15e5d7e83b16fc089087e7397f4ee9f11d35f01177",
+          "olean_sha256": "1fd69e41efff7aec3f549e6a8ed254a96d8de6e07f0280eb67286495b28f6e8e",
+          "returncode": 0
+        },
+        "P6C1NativeRails": {
+          "fresh_source_sha256": "c6ff6ae9b3b6758134a4eeb83eaee735cec447ebf99a74c2152bb911b9e713d7",
+          "log_sha256": "f6d90b89fa111344c2da949abbdcdca6890de40c9256d06862eafccbd93eaa95",
+          "olean_sha256": "c13d2f5537c0ac29e57daf5e64eafa567e84941e7ca942440cba304396eea6c5",
+          "returncode": 0
+        },
+        "P6C1NativeTopology": {
+          "fresh_source_sha256": "355f18cfbb47b03bfdadcdcd3650a140956fbadb3411104452dd439830436cc9",
+          "log_sha256": "c59c0252568e7a09495c1d41ea5eeabd74433a967b4a3edb01a01efd87913164",
+          "olean_sha256": "7d84d61f0cf10b12baa95a247bd5afa3950e23c856cce2cdcfdce38ce65a0843",
+          "returncode": 0
+        },
+        "P6C1PhysicalSource": {
+          "fresh_source_sha256": "27826b82c1ee6ac917a5b7a581c5f26fe113a64152d74ebba293d5344d1a62c3",
+          "log_sha256": "16c07991f427704260cac39ba49878abf840189b1a4423ac20014fcc1e2ceabb",
+          "olean_sha256": "46c0525c19613a0703015360e7be9d3505eb69dba292511d6e2839b9c2df7962",
+          "returncode": 0
+        }
+      },
+      "receipt_sha256": "10bde7167d61bcad4af300ed471396a7987c7d18190a11a0f53eddd9be11eeaf"
+    },
+    "j8-exact-four-clone-joint": {
+      "counts": {
+        "declarations": 135,
+        "project_axioms": 0,
+        "theorems": 28,
+        "transitive_axioms": "propext, Quot.sound, Classical.choice"
+      },
+      "dependencies_pinned": 350,
+      "endpoint_names": [
+        "J9R20SameFile.same_public_full_roster_decodes_all_signs",
+        "J9R20SameFile.public_full_word_is_printed",
+        "J9R20SameFile.fixed_printed_full_roster_decodes_all_signs",
+        "J9R21Implication.literalFullRosterAssertion",
+        "J9R21Implication.cubic_graph_implication_fixed_full_J8"
+      ],
+      "modules": {
+        "J8R120DirectPrinted": {
+          "fresh_source_sha256": "1cb2726305a2b82c20219b96390f42608a0fe2df5566f7d447922670f5171bfa",
+          "log_sha256": "626637819b4c117f60f04a414314172b90c1cc7782068437c65735837bcb7d72",
+          "olean_sha256": "6f6c1d684780c57944c4bc545ff915342936c5e73efd3e7883248ac078afe39c",
+          "returncode": 0
+        },
+        "J8R120GraphPack": {
+          "fresh_source_sha256": "a15901ee436521f8a68a108352bd7182951697abe8875c6a76b9d1e508a484d6",
+          "log_sha256": "468f62d7b9613867cad702065a9f68f792d1a40525ce778449999674e3bf51b4",
+          "olean_sha256": "f6f6dac8288e2978bbdc331bd0af831b2033d95d9f6e0d898f2b56ad5f5ac23f",
+          "returncode": 0
+        },
+        "J8R120PublicFullRoster": {
+          "fresh_source_sha256": "f3c68aae51fe0e1a233a6b8cbf24da9c5520c163ecdd3421f460466e0d4a1a0c",
+          "log_sha256": "996350955a0cfab49136a8e6ba3f82dc5b5368f89c44edcdddc006a499932e2f",
+          "olean_sha256": "7d22e7c8e19e331f3e8796e5c5f7966a91bb6083934acf98fda77bf9a95f5dd9",
+          "returncode": 0
+        }
+      },
+      "receipt_sha256": "dd2691e1d53293e512150afde767f6bcb93da726a419843fc4687b7584abc27d"
+    }
+  },
+  "scope": "New modules independently rebuilt from empty project outputs, with the pinned source-matched and historically verified R119 dependency objects. Not a cold rebuild of the historical base.",
+  "source_revision": "382158802a851cdaa062246bb6d9b9e58c76b2f6"
+}

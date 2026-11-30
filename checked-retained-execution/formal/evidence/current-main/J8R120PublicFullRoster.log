@@ -1,0 +1,4 @@
+'J9R20SameFile.publicFullWordObservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J9R20SameFile.public_full_word_is_printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J9R20SameFile.public_full_word_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'J9R20SameFile.same_public_full_roster_decodes_all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]

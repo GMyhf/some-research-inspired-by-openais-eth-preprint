@@ -1,0 +1,3 @@
+'Paper6.C1.withSwitchBits_available' does not depend on any axioms
+'Paper6.C1.switch_row_ports_independent' depends on axioms: [propext]
+'Paper6.C1.f1_emitted_port_topology_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

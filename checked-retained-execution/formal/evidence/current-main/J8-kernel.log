@@ -1,0 +1,262 @@
+AUDITED declarations=135 theoremDeclarations=28 localAxioms=0 transitiveAxioms=[propext, Quot.sound, Classical.choice]
+J9R20SameFile.same_public_full_roster_decodes_all_signs {R S V : Type} {U : V → Type} [Fintype R] [Fintype S]
+  [Fintype V] [(v : V) → Fintype (U v)] (size C b : ℕ) (f : Polynomial ℤ) (ell created : ℕ)
+  (d :
+    J8Physical.Layout (P11FullPacking.Page (J1PPrinted.stepA (Nat.clog 2 size) 0) b (Fin 64)) R S V (Fin 64) U
+      (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0))
+  (F : J8Physical.OldTables d) (ha : 0 < J1PPrinted.stepA (Nat.clog 2 size) 0)
+  (hu : 0 < J1PPrinted.stepU (Nat.clog 2 size) 0)
+  (huM : J1PPrinted.stepU (Nat.clog 2 size) 0 ≤ Fintype.card (J8Physical.Wire R))
+  (ready :
+    ∀ (sign : S → Bool),
+      J6R12Blueprint.Ready (J6R12Blueprint.printedParams size) (J1PPrinted.sourceDelta size)
+        (J6R14SpecializedBox.orientedRootCall d f ell created F sign))
+  (hf : f.Monic) (mask : P11FullPacking.MaskFamily (J1PPrinted.stepA (Nat.clog 2 size) 0) b (Fin 64))
+  (wordsR : R → Fin (J1PPrinted.stepA (Nat.clog 2 size) 0) → Fin 64)
+  (wordsC : S ⊕ V → Fin (J1PPrinted.stepA (Nat.clog 2 size) 0) → Fin 64)
+  (hC :
+    ∀ (w : J8Physical.Wire R),
+      P11FullPacking.physicalCell mask (d.seat w) =
+        J6R10Repack.declaredCell (J6R14SpecializedBox.orientedNetwork d) wordsR wordsC w)
+  (hB :
+    Nat.card (P11FullPacking.Cell (Fin (J1PPrinted.stepA (Nat.clog 2 size) 0)) (Fin 64)) *
+        (b * 2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0) ≤
+      3 * Nat.card (J8Physical.Wire R))
+  (cfg : J6R12Blueprint.RootBounds size C f)
+  (stable :
+    ∀ (sign : S → Bool), J6R12Blueprint.Stable size C (J6R14SpecializedBox.orientedRootCall d f ell created F sign))
+  (hF : 0 < f.natDegree) (hℓ : 0 < ell) (hCreated : 0 < created) [Fact (Irreducible (NativeProbeRing.residuePoly f))]
+  (e : J8Physical.EndpointSeating d) (he : Even (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0))
+  (hL : 3 ≤ 2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0)
+  (hr : ∀ (w : J8Physical.Wire R), J6R9PacketScopes.rowGroup mask ⟨0, ha⟩ (d.seat w) = d.rowLabel w.1)
+  (hc : ∀ (w : J8Physical.Wire R), J6R9PacketScopes.colGroup mask ⟨0, ha⟩ (d.seat w) = J8Physical.actualColLabel d w)
+  (off : ∀ (s : S), d.rowLabel (J8Physical.pinWire d s).1 ≠ d.pinLabel s)
+  (sat : ∀ (g : Fin 64) (v : J8Physical.LocalColumn d g), ∃ x, LiteralPortCompiler.satisfied (F g v) x = true)
+  (hCube : (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0) ^ 3 ≤ Fintype.card (J8Physical.Wire R))
+  (capacity :
+    2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0 *
+        Fintype.card (P11FullPacking.Page (J1PPrinted.stepA (Nat.clog 2 size) 0) b (Fin 64)) ≤
+      3 * Fintype.card (J8Physical.Wire R))
+  (birthBudget : created ≤ Fintype.card (J8Physical.Wire R)) :
+  ∃ (hp :
+    0 <
+      J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+        (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+        ((fun sign =>
+            J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+              (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+          fun x => false))
+    (_ :
+    J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+          (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+          ((fun sign =>
+              J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+            fun x => false) +
+        1 ≤
+      J9PrintedSchedule.probeCount (Fintype.card (J8Physical.Wire R)) (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0)),
+    ∃ mode,
+      (∀ (w : J9R17AllPins.Orders d), (↑(mode w)).support.card = 1) ∧
+        Fintype.card
+              (J9R17AllPins.Orders d ×
+                Fin
+                  (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                      (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                      ((fun sign =>
+                          J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                            (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                        fun x => false) +
+                    1)) =
+            Fintype.card S *
+              (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                  (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                  ((fun sign =>
+                      J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                        (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                    fun x => false) +
+                1) ∧
+          ∀
+            (B :
+              J8R59.Roster f
+                (Fin
+                  (J9PrintedSchedule.probeCount (Fintype.card (J8Physical.Wire R))
+                    (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0))))
+            (pick :
+              Fin
+                  (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                      (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                      ((fun sign =>
+                          J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                            (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                        fun x => false) +
+                    1) ↪
+                Fin
+                  (J9PrintedSchedule.probeCount (Fintype.card (J8Physical.Wire R))
+                    (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0)))
+            (sign : S → Bool),
+            have obs := fun w =>
+              J8EndToEnd.readRational
+                (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                  (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                  ((fun sign =>
+                      J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                        (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                    fun x => false))
+                f hf (J8J9Grouped.clear d (J9R17AllPins.anchor d w.fst) ↑w.snd)
+                (J8R64.highFirstFromBoxes
+                  (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                    (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                    ((fun sign =>
+                        J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                          (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                      fun x => false))
+                  hp f ell hℓ (pick.trans B) fun j =>
+                  J9R20SameFile.publicFullWordObservation size b f ell created d F ha hu huM ready hf
+                    (J6R14SpecializedBox.seatedParentPacking d mask wordsR wordsC hC hB) sign (B (pick j)) (mode w));
+            (∀ (w : J9R17AllPins.Orders d),
+                obs w = J9R18Compiled.firstCoefficient d e he F (J9R17AllPins.anchor d w.fst) w.snd sign) ∧
+              J9R17AllPins.publicAllPinDecoder d e he F obs = sign
+'J9R20SameFile.same_public_full_roster_decodes_all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+J9R20SameFile.public_full_word_is_printed {R S V : Type} {U : V → Type} [Fintype R] [Fintype S] [Fintype V]
+  [(v : V) → Fintype (U v)] (size b : ℕ) (f : Polynomial ℤ) (ell created : ℕ)
+  (d :
+    J8Physical.Layout (P11FullPacking.Page (J1PPrinted.stepA (Nat.clog 2 size) 0) b (Fin 64)) R S V (Fin 64) U
+      (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0))
+  (F : J8Physical.OldTables d) (ha : 0 < J1PPrinted.stepA (Nat.clog 2 size) 0)
+  (hu : 0 < J1PPrinted.stepU (Nat.clog 2 size) 0)
+  (huM : J1PPrinted.stepU (Nat.clog 2 size) 0 ≤ Fintype.card (J8Physical.Wire R))
+  (ready :
+    ∀ (sign : S → Bool),
+      J6R12Blueprint.Ready (J6R12Blueprint.printedParams size) (J1PPrinted.sourceDelta size)
+        (J6R14SpecializedBox.orientedRootCall d f ell created F sign))
+  (hf : f.Monic)
+  (Q :
+    J6R10Repack.PhysicalPacking (J6R14SpecializedBox.orientedNetwork d) (J1PPrinted.stepA (Nat.clog 2 size) 0) (Fin 64))
+  (sign : S → Bool)
+  (z : Fin (J9PrintedSchedule.probeCount (Fintype.card (J8Physical.Wire R)) (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0)))
+  (η :
+    J9R20SameFile.PublicMenu Q.mask ⟨0, ha⟩
+      (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+        (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+        ((fun sign =>
+            J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+              (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+          fun x => false))) :
+  J9R20SameFile.publicFullWordObservation size b f ell created d F ha hu huM ready hf Q sign
+      (NativeProbeRing.chosenRep f.natDegree
+        (J9PrintedSchedule.probeCount (Fintype.card (J8Physical.Wire R)) (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0)) ⋯
+        z)
+      η =
+    J9R20SameFile.publicHighObservation size b f ell created d F Q ha hu huM ready hf sign z η
+'J9R20SameFile.public_full_word_is_printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+J9R20SameFile.fixed_printed_full_roster_decodes_all_signs {R S V : Type} {U : V → Type} [Fintype R] [Fintype S]
+  [Fintype V] [(v : V) → Fintype (U v)] (size C b : ℕ) (f : Polynomial ℤ) (ell created : ℕ)
+  (d :
+    J8Physical.Layout (P11FullPacking.Page (J1PPrinted.stepA (Nat.clog 2 size) 0) b (Fin 64)) R S V (Fin 64) U
+      (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0))
+  (F : J8Physical.OldTables d) (ha : 0 < J1PPrinted.stepA (Nat.clog 2 size) 0)
+  (hu : 0 < J1PPrinted.stepU (Nat.clog 2 size) 0)
+  (huM : J1PPrinted.stepU (Nat.clog 2 size) 0 ≤ Fintype.card (J8Physical.Wire R))
+  (ready :
+    ∀ (sign : S → Bool),
+      J6R12Blueprint.Ready (J6R12Blueprint.printedParams size) (J1PPrinted.sourceDelta size)
+        (J6R14SpecializedBox.orientedRootCall d f ell created F sign))
+  (hf : f.Monic) (mask : P11FullPacking.MaskFamily (J1PPrinted.stepA (Nat.clog 2 size) 0) b (Fin 64))
+  (wordsR : R → Fin (J1PPrinted.stepA (Nat.clog 2 size) 0) → Fin 64)
+  (wordsC : S ⊕ V → Fin (J1PPrinted.stepA (Nat.clog 2 size) 0) → Fin 64)
+  (hC :
+    ∀ (w : J8Physical.Wire R),
+      P11FullPacking.physicalCell mask (d.seat w) =
+        J6R10Repack.declaredCell (J6R14SpecializedBox.orientedNetwork d) wordsR wordsC w)
+  (hB :
+    Nat.card (P11FullPacking.Cell (Fin (J1PPrinted.stepA (Nat.clog 2 size) 0)) (Fin 64)) *
+        (b * 2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0) ≤
+      3 * Nat.card (J8Physical.Wire R))
+  (cfg : J6R12Blueprint.RootBounds size C f)
+  (stable :
+    ∀ (sign : S → Bool), J6R12Blueprint.Stable size C (J6R14SpecializedBox.orientedRootCall d f ell created F sign))
+  (hF : 0 < f.natDegree) (hℓ : 0 < ell) (hCreated : 0 < created) [Fact (Irreducible (NativeProbeRing.residuePoly f))]
+  (e : J8Physical.EndpointSeating d) (he : Even (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0))
+  (hL : 3 ≤ 2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0)
+  (hr : ∀ (w : J8Physical.Wire R), J6R9PacketScopes.rowGroup mask ⟨0, ha⟩ (d.seat w) = d.rowLabel w.1)
+  (hc : ∀ (w : J8Physical.Wire R), J6R9PacketScopes.colGroup mask ⟨0, ha⟩ (d.seat w) = J8Physical.actualColLabel d w)
+  (off : ∀ (s : S), d.rowLabel (J8Physical.pinWire d s).1 ≠ d.pinLabel s)
+  (sat : ∀ (g : Fin 64) (v : J8Physical.LocalColumn d g), ∃ x, LiteralPortCompiler.satisfied (F g v) x = true)
+  (hCube : (2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0) ^ 3 ≤ Fintype.card (J8Physical.Wire R))
+  (capacity :
+    2 ^ J1PPrinted.stepA (Nat.clog 2 size) 0 *
+        Fintype.card (P11FullPacking.Page (J1PPrinted.stepA (Nat.clog 2 size) 0) b (Fin 64)) ≤
+      3 * Fintype.card (J8Physical.Wire R))
+  (birthBudget : created ≤ Fintype.card (J8Physical.Wire R)) :
+  ∃ (hp :
+    0 <
+      J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+        (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+        ((fun sign =>
+            J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+              (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+          fun x => false)),
+    ∃ pick mode,
+      (∀ (w : J9R17AllPins.Orders d), (↑(mode w)).support.card = 1) ∧
+        Fintype.card
+              (J9R17AllPins.Orders d ×
+                Fin
+                  (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                      (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                      ((fun sign =>
+                          J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                            (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                        fun x => false) +
+                    1)) =
+            Fintype.card S *
+              (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                  (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                  ((fun sign =>
+                      J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                        (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                    fun x => false) +
+                1) ∧
+          ∀ (sign : S → Bool),
+            have obs := fun w =>
+              J8EndToEnd.readRational
+                (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                  (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                  ((fun sign =>
+                      J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                        (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                    fun x => false))
+                f hf (J8J9Grouped.clear d (J9R17AllPins.anchor d w.fst) ↑w.snd)
+                (J8R64.highFirstFromBoxes
+                  (J6ActiveRun.registerPrecision (J6R12Blueprint.printedParams size)
+                    (J6R14SpecializedBox.orientedRootCall d f ell created F fun x => false)
+                    ((fun sign =>
+                        J6R14SpecializedBox.extremeCenter (J6R12Blueprint.printedParams size)
+                          (J6R14SpecializedBox.orientedRootCall d f ell created F sign) ha hu huM)
+                      fun x => false))
+                  hp f ell hℓ (pick.trans (J9R20SameFile.fullPrintedRoster size b f ell created d F ready)) fun j =>
+                  J9R20SameFile.publicHighObservation size b f ell created d F
+                    (J6R14SpecializedBox.seatedParentPacking d mask wordsR wordsC hC hB) ha hu huM ready hf sign
+                    (pick j) (mode w));
+            (∀ (w : J9R17AllPins.Orders d),
+                obs w = J9R18Compiled.firstCoefficient d e he F (J9R17AllPins.anchor d w.fst) w.snd sign) ∧
+              J9R17AllPins.publicAllPinDecoder d e he F obs = sign
+'J9R20SameFile.fixed_printed_full_roster_decodes_all_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+J9R21Implication.literalFullRosterAssertion {Pair H : Type} [Fintype Pair] [Fintype H]
+  (ends : H × Bool ≃ J7SourceLabels.Pin Pair × Fin 3) (f : Polynomial ℤ) (ell : ℕ) {b : ℕ}
+  (G :
+    J9R20SameFile.SourceGeometry ends
+      (J1PPrinted.stepA (Nat.clog 2 (J7PrintedParams.sourceSize (Fintype.card (J7SourceLabels.Pin Pair)))) 0) b)
+  (hf : f.Monic) (hℓ : 0 < ell) (hF : 0 < f.natDegree)
+  (large : 2 ^ (9 * 131072 - 1) < J7PrintedParams.sourceSize (Fintype.card (J7SourceLabels.Pin Pair)))
+  (cfg : J6R12Blueprint.RootBounds (J7PrintedParams.sourceSize (Fintype.card (J7SourceLabels.Pin Pair))) 3 f)
+  [Fact (Irreducible (NativeProbeRing.residuePoly f))] : { P // P }
+'J9R21Implication.literalFullRosterAssertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+J9R21Implication.cubic_graph_implication_fixed_full_J8 {V : Type} [LinearOrder V] [Fintype V] (B : SimpleGraph V)
+  [DecidableRel B.Adj] (cubic : J7LiteralGraph.Cubic B) (f : Polynomial ℤ) (ell : ℕ) (hf : f.Monic) (hℓ : 0 < ell)
+  (cfg :
+    J6R12Blueprint.RootBounds (J7PrintedParams.sourceSize (Fintype.card (J7SourceLabels.Pin (J7LiteralGraph.Edge B)))) 3
+      f)
+  [Fact (Irreducible (NativeProbeRing.residuePoly f))] :
+  have range := ⋯;
+  ∃ copies geom, ↑(J9R21Implication.literalFullRosterAssertion (J7LiteralGraph.atlas B cubic) f ell geom hf hℓ ⋯ ⋯ cfg)
+'J9R21Implication.cubic_graph_implication_fixed_full_J8' depends on axioms: [propext, Classical.choice, Quot.sound]

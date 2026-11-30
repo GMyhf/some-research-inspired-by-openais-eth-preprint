@@ -1,0 +1,195 @@
+{
+  "format": 1,
+  "sources": {
+    "J8R120DirectPrinted": {
+      "imports": [
+        "J8R64RosterRegime",
+        "J8R64WholeCoefficient",
+        "J9R18CompiledReadout",
+        "J9R20SameFileHighAnchors"
+      ],
+      "layer": "main",
+      "prints": [
+        "fullPrintedRoster",
+        "fixed_printed_full_roster_decodes_all_signs"
+      ],
+      "sha256": "1cb2726305a2b82c20219b96390f42608a0fe2df5566f7d447922670f5171bfa"
+    },
+    "J8R120GraphPack": {
+      "imports": [
+        "J8R120DirectPrinted",
+        "J9R21ImplicationPublicWorld"
+      ],
+      "layer": "main",
+      "prints": [
+        "literalFullRosterAssertion",
+        "implication_full_roster_world",
+        "cubic_graph_implication_fixed_full_J8"
+      ],
+      "sha256": "a15901ee436521f8a68a108352bd7182951697abe8875c6a76b9d1e508a484d6"
+    },
+    "J8R120PublicFullRoster": {
+      "imports": [
+        "J8R64ActualHigh",
+        "J9R20SameFileHighAnchors"
+      ],
+      "layer": "main",
+      "prints": [
+        "publicFullWordObservation",
+        "public_full_word_is_printed",
+        "public_full_word_projection",
+        "same_public_full_roster_decodes_all_signs"
+      ],
+      "sha256": "f3c68aae51fe0e1a233a6b8cbf24da9c5520c163ecdd3421f460466e0d4a1a0c"
+    },
+    "P6C1DualRailCompiler": {
+      "imports": [
+        "Mathlib.Data.ZMod.Basic",
+        "NonlinearProgram"
+      ],
+      "layer": "main",
+      "prints": [
+        "ArithRef.eval_widen",
+        "Compiled.read_appendAnd_last",
+        "and_bitPair",
+        "compile_correct",
+        "compile_correct_family",
+        "precision_distinguishes"
+      ],
+      "sha256": "5d9ea0fab515c6bc012b94f6439b157815bea85754a046d90b740ac039aa3975"
+    },
+    "P6C1DualRailReduction": {
+      "imports": [
+        "P6C1DualRailCompiler"
+      ],
+      "layer": "main",
+      "prints": [
+        "ArithCircuit.eval_map",
+        "agrees_with_published_and",
+        "same_schedule_nat_mod",
+        "c1_nat_and_mod"
+      ],
+      "sha256": "124c8dd81bd985110d55a7b003e768671453a431537caefec6128ed22dfd5cb0"
+    },
+    "P6C1LegalSource": {
+      "imports": [
+        "P6C1DualRailCompiler"
+      ],
+      "layer": "main",
+      "prints": [
+        "FixedRawTable.rail",
+        "FixedRawTable.two_rails",
+        "FixedRawTable.arithmetic_correct"
+      ],
+      "sha256": "9de26cadbf5b28e390db380f87a86e8674f68f4eb32bd26e2f9205ed3771bfcc"
+    },
+    "P6C1LinearBounds": {
+      "imports": [
+        "Mathlib.Data.Fintype.Prod",
+        "P6C1DualRailCompiler"
+      ],
+      "layer": "main",
+      "prints": [
+        "andCount_le_logicCount",
+        "logicCount_le_nodes",
+        "compile_slots",
+        "arithmetic_counts_total",
+        "compile_mul_count",
+        "compile_add_count",
+        "rawKeyStream_bijective",
+        "rawKeyStream_two_reads_per_switch",
+        "readCachedRail_preload",
+        "compile_work_exact",
+        "compile_work_with_preload",
+        "compile_work_bound",
+        "compile_work_linear",
+        "runRegisters_values",
+        "run_preloaded_eq_read",
+        "run_preloaded_correct_and_cost"
+      ],
+      "sha256": "4267bbae94a5f8531a1c129e340d6442015d3c99ffb160bdf596bde3242c9c04"
+    },
+    "P6C1NativeCompiler": {
+      "imports": [
+        "P6C1LinearBounds",
+        "P6C1PhysicalSource"
+      ],
+      "layer": "main",
+      "prints": [
+        "tableRun",
+        "table_work_exact",
+        "table_run_correct",
+        "local_table_universality",
+        "original_f1_uncontracted_c1",
+        "pinQuery",
+        "original_oriented_pin_c1"
+      ],
+      "sha256": "9db984a7a01e732e081cb84eb88cba9d53a44881cd0ebe267c67fe8f2ae419b5"
+    },
+    "P6C1NativeCompilerFixtures": {
+      "imports": [
+        "P6C1NativeCompiler"
+      ],
+      "layer": "main",
+      "prints": [
+        "physical_shared_dag_four_input_rows",
+        "physical_shared_dag_one_bit_words",
+        "physical_shared_dag_charges"
+      ],
+      "sha256": "f7ab41a99a7042ea773d5f7f927e3244579e809a576265f74b487b82e161a44f"
+    },
+    "P6C1NativeRails": {
+      "imports": [
+        "F5R62PhysicalEmit",
+        "J6R14SpecializedBoxParentFile"
+      ],
+      "layer": "main",
+      "prints": [
+        "switch_ports_distinct",
+        "rowAt_eq_original_table",
+        "switch_scope_sign_independent",
+        "switch_lookup_eq_actual_row",
+        "switchRead_correct",
+        "actual_switch_dual_rails",
+        "off_diagonal_cannot_satisfy_copy_cycles",
+        "switch_row_emitted",
+        "switch_row_at_fixed_index",
+        "emitted_switch_lookup_for_all_signs",
+        "pinRead_correct",
+        "actual_pin_dual_rails",
+        "native_pin_address_distinct",
+        "actual_native_pin_read"
+      ],
+      "sha256": "c6ff6ae9b3b6758134a4eeb83eaee735cec447ebf99a74c2152bb911b9e713d7"
+    },
+    "P6C1NativeTopology": {
+      "imports": [
+        "F5R62PhysicalEmit"
+      ],
+      "layer": "main",
+      "prints": [
+        "withSwitchBits_available",
+        "switch_row_ports_independent",
+        "f1_emitted_port_topology_fixed"
+      ],
+      "sha256": "355f18cfbb47b03bfdadcdcd3650a140956fbadb3411104452dd439830436cc9"
+    },
+    "P6C1PhysicalSource": {
+      "imports": [
+        "P6C1LegalSource",
+        "P6C1NativeRails",
+        "P6C1NativeTopology"
+      ],
+      "layer": "main",
+      "prints": [
+        "vertexPosition_get",
+        "recordedBinaryTableRead_at",
+        "physicalAddress_legal",
+        "physicalAddress_lookup",
+        "originalF1Table",
+        "originalF1_off_diagonal_legal_and_inconsistent"
+      ],
+      "sha256": "27826b82c1ee6ac917a5b7a581c5f26fe113a64152d74ebba293d5344d1a62c3"
+    }
+  }
+}

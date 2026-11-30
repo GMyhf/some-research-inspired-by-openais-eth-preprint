@@ -1,0 +1,6 @@
+'Paper6.C1.ArithRef.eval_widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.Compiled.read_appendAnd_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.and_bitPair' depends on axioms: [propext]
+'Paper6.C1.compile_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.compile_correct_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.precision_distinguishes' depends on axioms: [propext, Quot.sound]

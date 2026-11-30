@@ -1,0 +1,7 @@
+'Paper6.C1.tableRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.table_work_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.table_run_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.local_table_universality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.original_f1_uncontracted_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.pinQuery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper6.C1.original_oriented_pin_c1' depends on axioms: [propext, Classical.choice, Quot.sound]

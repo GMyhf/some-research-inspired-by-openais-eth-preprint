@@ -2,6 +2,8 @@
 
 These are the complete named checks in the official endpoint audits. The per-module probes are listed in the source manifest.
 
+The [current C1 and J8 statements](CURRENT_THEOREMS.md) are part of the Main source plan; the R119 endpoints listed below retain their original scope.
+
 ## Main
 
 [J2R119ProbabilityBridge](sources/main/J2R119ProbabilityBridge.lean)

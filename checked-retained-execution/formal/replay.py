@@ -160,6 +160,39 @@ def source_path(variant, module, row):
     return HERE / "sources" / layer / (module + ".lean")
 
 
+def current_main_sources(plans):
+    """Read the current Main extension without changing the R119 receipts."""
+    path = HERE / "current-main.json"
+    if not path.is_file():
+        return {}
+    data = load(path)
+    require(data.get("format") == 1, "unknown current source manifest")
+    current = data["sources"]
+    archive = plans["main"]["sources"]
+    require(not (current.keys() & archive.keys()), "current rows shadow R119 sources")
+    require(not (current.keys() & plans["binary"]["sources"].keys()),
+            "current main rows shadow binary sources")
+    require(all(row["layer"] == "main" for row in current.values()),
+            "unexpected current source layer")
+    for module, row in current.items():
+        file = source_path("main", module, row)
+        payload = file.read_bytes()
+        require(digest(payload) == row["sha256"], f"{module}: current SHA-256 mismatch")
+        body = payload.decode("utf-8-sig")
+        require(imports(body) == row["imports"], f"{module}: current imports mismatch")
+        require(PRINT_AXIOMS.findall(decomment(body)) == row["prints"],
+                f"{module}: current axiom probe list mismatch")
+    dependency_order({**archive, **current})
+    return current
+
+
+def exposed_plan(variant, plans):
+    historical = plans[variant]
+    if variant != "main":
+        return historical
+    return {**historical, "sources": {**historical["sources"], **current_main_sources(plans)}}
+
+
 def verify_sources():
     plans = read_index()
     used = set()
@@ -181,7 +214,11 @@ def verify_sources():
         require(set(plan["endpoints"]) <= index.keys(), f"{variant}: missing endpoint modules")
         dependency_order(index)
         print(f"{variant}: verified {len(index)} project sources and endpoint audit source", flush=True)
-    require(used == set((HERE / "sources").rglob("*.*")), "extra files in source layers")
+    current = current_main_sources(plans)
+    used.update(source_path("main", name, row) for name, row in current.items())
+    require(used == set((HERE / "sources").rglob("*.*")), "unregistered files in source layers")
+    if current:
+        print(f"main: verified {len(current)} current claim modules", flush=True)
     return plans
 
 
@@ -309,7 +346,7 @@ def setup(args):
 
 def replay(args):
     plans = verify_sources()
-    plan = plans[args.variant]
+    plan = exposed_plan(args.variant, plans)
     index = plan["sources"]
     scoped = bool(args.target)
     if scoped:
@@ -447,7 +484,7 @@ def main():
         else:
             dest=Path(args.output)
             dest.mkdir(parents=True,exist_ok=False)
-            for name,row in plans[args.variant]["sources"].items():
+            for name,row in exposed_plan(args.variant, plans)["sources"].items():
                 target=dest/(name+".lean")
                 shutil.copyfile(source_path(args.variant,name,row),target)
                 require(file_hash(target)==row["sha256"],f"exported source changed: {name}")
