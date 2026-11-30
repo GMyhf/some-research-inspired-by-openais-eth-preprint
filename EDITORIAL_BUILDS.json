@@ -13,11 +13,11 @@
     {
       "paper": "node-dependent-reconstruction/paper/editorial/paper_polynomial_recovery",
       "pages": 9,
-      "sha256": "44245c25f9e5554d985a4474f8042a3228c0ec47bf1be2aa07168d517e5fa40d",
-      "tex_sha256": "66148a11e1dc7f46503c2278bcd78a984f1e2e167b990d9b5d9d84f101ddbb6c",
-      "compiler": "Tectonic XeTeX/XDVIPDFMX",
+      "sha256": "a321c0489fdeb8cad2a2c5a4dcd9e4b74d0fa1e139d4c646c925be4fb9916ef5",
+      "tex_sha256": "2756fd609892d18c41df240bc235285cc28c54b36334afcfa5307bac1c38c55a",
+      "compiler": "XeLaTeX/XDVIPDFMX",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source"
+      "flags": "edited standard source; reader-facing verification wording"
     },
     {
       "paper": "ternary-local-recovery/paper/editorial/paper_ternary_codes",
@@ -31,29 +31,30 @@
     {
       "paper": "root-separation/paper/editorial/root_separation",
       "pages": 21,
-      "sha256": "a2d051edc6284a9a9278d941d6ab535d15f9d4b1ce02555e616e0be0efb81b1c",
-      "tex_sha256": "220105f361bf8a024a74db1fd3645b63bdd48c8eccaf3d248120f6e9195f9f71",
-      "compiler": "Tectonic XeTeX/XDVIPDFMX",
+      "sha256": "ee5a9ada99f7fc82cda7f813b8143d6ca958d2fc0a4c5a03aac8ce55696e2100",
+      "tex_sha256": "93b6d7c5abb7406a43bf149c70b95d989c4d5a1da191780c522ab0c7fdc06388",
+      "compiler": "XeLaTeX/XDVIPDFMX",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source"
+      "flags": "edited standard source; reader-facing verification wording"
     },
     {
       "paper": "rank-budget-barriers/paper/editorial/rank_budget_barriers",
       "pages": 45,
-      "sha256": "9d29478ee2bed3c8d22ec0a22332cd55152853d3ed676610aff1c62479057802",
-      "tex_sha256": "377f1429f157e2006f2ec12b8b9700ce857f993be6df4ddf9cf1ba36806fb378",
-      "compiler": "Tectonic XeTeX/XDVIPDFMX",
+      "sha256": "09c93332a55388d11f583a17507fa73afa5600620c7ab87b4c8a855e8ecc5feb",
+      "tex_sha256": "c3bdb6c5f9741d1c5f495b43b971b14e2f8ee835a0edad908e665a6d462bc69f",
+      "compiler": "XeLaTeX/XDVIPDFMX",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source"
+      "flags": "edited standard source; reader-facing verification wording"
     },
     {
       "paper": "checked-retained-execution/paper/Paper6_Reading",
       "pages": 80,
-      "sha256": "a1e56968623afda3a3792e4b4069d4a5544419b52539ae38650145f279adc2f5",
-      "tex_sha256": "b45e97c2dca339ff2036aec707b9d4d6f708d800cd8a1929f5e7db00fdc69398",
-      "compiler": "Tectonic XeTeX/XDVIPDFMX",
+      "sha256": "8465cc360d98eefaab107bb89dc38f9025b6de81a33935a2994e003bfab29034",
+      "tex_sha256": "c3fff763d7af4572e420e1198b2a2e0186ee50f72e0feb4bd5c0cbf20daf98b8",
+      "compiler": "XeLaTeX/XDVIPDFMX",
       "undefined_references_or_citations": false,
-      "flags": "offline public font setup"
+      "flags": "offline public font setup; reader-facing verification wording",
+      "typeset_tex_sha256": "9d96237ffa71a36be29dbd4bacc72dbe4e54079236ce30248cdc1aaceb53f5be"
     },
     {
       "paper": "sparse-interpolation/paper/editorial/Grenet",
@@ -66,5 +67,6 @@
     }
   ],
   "lean": "Published Lean sources and replay evidence were not modified or recompiled.",
-  "notes": "Compilation detects TeX/reference errors; it is not a new mathematical or Lean audit."
+  "notes": "Compilation detects TeX/reference errors; it is not a new mathematical or Lean audit.",
+  "display_revision_parent": "ffc507f96080f5f110d995c233130f38444fa90a"
 }

@@ -1,4 +1,4 @@
-# Scope of the single-run Gaussian addition
+# Scope of the same-run Bareiss formalization
 
 Source: [pinned Paper 3 §4.2](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/95ad3fb52aeac8376ba835b76987ef5f9d6156d6/reconstruction-studies/papers/paper_ternary_codes.tex#L497-L511).
 The source mathematical claim is deterministic time polynomial in the physical dimension D, slot count q, and rational label bit width L. This is in addition to the unchanged public build's independent direct coefficient compiler. The new path intentionally does not use that compiler or the previous scalar trace as its evaluator.

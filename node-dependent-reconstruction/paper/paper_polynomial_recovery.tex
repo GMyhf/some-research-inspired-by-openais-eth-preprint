@@ -622,7 +622,7 @@ converted into a lower bound on joint evaluation when a single operation
 can sum many fibers. Such a statement requires a cost model specifying
 the joint operation.
 
-The supplemental checker constructs feasible polynomial matrices first
+The executable checker constructs feasible polynomial matrices first
 and derives the minimal measurement row spaces containing their
 foreign-group restrictions. Using exact integer elimination, it verified
 61,824 mismatch inequalities on node and variable subsets and 120,864
@@ -703,8 +703,10 @@ Each old variable gains at most six occurrences and each new variable
 has three. Width increases to at most
 \(\max(3,\operatorname{width}(F))\). Other original sizes can be padded
 to a multiple of \(128\) using at most \(127\) extra variables pinned by
-unit clauses. The construction takes linear time when the graph is
-supplied. Lemma A.1 itself is an existence proof.
+unit clauses. With a legal graph edge list supplied, the construction uses a linear
+number of word-record operations in the size of the encoded formula and
+edge list. This excludes constructing or verifying the expander; it is not
+a bit-time claim. Lemma A.1 itself is an existence proof.
 
 When \(r\ge10\), a group contains at most \(2N/r\le n/2\) original
 variables. Find a balanced union of groups on \(V\) alone, and use the

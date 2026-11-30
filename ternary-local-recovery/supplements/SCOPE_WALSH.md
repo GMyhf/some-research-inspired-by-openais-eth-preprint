@@ -1,4 +1,4 @@
-# Paper 3: isolated, source-faithful follow-up
+# Paper 3: Walsh construction and recovery in Lean
 
 Base: public commit 95ad3fb52aeac8376ba835b76987ef5f9d6156d6 of
 dch-and-Elara/some-research-inspired-by-openais-eth-preprint.

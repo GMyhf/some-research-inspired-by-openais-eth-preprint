@@ -6,4 +6,4 @@ The high route requires distinct matched first-side rows, not distinct last-side
 
 ## Reproduction
 
-Use Lean 4.24.0 (`797c613eb9b6d4ec95db23e3e00af9ac6657f24b`), Mathlib `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`, and the matching prebuilt original proof objects and package imports. Run `./replay.ps1 -Lean <lean> -BaseLeanPath <ordered import directories>` with PowerShell 7. The script recompiles this supplement in a new directory, with warnings treated as errors. It does not rebuild the legacy baseline. See `audit/` and `SHA256SUMS.txt` for the original evidence and delivered-file hashes.
+Use Lean 4.24.0 (`797c613eb9b6d4ec95db23e3e00af9ac6657f24b`), Mathlib `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`, and the matching prebuilt original proof objects and package imports. Run `./replay.ps1 -Lean <lean> -BaseLeanPath <ordered import directories>` with PowerShell 7. The script recompiles these proof files in a new directory, with warnings treated as errors. It does not rebuild the legacy baseline. See `audit/` and `SHA256SUMS.txt` for the original evidence and delivered-file hashes.

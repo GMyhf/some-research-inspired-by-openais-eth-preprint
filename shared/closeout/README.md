@@ -1,8 +1,8 @@
-# 五篇公开论文：Lean 补证与复现
+# 五篇公开论文：Lean 形式化与复现
 
 公开 Lean 基线为 [95ad3fb](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/95ad3fb52aeac8376ba835b76987ef5f9d6156d6)。第 2 篇 [5a1bbd6](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/commit/5a1bbd6f48e111e59c380bb679a944fb6fdc3d43) 只明确了论文定理 6 的平衡布局前提，未改变任何 Lean 源。本目录是对公开项目的增量，不修改原论文或原证明。
 
-| 篇 | 补证 | 新模块／具名公理检查 |
+| 篇 | 形式化覆盖 | 新模块／具名公理检查 |
 |---|---|---:|
 | 1 | 任意删点集的式 (18)；原 §6.1 评值核、像、逐阶维数；γ=10；原区间和周期构造 (9)、(11)、(12)，同一周期集的尾部、预算和尖锐间距；原三值 Walsh 矩阵与插值矩阵同一方案；原 §7 约束空间及虚端点 | 13 / 89 |
 | 2 | 实际测量块的式 (9)；原 (H_j,I_j) 的滤过、(XI_{j-1}) 核与逐阶坐标约束；按论文原路线推出式 (7) | 8 / 42 |
@@ -22,16 +22,16 @@
 各份现有论文已经有证明的数学结论，不因省略另一条等价引理名或备选推导而计作未证。总数只计本次新增的模块和具名检查，不是论文实体定理的总数。
 
 
-## Replaying the supplements
+## Replaying the Lean proof sources
 
-Each numbered folder is a separate overlay, not a replacement for an existing
+Each proof-source group is compiled separately against its existing
 Lake project. First build the corresponding baseline from this repository
-using its committed toolchain and dependency pins. The current project roots are [boolean-cube](../../boolean-cube/) for Paper 1, [shared/reconstruction/formal](../reconstruction/formal/) for Papers 2–3, [root-separation/formal](../../root-separation/formal/) for Paper 4 and [rank-budget-barriers/formal](../../rank-budget-barriers/formal/) for Paper 5. Supplements live in each paper directory.
-In a new output directory on Lean's module search path, compile the overlay
+using its committed toolchain and dependency pins. The current project roots are [boolean-cube](../../boolean-cube/) for Paper 1, [shared/reconstruction/formal](../reconstruction/formal/) for Papers 2–3, [root-separation/formal](../../root-separation/formal/) for Paper 4 and [rank-budget-barriers/formal](../../rank-budget-barriers/formal/) for Paper 5. The proof sources are in their respective paper directories.
+In a new output directory on Lean's module search path, compile these proof
 files in their local import order, treating warnings as errors. Paper 5's
 P5OverlayPinnedSqZeroLib is a vendored support module from the pinned Mathlib;
 its license is included, and it is not in the authored-module count. The
 existing PDF and TeX files have not changed. SHA256SUMS.txt lists the exact
 published Lean source bytes.
 
-SHA256SUMS.txt is the historical receipt for the original supplement bundle, using its original paths. The Lean sources themselves live in their respective paper directories today.
+SHA256SUMS.txt is the historical receipt for the original proof-source bundle, using its original paths. The Lean sources themselves live in their respective paper directories today.

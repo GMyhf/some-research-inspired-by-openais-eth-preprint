@@ -1,14 +1,14 @@
-# Paper 5 additive coverage overlay (pinned 95ad3fb)
+# Paper 5 proof coverage and replay
 
-Baseline public commit: `95ad3fb52aeac8376ba835b76987ef5f9d6156d6`.
-This overlay does not change the public Git repository, the manuscript,
-or any other paper. The public TeX and the independently checked 44-page
-PDF already contain both same-route Section 8 constructions, the additional
-uncloned D case, and the latest layout/window supplements.
+The historical replay below is pinned to commit 95ad3fb52aeac8376ba835b76987ef5f9d6156d6.
+The manuscript includes the same-route constructions in Section 8, the
+uncloned D case, the direct MAIN window, and the all-packing theorem.
+See the [claim-to-declaration map](P5_CLOSEOUT_CROSSWALK_zh.md) for the joint
+source replay and its relationship to the manuscript.
 
-## Closed source matches
+## Correspondence with the manuscript
 
-- **§11 / supplemental packing theorem.** `eventual_every_collision_packing_root`
+- **§11 / visit bound for all qualifying packings.** `eventual_every_collision_packing_root`
   first chooses the threshold from the expansion constant, then accepts
   each sufficiently large finite nonempty loopless cubic graph, its given
   boundary expansion, and its monic source-degree, mod-2-irreducible
@@ -83,19 +83,18 @@ uncloned D case, and the latest layout/window supplements.
 
 ## Evidence and boundaries
 
-The new files are cold compiled by the exact pinned Lean 4.24.0 compiler
-with warnings as errors. The additive source artifacts are separate
-from the accepted public C17 and layout/window objects. The verification
-script checks the exact published manifest identity, the 609 accepted
-base rows, source digests of the five supplements, and all nine
-dependency revisions; it builds fresh objects for the named overlay
-modules only. Stdout, source and output object hashes are explicit.
+The recorded stage compiled the proof modules listed below with the
+pinned Lean 4.24.0 compiler and warnings as errors. Its verifier checked
+the published manifest, the 609 C17 records, the source digests of the
+five direct-window and packing modules, and all nine dependency revisions.
+That stage built fresh objects for the listed modules. The combined
+source replay is documented in the claim-to-declaration map. The recorded
+stdout, source files and output objects have digests.
 
 - The public statements now indicated by `P5A2One`,
   `P5A2Simultaneous` and `P5A2SimulRank` already supply actual
   generic-field Hankel and double-truncated basis/rank proofs.
-  Section 3's prose saying these were not separately checked is stale.
-  The present overlay does not change that prose.
+  Section 3 names the Lean declarations for both results.
 - **Explicit MAIN source extraction is a separate larger task, not a
   missing proof of a claimed end-to-end machine theorem.**
   `P5AlwaysSatOriginalTaylorFinite`, its sparse counterpart and
@@ -124,8 +123,8 @@ modules only. Stdout, source and output object hashes are explicit.
 - **D loop vs bit-cost:** `P5D1LiteralLedger` explicitly covers each
   slot of the root menu; it does not meter the internals of recursive
   contraction. The matching fixed-density bit upper bound stated in
-  §11 is an external theorem of the source paper, not a new assumption
-  or an upper bound proved by the present overlay.
+  §11 is an external theorem of the source paper. The Lean execution
+  statements charge visits under the literal loop interface.
 - **E1:** The public exact same-layout offset and word-fee proofs use
   arbitrary legal sign-group functions and preindexed graph-only
   edge lists. This does not identify those functions with native MAIN
@@ -138,7 +137,7 @@ modules only. Stdout, source and output object hashes are explicit.
   extraction. The public parity, source row and reached iterator
   results do not imply unrestricted exact counting or SAT hardness.
 
-## Replay of the additive files
+## Replay of these proof modules
 
 The accepted `summary.json` directories contain the input/source hashes,
 fresh output hashes and exact axiom reports. A source-only archive omits
@@ -151,13 +150,13 @@ The original fixture can be run independently with
 
 Release receipts:
 
-| Ready batch | New modules | Named axiom checks |
+| Recorded batch | Proof modules | Named axiom checks |
 |---|---:|---:|
 | `audit_p5overlay_core_a` | 3 | 7 |
 | `audit_p5overlay_d1_value_a` | 1 | 1 |
 | `audit_p5overlay_algebra_f` | 4 | 10 |
 | `audit_p5overlay_jet_examples_b` | 1 | 2 |
 | `audit_p5overlay_anchor_examples_b` | 1 | 2 |
-| Total new overlay | **10** | **22** |
+| Total in these batches | **10** | **22** |
 
-The support import is upstream Mathlib source, not a ninth authored module.
+The upstream Mathlib support import is outside the authored-module count.

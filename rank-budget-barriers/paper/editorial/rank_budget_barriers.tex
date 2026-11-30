@@ -293,7 +293,7 @@ class.
 
 \subsection{Provenance and review}\label{provenance-and-review}
 
-Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing. A separate source replay and a joint kernel audit accompany this edition. The final section pairs the two supplementary arguments with their Lean declarations.
+Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing. A separate source replay and a joint kernel audit accompany this edition. The final section names the Lean declarations for the direct MAIN window and the Appendix D layout quantifier.
 
 \section{Hermite transport, precision and matrix
 degree}\label{hermite-transport-precision-and-matrix-degree}
@@ -617,12 +617,15 @@ rank merely because it is one arithmetic gate. All these statements
 concern representations until an execution contract proves that paid
 operations must deliver the charged values.
 
-The basis expansion, group regrouping, dimension bound and direct-main
-terminal corollary are kernel-checked in
-\nolinkurl{FiniteAlgebraReadout.lean}. The exact Hankel rank, the
-rectangular quotient-basis identification and the explicit source
-extraction have the proofs above and in the source audit. They are not
-claimed as separately verified Lean statements.
+Lean verifies the basis expansion, group regrouping, dimension bound and
+direct MAIN terminal corollary in \nolinkurl{FiniteAlgebraReadout.lean}.
+For a single truncation, \nolinkurl{P5A2.one_pairing_hankel} and
+\nolinkurl{P5A2.one_pairing_rank} give the Hankel matrix and its exact
+rank. For the quotient by two powers, \nolinkurl{P5A2.twoEquiv},
+\nolinkurl{P5A2.simultaneous_basis_is_monomial} and
+\nolinkurl{P5A2.simultaneous_coordinate_rank} verify the rectangular basis
+and the coordinate readout ranks. Extracting the full source evaluator
+as a metered bit program is outside this algebraic formalization.
 
 \subsection{A complementary length bound for globally integral
 polynomials}\label{a-complementary-length-bound-for-globally-integral-polynomials}
@@ -2787,7 +2790,7 @@ inspected}\label{primary-references-inspected}
 \end{itemize}
 
 \section{Formal verification and reproduction}\label{formal-verification-and-statement-coverage}
-The Lean source index and tooling accompany the paper. The frozen replay counts and axiom audit are recorded in Appendix~\ref{app:frozen-replay-audit} and refer to the archived verification bundle. External expander existence and the source evaluator's published bit-time upper bound enter as cited mathematical results. The supplement proves the visit lower bound directly for each selected layout.
+The Lean source index and tooling accompany the paper. The frozen replay counts and axiom audit are recorded in Appendix~\ref{app:frozen-replay-audit} and refer to the archived verification bundle. External expander existence and the source evaluator's published bit-time upper bound enter as cited mathematical results. Sections 11 and \ref{sec:window-and-layout} give the literal visit bound under the stated layout hypotheses.
 
 \section{Source coverage matrix}\label{source-coverage-matrix}
 
@@ -3110,10 +3113,15 @@ The pin and rank steps are \nolinkurl{every_packing_pin_domination}
 and \nolinkurl{every_collision_packing_visits}.
 The threshold and the visit ledger for the very same selected layout
 occur together in \nolinkurl{eventual_every_printed_root}.
+The uniform threshold for any collision-certified packing is
+\nolinkurl{eventual_every_collision_packing_root}.
+The correct model-count residue and the visit bound on the same root
+agenda are linked by
+\nolinkurl{eventual_collision_root_same_agenda_count_and_visits}.
 
 
 \appendix
 \section{Frozen replay and axiom audit}\label{app:frozen-replay-audit}
-The frozen C17 project consists of 609 Lean modules. A fresh replay using Lean 4.24.0 and the pinned Mathlib revision checks 2,908 distinct named axiom reports. The direct-window and packing supplements added five modules with ten named checks. The same-route constructions add 29 independently compiled modules and 125 named checks. All 643 project modules were imported into one environment. The combined audit traversed 12,664 declarations, including 8,370 theorem declarations. It found zero locally declared axioms. The complete transitive axiom set is \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The source bundle includes toolchain pins, the audit driver, and the output.
+The verification record covers 643 modules using Lean 4.24.0 and the pinned Mathlib revision. A clean source replay of 609 modules produced 2,908 named axiom reports. The five modules on the direct MAIN window and Appendix D packing produced ten named reports, and the 29 modules on the same-route constructions produced 125. All 643 project modules were imported into one environment. The combined audit traversed 12,664 declarations, including 8,370 theorem declarations. It found zero locally declared axioms. The complete transitive axiom set is \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The source bundle includes toolchain pins, the audit driver, and the output.
 
 \end{document}

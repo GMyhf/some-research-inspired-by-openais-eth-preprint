@@ -1,8 +1,8 @@
-# Paper 1 Lean coverage overlay
+# Paper 1: Lean theorem coverage
 
-Base: [public commit `95ad3fb52aeac8376ba835b76987ef5f9d6156d6`](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/commit/95ad3fb52aeac8376ba835b76987ef5f9d6156d6), [published TeX](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/95ad3fb52aeac8376ba835b76987ef5f9d6156d6/paper/paper.tex). The public paper and its original Lean sources are unchanged. This source-only overlay supplements the faithful existing A/B/C/(5) results; it does not change any model or claim.
+Base: [public commit `95ad3fb52aeac8376ba835b76987ef5f9d6156d6`](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/commit/95ad3fb52aeac8376ba835b76987ef5f9d6156d6), [published TeX](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/95ad3fb52aeac8376ba835b76987ef5f9d6156d6/paper/paper.tex). The public paper and its original Lean sources are unchanged. These source files record Lean declarations for the original A/B/C/(5) proof routes without changing any model or claim.
 
-## Source-faithful additions
+## Lean declarations matched to the manuscript
 
 All declarations are in `LocalReconstruction.Paper1Coverage`.
 
@@ -19,14 +19,17 @@ All declarations are in `LocalReconstruction.Paper1Coverage`.
 | A's sorted gap formula and budget edge cases, TeX 99–107, 228–230, 266 | `Paper1VirtualGaps.lean`: `gap_eq_printed_virtual_width`, `signed_gap_eq_printed_virtual_width`, `original_budget_keeps_a_layer`, `full_walsh_budget_degree_zero` | Actual adjacent shifted endpoints in the finite set, signed largest difference minus two when a retained layer exists, a proof of that premise under the original real budget, and existence of a degree-zero scheme at integer budget at least 2^q. |
 | One literal matrix construction for §3.2/§4.2, TeX 198–216, 242–264, 409 | `Paper1LiteralAssembly.lean`: `exact_spectral_matrix_eq8`, `literal_periodic_matrix_scheme` | The ternary C has exactly the row count of the original residue-class deletion set and that Walsh row space, the expected flip and permutation invariance, and the **specified** P spectral matrix of its **specified** interval polynomials meets the original matrix condition with degree h−2. The conclusion does not silently substitute a padded or cheaper-residue construction. |
 
-## Replaying the overlay
+## Replaying the Lean sources
 
-The release contains only Lean source, receipts, and replay/support files. It does not contain any OLEAN binaries. The pinned public baseline must have been built with Lean 4.28.0 and the Mathlib revision in its official manifest, `8f9d9cff6bd728b17a24e163c9402775d9e6a365`. This was verified on Windows. Point the replay at the baseline and installed 4.28.0 directory if different from its local defaults:
-
-    .\replay.ps1 -Tag fresh -Baseline PATH_TO_BUILT_PUBLIC_CHECKOUT -Toolchain PATH_TO_LEAN_4_28 -Modules (Get-Content .\MODULES.txt)
-
-The supplied receipts used empty output folders for the reported overlay phases. Reused public baseline dependencies were from the pinned release build, not rebuilt in this run; all 25 original source digests, the Lean binary version, the manifest pin, and the actual Mathlib HEAD were checked (HEAD in the latest witness replays). Module inputs were hashed before and after. Every reported new top-level proof was checked with `-j1 -DwarningAsError=true`; accepted axiom dependencies are only `propext`, `Classical.choice`, `Quot.sound`. The replay rejects missing named reports, new declared axioms, and placeholders. `CHECKS.json` is the phase inventory; `SOURCE_RELEASE.sha256` hashes every shipped file apart from the manifest itself.
+Build the [BooleanCube Lean project](../) with its pinned toolchain and
+Mathlib revision. For the section files listed here, follow the source
+replay procedure in the [shared verification guide](../../shared/closeout/README.md#replaying-the-lean-proof-sources).
+Use an empty object directory for these files, reuse only the matching
+pinned prerequisite objects, compile in import order with
+`-DwarningAsError=true`, and inspect reported axiom dependencies. The
+published declarations and the independent replay record are linked
+from the [paper's main page](../README.md).
 
 ## Scope
 
-There is no remaining missing theorem-level mathematical claim identified in the original coverage audit. The existing A, B, C and (5) remain exact. The previously missing standalone mathematical assertions (18), the §6.1 image/filtration chain, and the independent description and dimension of the input H_j are now explicit, and the difference between alternative proofs and literal construction is resolved for (9), (11), and (12). The intermediate display (15) still uses the equivalent normalized logarithmic Gaussian calculation rather than a separately named direct display; (22) is the local intermediate limit in the proof of (21), not an additional public declaration. These are presentation/proof-route differences, not an unverified change in a statement's hypotheses, constants, or result. The open exact second-order endpoints remain open. Nothing was committed or published.
+There is no remaining missing theorem-level mathematical claim identified in the original coverage audit. The existing A, B, C and (5) remain exact. The previously missing standalone mathematical assertions (18), the §6.1 image/filtration chain, and the independent description and dimension of the input H_j are now explicit, and the difference between alternative proofs and literal construction is resolved for (9), (11), and (12). The intermediate display (15) still uses the equivalent normalized logarithmic Gaussian calculation rather than a separately named direct display; (22) is the local intermediate limit in the proof of (21), not an additional public declaration. These are presentation/proof-route differences, not an unverified change in a statement's hypotheses, constants, or result. The open exact second-order endpoints remain open.

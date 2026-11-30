@@ -1,6 +1,6 @@
 # Theorem index
 
-The entries link to checked declarations and their hypotheses. The [full index](verification/declarations.tsv) lists all 3,043 named project checks.
+The entries link to checked declarations and their hypotheses. The [kernel-check index](verification/declarations.tsv) lists the 3,043 named checks in the main build. The [proof coverage and replay record](supplements/P5_CLOSEOUT_CROSSWALK_zh.md) maps the manuscript to the formal statements and records the checks across the proof files.
 
 ## §2, scaled Hermite and independent errors
 
@@ -28,6 +28,8 @@ The entries link to checked declarations and their hypotheses. The [full index](
 - [Paper5.GenericReadout.cut_readout_rank](formal/P5GenericReadoutCut.lean)
 - [Paper5.GenericReadout.ordinary_interpolate](formal/P5GenericReadoutUni.lean)
 - [Paper5.GenericReadout.ordinary_interpolate_rectangle](formal/P5GenericReadoutGrid.lean)
+- [P5A2.one_pairing_hankel](formal/P5A2One.lean#L15-L24) and [P5A2.one_pairing_rank](formal/P5A2One.lean#L46-L65)
+- [P5A2.twoEquiv](formal/P5A2Simultaneous.lean), [P5A2.simultaneous_basis_is_monomial](formal/P5A2SimulRank.lean#L39-L48) and [P5A2.simultaneous_coordinate_rank](formal/P5A2SimulRank.lean#L51-L68)
 
 ## §4.5, both MAIN providers, one input family
 
@@ -73,7 +75,7 @@ The entries link to checked declarations and their hypotheses. The [full index](
 - [Two prescribed retained coordinates of one cloned D packing, with active centers, native precision and exact count](formal/P5HybridDOnlyPrinted.lean)
 - [Levels 0 and 1 of one uncloned D packing, the original model count and root contraction](formal/P5HybridDUnclonedSource.lean)
 - [Eventual uncloned size guards](formal/P5HybridDUnclonedParams.lean), [tensor-file count](formal/P5HybridDUnclonedCount.lean) and [uncloned bucket-scan fee](formal/P5HybridDUnclonedScan.lean)
-- [Separate check of uncloned register precision](verification/UnclonedPrecision.lean) and [its named axiom output](verification/UnclonedPrecision.txt)
+- [Native register precision at every active uncloned root center](verification/UnclonedPrecision.lean) and [its named axiom output](verification/UnclonedPrecision.txt)
 
 ## §10, quadratic hashes
 
@@ -93,3 +95,6 @@ The entries link to checked declarations and their hypotheses. The [full index](
 - [Paper5.D1Literal.every_packing_pin_domination](formal/P5EveryCollisionPacking.lean)
 - [Paper5.D1Literal.every_collision_packing_visits](formal/P5EveryCollisionPacking.lean)
 - [Paper5.D1Literal.eventual_every_printed_root](formal/P5EveryPrintedRoot.lean)
+- [Paper5.D1Literal.eventual_every_collision_packing_root](supplements/P5OverlayEventualCollision.lean)
+- [Paper5.D1Literal.eventual_collision_root_same_agenda_count_and_visits](supplements/P5OverlayD1ValueAndVisits.lean)
+- [Paper5.D1Literal.oldRow_dispatch_selects_clause_network](supplements/P5D1PrintedDispatcher.lean)

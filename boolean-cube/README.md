@@ -4,7 +4,7 @@ Chuhang Ding (Peking University)
 
 [PDF](paper/paper.pdf) · [LaTeX source](paper/paper.tex) · [AI disclosure](../AI_DISCLOSURE.md)
 
-[Lean source](BooleanCube/) · [Theorem index](FORMALIZATION_SCOPE.md) · [Verification record](VERIFICATION.md) · [Supplement coverage](supplements/COVERAGE.md)
+[Lean source](BooleanCube/) · [Theorem index](FORMALIZATION_SCOPE.md) · [Verification record](VERIFICATION.md) · [Lean coverage map](supplements/COVERAGE.md)
 
 Run from this directory:
 

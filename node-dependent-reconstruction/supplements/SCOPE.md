@@ -1,6 +1,6 @@
-# Paper 2: literal Section 4 filtration overlay
+# Paper 2: Section 4 filtration in Lean
 
-This is an isolated supplement for Paper 2, the node-dependent reconstruction
+These sources cover the printed Section 4 filtration in the node-dependent reconstruction
 manuscript under `reconstruction-studies`. It changes neither the published Lean
 theorems nor the manuscript. The imported project's Lean bytes are pinned to
 `95ad3fb52aeac8376ba835b76987ef5f9d6156d6`. The subsequent balance-wording
@@ -9,7 +9,7 @@ revision does not change the Section 4 equations treated here.
 The audit found that the published Lean already proves Theorem 4 with the
 same original hypotheses, via an independent slot-kernel map. It did not
 state the printed filtration's codimension assertion as its own theorem.
-This overlay formalizes that assertion directly and then checks the rest of
+These declarations formalize that assertion directly and then check the rest of
 the printed dimension argument. It does not infer a missing theorem from a
 clean build or infer Eq. (9) from Theorem 4.
 
@@ -55,16 +55,9 @@ claimed by this overlay.
 
 ## Replay
 
-Run `replay_paper2_overlay.py` in Python 3, passing
-`--published-formal <published checkout>/reconstruction-studies/formal`,
-`--lean <path to pinned Lean 4.24.0>`, and
-`--out <fresh writable result directory>`. The script checks the exact
-compiler commit and Lake Mathlib revision. It checks the SHA-256 of every
-used original module against the public source manifest, excludes old
-project objects, and builds all selected sources serially. Only pinned
-Mathlib and transitive third-party build objects are reused. The summary
-reports original and overlay rows separately, including exact source,
-object and log SHA-256 values and the axiom sets. An original source
-without an internal `#print axioms` still must compile; checked overlay
-exports list their allowed standard dependencies explicitly.
-
+Build the [shared pinned Lean project](../../shared/reconstruction/formal/).
+Compile the paper's section sources in a fresh object directory in
+their local import order, with warnings treated as errors. See the
+[shared verification guide](../../shared/closeout/README.md#replaying-the-lean-proof-sources).
+The historical replay used matching pinned Mathlib and third-party
+dependency objects; the section proof objects were built from source.

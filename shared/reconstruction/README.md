@@ -1,6 +1,6 @@
 # Shared Lean project for Papers 2 and 3
 
-The two papers share one pinned Lean project, test suite, and verification record. The manuscripts and paper-specific supplements live in their respective paper directories.
+The two papers share one pinned Lean project, test suite, and verification record. The manuscripts and paper-specific Lean proofs live in their respective paper directories.
 
 | Preprint | Main result |
 | --- | --- |
