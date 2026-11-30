@@ -1,0 +1,12 @@
+'Paper7.DiagonalCompose.ChronologyFastHeader.requests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologyFastHeader.valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologyFastHeader.leafClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologyFastHeader.bareFromSigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologyFastHeader.completeFromSigned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologyFastHeader.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologyFastHeader.withScalePrinted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologyFastHeader.withScaleBounds' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Paper7.DiagonalClockAudit.HistogramSlice.read' depends on axioms: [propext, Classical.choice, Quot.sound]

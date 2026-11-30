@@ -1,0 +1,156 @@
+{
+  "status": "INTEGRATED_KERNEL_REPLAYED",
+  "sha256_algorithm": "SHA-256",
+  "proof_module_receipts": [
+    {
+      "module": "ChronologyFastHeader",
+      "source_sha256": "1c061e89213b23ce16ac68038d84b51fd8f64905f40e3770a5e70a3c86c8187f",
+      "lean_object_sha256": "846f7577def93b60ca38fb0517d55c1e9040ef19e83abb81eef6f4f8f08c1862",
+      "compile_log_sha256": "9668876381dc3c7ba17b67931147f071805ed4cf172cfee3392998f73b3499d8",
+      "exit": 0
+    },
+    {
+      "module": "HistogramFastHeaderCore",
+      "source_sha256": "7873732872db65835ca52f1be2be8767e8764113f99d74e296aad88cc35ac834",
+      "lean_object_sha256": "f7004ca10799660e5303d2bfc3d0a39806fc5802e40095b690fdfe4718150070",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": 0
+    },
+    {
+      "module": "HistogramFastHeader",
+      "source_sha256": "6fc24f0aa0dd3658779d35a28a9c1ac353b0f2ec3602330c8fa0716472862520",
+      "lean_object_sha256": "202273ce63332c411221174ee3f071a4bd9dd5d5f75ea33f72c018754b6a541b",
+      "compile_log_sha256": "17aa301e3047b8d3beb974151960b42cfff58fe7f3b2dcc8a97687f6ebb1952c",
+      "exit": 0
+    },
+    {
+      "module": "HistogramDigits",
+      "source_sha256": "cbe615d03bba7757b0ac80a86d1f1a0275b1e06d9fd960018e8393ef782af9e4",
+      "lean_object_sha256": "24541e68d413a5fc55f504518867bf5f1e613ee2e3f478a2b0ef50b20be12aee",
+      "compile_log_sha256": "8cf10a18e755cbf31429b5800d5a49f3c22af5de4e790a303e1c5e8f83a0ac2a",
+      "exit": 0
+    },
+    {
+      "module": "HistogramSemiring",
+      "source_sha256": "751849655880840831d1dacbf523011824cba53ac8f6ed7b1bc59d9f69de0e97",
+      "lean_object_sha256": "1ad9e200a31250cee5760a1b553e720e9c47e42b3f159d097facbb87edc4bdb5",
+      "compile_log_sha256": "fc7eaea7a97eb184fa9775ebae8238f014faa617e089de0dddb2cbc6078933a6",
+      "exit": 0
+    },
+    {
+      "module": "HistogramEntryFile",
+      "source_sha256": "5b1eea325ec084c018e99373f7d2480428b453bafc80fc0aca62b5011830212f",
+      "lean_object_sha256": "ee47e083227c430f357879b57a356556869904e21f0dd2ac6e80aa4bd2d5da71",
+      "compile_log_sha256": "63428f9c5afa27df9caab308b5f9474d6e112637eef5e5d2971931e18bdf8500",
+      "exit": 0
+    },
+    {
+      "module": "HistogramDispatch",
+      "source_sha256": "cf95be2a70ff2f786e31b9f1c437052bce69e35d621c413856be67a1b0fda8e1",
+      "lean_object_sha256": "facabe32b2ac7545d1e0e376ed1bec0ceaee861db78ebdc5f881e988dd1fa261",
+      "compile_log_sha256": "51469312e2502cacb37ed6e981bf8647dcf767cd330741f12ab56e4de14589a3",
+      "exit": 0
+    },
+    {
+      "module": "HistogramSlice",
+      "source_sha256": "3586a7d458a25efcd4df3c203643958c30c41af8b8f300c96f81b27ea64da724",
+      "lean_object_sha256": "a780650a725eb5cf9e4a961c699e0fd6c8121905f800e21014b4664a34da6a6d",
+      "compile_log_sha256": "56ed2efba0a983deb481467a2fe78ec514feeacb407f964a92349ac19d6f7b27",
+      "exit": 0
+    },
+    {
+      "module": "HistogramPostprocessor",
+      "source_sha256": "c407e088e40da92d028a53f6706e4f0cc9efadd3ecd454306036943f533eda24",
+      "lean_object_sha256": "954037889cfa71dd88a6b4aaa8fcce7266b598bc5113c6351769c619613c471d",
+      "compile_log_sha256": "e265e85e4aa4a8f1162232796fe8f0b00100eec351ece675ff8ea11a7199b322",
+      "exit": 0
+    },
+    {
+      "module": "HistogramPostPublic",
+      "source_sha256": "7f0003a03129ff4aeb6716c5c67345027b55e67d6f08a6a1d7166a47723389fd",
+      "lean_object_sha256": "3ffb20d9d4ff968c6bf112c17b4c98874d71f87f32fa9f4277b297468b804f03",
+      "compile_log_sha256": "9a5a864937bca85eda7ef64d8766b2ba4d850365960aec96a725361d7a120c1c",
+      "exit": 0
+    },
+    {
+      "module": "HistogramFastCompose",
+      "source_sha256": "d3bc4c07b3fcb49c7a872f28738331c2a52b0dc0e57afb81b7d391d3135532bf",
+      "lean_object_sha256": "ae3a5dd771af23121298d9b09839457c36816e4e022d0256567c2b3f4c743dcd",
+      "compile_log_sha256": "572d62d9871c5b37f85c2609e1f610a86f4b7a21fb30fe2dc4985ffc66d74675",
+      "exit": 0
+    },
+    {
+      "module": "HistogramRowSemantics",
+      "source_sha256": "53e512afe611bb6aa845701ff88075d09b051439905ac4f1b5bc3a4205997ce3",
+      "lean_object_sha256": "1f623899c902264d88ce447aba03fa9f3fbcdcea7bd5cdf46bbdbea866437525",
+      "compile_log_sha256": "7d657e6655c385908a12609d1d0f4c3900fdaf9a6092ad3a850a38a56a7ed321",
+      "exit": 0
+    },
+    {
+      "module": "HistogramActualDispatch",
+      "source_sha256": "294acff566f4abf80faeb939426057a53ae37d18c18f244bc95c14dfa15e666c",
+      "lean_object_sha256": "53366e48cc32603f703c8253221d9ff56a39c8e89c96738fba2400a3a52628ba",
+      "compile_log_sha256": "d3f2d357da92ecc75cead728a1eb570dc8b01e4df92b40da0a410865ca2f9869",
+      "exit": 0
+    },
+    {
+      "module": "HistogramNativeCompose",
+      "source_sha256": "0285f029296cdb1e33393265be2dcb2a6d1473d647d8fb7b292a85b93d9bd46d",
+      "lean_object_sha256": "76535fbee4a3ad6532676ce1cb1370281c81df7d3169bdfe1f676a6eaa46ef08",
+      "compile_log_sha256": "ab81385b20b3b1c1761a470d57287e279826a02176f68fc35e2d5d68c7b294a3",
+      "exit": 0
+    },
+    {
+      "module": "HistogramPacketEndpoint",
+      "source_sha256": "8ee562c2a65cfa94bfa159cab65dd177fe3fafece35c2bbccd9b40e554059576",
+      "lean_object_sha256": "02ff587b1abff20b6bd3afc1325f3e7a0bac56b0f4f2aa62ce11dfb236c2862d",
+      "compile_log_sha256": "d578a5f0bedecff3f3839061ea8eca7ca1a09bea73ee69a06b091a120574b1c1",
+      "exit": 0
+    }
+  ],
+  "pending": [],
+  "successful_audits": [
+    {
+      "run": "accepted-baseline-pair",
+      "stdout_sha256": "924cf667d35d203ccfaf677472825c8c63a97f13225b7a62fb6cfa3f75e729af"
+    },
+    {
+      "run": "histogram-dispatch-core-audit",
+      "stdout_sha256": "80f8211c004dc615ff9a61ac23ed9adc6e587ce4f51292595db3f15bc390cf71"
+    },
+    {
+      "run": "histogram-stage-verified-audit",
+      "stdout_sha256": "1140d4e9d7f7a0f7aca1aa73a3f3266746a2866c527dd87cdc129bf42e4b3ecf"
+    },
+    {
+      "run": "fast-bridges-header-word-2",
+      "stdout_sha256": "6ce693f8abcf473ce09cc5358319d621deea58da18a2d9405a81b0683772dadc"
+    },
+    {
+      "run": "histogram-postpublic-author-5",
+      "stdout_sha256": "2839ed31b24ace8117f1d1d2e5b432ec57e29adde0e61d4c99908cffc2d00225"
+    },
+    {
+      "run": "histogram-native-packet-resume3",
+      "stdout_sha256": "4b8dd948d5df01126eeeec537857eeaa6215bbd096be4cf46bb9f6ae9451833b"
+    }
+  ],
+  "theorems_claimed_when_integrated_pass": [
+    "Paper7.DiagonalCompose.HistogramNativeCompose.compact_chronological_count",
+    "Paper7.DiagonalCompose.HistogramNativeCompose.compact_chronological_packet"
+  ],
+  "standard_allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "base_project": "frozen CP131 + accepted chronological provider; existing objects reused",
+  "new_source_replay": "strict Lean 4.24.0 -DwarningAsError=true",
+  "publication_changed": false,
+  "pinned_accepted_objects": {
+    "Paper7.NativeDfsOriginalRate": "77d9bb393af21b44c9e74e1052e721fa4c43a9e42a37378179727aa364e825fe",
+    "CanonicalPacketFullClock": "1ddbb1c09042a6d3f155819cb0828d590c34604ecdbc602ab1c0b998e7014bc6"
+  },
+  "frozen_CP131_source_sha256": "925dd58ad3ba699dd1dee96d89614f4213963570d19c5d349b62234eedef48eb",
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+}

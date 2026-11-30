@@ -1,0 +1,6 @@
+'Paper7.DiagonalCompose.HistogramFastHeader.nativeCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.HistogramFastHeader.nativeBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.HistogramFastHeader.radixPrinted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.HistogramFastHeader.jetsPrinted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.HistogramFastHeader.nativePrinted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.HistogramFastHeader.fromSigned' depends on axioms: [propext, Classical.choice, Quot.sound]

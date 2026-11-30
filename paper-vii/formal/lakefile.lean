@@ -76,5 +76,5 @@ lean_lib VerifiedClaims where
     `QueryFrame, `RawOwnerTape, `ScheduleClock, `SectionNoWrapInteger,
     `SectionPermittedChoice, `SectionPhysicalCoreSupport, `SectionPhysicalNumbering, `SevenFieldChronologyQuery,
     `VacantFrozenAlignment, `VacantSeatSerialization, `WireDomainDispatch, `WriterInterfaceSeparation,
-    `ZeroPruning
+    `HistogramNativeCompose, `HistogramPacketEndpoint, `ZeroPruning
   ]

@@ -1,0 +1,5 @@
+'Paper7.DiagonalCompose.HistogramFastCompose.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.HistogramFastCompose.answer_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.HistogramFastCompose.histogram_recursive_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

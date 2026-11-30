@@ -1,0 +1,50 @@
+MODULE HistogramNativeCompose: 8 declarations, 6 theorems
+MODULE HistogramPacketEndpoint: 1 declarations, 1 theorems
+MODULE HistogramActualDispatch: 9 declarations, 5 theorems
+MODULE HistogramRowSemantics: 36 declarations, 23 theorems
+MODULE HistogramFastHeader: 12 declarations, 12 theorems
+MODULE HistogramPostPublic: 15 declarations, 7 theorems
+MODULE HistogramPostprocessor: 11 declarations, 6 theorems
+MODULE HistogramSlice: 1 declarations, 1 theorems
+MODULE HistogramSemiring: 53 declarations, 35 theorems
+MODULE HistogramEntryFile: 5 declarations, 4 theorems
+MODULE HistogramDispatch: 5 declarations, 2 theorems
+MODULE HistogramDigits: 1 declarations, 1 theorems
+MODULE HistogramFastHeaderCore: 6 declarations, 0 theorems
+MODULE ChronologyFastHeader: 21 declarations, 15 theorems
+MODULE HistogramFastCompose: 9 declarations, 5 theorems
+CHECK Paper7.DiagonalCompose.HistogramNativeCompose.compact_chronological_count : ∀ (rank p H dt : ℕ) (full : Bool),
+  ∃ Z o C e K,
+    ∀ (q : Paper7.DiagonalCompose.MeasuredEdges.SignedThree),
+      have h := Paper7.DiagonalCompose.ChronologicalConcrete.exactProblem p H dt full q;
+      ∃ t,
+        ↑t ≤
+            ↑(Paper7.DiagonalCompose.HistogramNativeCompose.polynomialFee C e q) *
+              Paper7.NativeDfsActive.Rate.gain K (max 1 h.g.E)
+                (Paper7.DiagonalCompose.ChronologyFastHeader.positiveDegree h) ∧
+          Paper7.NativeDfsControl.FileCall.Returns Z o
+            (Paper7.CircuitLanguages.Fields.word
+              (Paper7.DiagonalCompose.MeasuredEdges.ChronologyPhysical.signedBytes q))
+            (Paper7.CircuitLanguages.Fields.word
+              (Paper7.BitStream.low (q.n + 1) (Paper7.DiagonalCompose.ChronologicalConcrete.normalCount q) []))
+            t
+            (Paper7.DiagonalCompose.HistogramNativeCompose.polynomialFee C e
+              q) axioms=[propext, Classical.choice, Quot.sound]
+CHECK Paper7.DiagonalCompose.HistogramNativeCompose.compact_chronological_packet : ∀ (rank p H dt : ℕ) (full : Bool),
+  ∃ Z o C e K,
+    ∀ (q : Paper7.DiagonalCompose.MeasuredEdges.SignedThree),
+      have h := Paper7.DiagonalCompose.ChronologicalConcrete.exactProblem p H dt full q;
+      ∃ t,
+        ↑t ≤
+            ↑(Paper7.DiagonalCompose.HistogramNativeCompose.polynomialFee C e q) *
+              Paper7.NativeDfsActive.Rate.gain K (max 1 h.g.E)
+                (Paper7.DiagonalCompose.ChronologyFastHeader.positiveDegree h) ∧
+          Paper7.NativeDfsControl.FileCall.Returns Z o
+            (Paper7.CircuitLanguages.Fields.word
+              (Paper7.DiagonalCompose.MeasuredEdges.ChronologyPhysical.signedBytes q))
+            (Paper7.CircuitLanguages.Fields.word
+              (Paper7.DiagonalCompose.HistogramFastCompose.targetWord rank p H dt full q))
+            t
+            (Paper7.DiagonalCompose.HistogramNativeCompose.polynomialFee C e
+              q) axioms=[propext, Classical.choice, Quot.sound]
+AUDITED modules=15 declarations=193 theorems=123 transitiveAxioms=[propext, Quot.sound, Classical.choice]

@@ -1,0 +1,4 @@
+'Paper7.DiagonalClockAudit.HistogramPostprocessor.wordPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramPostprocessor.matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramPostprocessor.digitFile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramPostprocessor.post' depends on axioms: [propext, Classical.choice, Quot.sound]

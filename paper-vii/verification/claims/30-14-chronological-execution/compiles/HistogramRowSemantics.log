@@ -1,0 +1,15 @@
+'Paper7.DiagonalClockAudit.HistogramRowSemantics.original_soft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramRowSemantics.scheduled_histogram_answer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramRowSemantics.native_histogram_answer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramRowSemantics.spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramRowSemantics.variable_star_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramRowSemantics.left_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalClockAudit.HistogramRowSemantics.right_value' depends on axioms: [propext, Classical.choice, Quot.sound]

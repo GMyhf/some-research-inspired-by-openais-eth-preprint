@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.HistogramNativeCompose.compact_chronological_packet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
