@@ -1,0 +1,3 @@
+'SharpUpper.Canonical.Physical.CPCursor.step_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.skip_row_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.count_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

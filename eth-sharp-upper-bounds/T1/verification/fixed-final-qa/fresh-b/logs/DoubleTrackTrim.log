@@ -1,0 +1,7 @@
+'SharpETH.PortTrim.actual_nonzero' depends on axioms: [propext, Quot.sound]
+'SharpETH.PortTrim.actual_zero' depends on axioms: [propext, Quot.sound]
+'SharpETH.PortTrim.classify_none' depends on axioms: [propext]
+'SharpETH.PortTrim.classify_some' depends on axioms: [propext]
+'SharpETH.PortTrim.actual_all' depends on axioms: [propext, Quot.sound]
+'SharpETH.PortTrim.actual_empty' depends on axioms: [propext, Quot.sound]
+'SharpETH.PortTrim.all_prefix_head' depends on axioms: [propext, Classical.choice, Quot.sound]

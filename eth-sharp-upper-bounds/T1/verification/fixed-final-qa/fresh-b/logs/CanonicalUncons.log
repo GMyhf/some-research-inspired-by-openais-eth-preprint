@@ -1,0 +1,2 @@
+'SharpUpper.Canonical.Physical.CPCursor.prints_unframe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.prints_uncons' depends on axioms: [propext, Classical.choice, Quot.sound]

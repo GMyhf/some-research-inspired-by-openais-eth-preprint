@@ -1,0 +1,2 @@
+'SharpETH.Fixed.Producer.key_encoding_exact' depends on axioms: [propext]
+'SharpETH.Fixed.Producer.physical_external_occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'SharpETH.Ordinary.shifted_count_printer' depends on axioms: [propext, Classical.choice, Quot.sound]

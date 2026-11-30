@@ -1,0 +1,2 @@
+'SharpETH.Fixed.ConcreteNative.exact_counts_at_native_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.actual_D1_count_word' depends on axioms: [propext, Classical.choice, Quot.sound]

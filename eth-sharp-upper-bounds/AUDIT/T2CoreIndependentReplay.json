@@ -1,0 +1,38 @@
+{
+  "status": "strict-pass",
+  "filtered_paths": {
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\native-descriptor-keyed-136": "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\T2CoreIndependentReplay\\fresh-01\\filtered-0",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\lean-cache-coalesce-143\\segment-0": "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\T2CoreIndependentReplay\\fresh-01\\filtered-1"
+  },
+  "scope": "Fresh source replay of three actual dense kernel terminal modules in topological order; pinned verified earlier dependencies including CP74, not full transitive or upstream replay",
+  "modules": [
+    {
+      "module": "NativeModeDenseRun",
+      "source": "6F758E7793BC9E2F9C2EF073FCA478E22E7CF555815D4576F8ED155910F28931",
+      "source_receipt": "D70DEFD31C8E7DEF765174EE076F9CA0BD4A6432B93BEBA41FFE8B833C5CB804",
+      "log": "5967F996B1FF9614B0DFABE290010B104819760E9594748D427AB2EBE5EF2623",
+      "new_object": "75F4F691728595CC79CAF49D21771F7E07953B230987466466AC994F46B18FE8",
+      "prior_object": "9CC86AC6836E14BA17C907C25DCA6404F4D02FAF3F67AEDBC0A988415A7D244F",
+      "direct_audits": 3
+    },
+    {
+      "module": "NativeModeModeChargeTransfer",
+      "source": "F2663A34578B0A454129A42FD7B7D7A9FBE7E7AF0F791E265C38AA6E5EC2FAB6",
+      "source_receipt": "DAA4DB086D3402D79679FA7E2AF1EAAC18D0D1701F612330FB2DAF59F37A5B1A",
+      "log": "3F24F513CB245F9E0CA4F6CDB6C41A57A71E83EE2FDBCA6123F1C7E9E453496A",
+      "new_object": "CD6494BF49CBCC469504EC0AE01B61B7550D723B29F8421063FDB16CB682060A",
+      "prior_object": "17B8166B291E6E8708E1DD96DDFB0EAD474E4FA7CA5F864D1183F0EB9CD249F4",
+      "direct_audits": 2
+    },
+    {
+      "module": "NativeModeReachedSharp",
+      "source": "F50343C12AC6975389E2643D60ADC8AE39AA9C955E9F19017710866DF902A180",
+      "source_receipt": "D606527A73FC1DBB0234D0E8AB54314E6EF0D5530D06D57FAA416BE6DD54297B",
+      "log": "FEB77699D8314239FAD884C2831BF91554CBCE3F799A0511793F7553E8767279",
+      "new_object": "2A8821DC27F72C04940AFD65C5EEDF6A6869A222638E33FBB9DEF097A9806AD1",
+      "prior_object": "9C97D24678BD6BE8AAF3932C8B044E7ADD9525A98E41FEF452AA881FC21897D1",
+      "direct_audits": 1
+    }
+  ],
+  "toolchain": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)"
+}

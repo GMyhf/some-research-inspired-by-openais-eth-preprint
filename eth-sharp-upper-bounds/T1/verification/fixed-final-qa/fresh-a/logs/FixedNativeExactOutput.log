@@ -1,0 +1,2 @@
+'SharpETH.Fixed.ConcreteNative.native_value_with_unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.exact_native_count_printer' depends on axioms: [propext, Classical.choice, Quot.sound]

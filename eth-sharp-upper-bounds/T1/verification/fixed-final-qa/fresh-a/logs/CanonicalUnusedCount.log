@@ -1,0 +1,2 @@
+'SharpUpper.Canonical.Physical.CPCursor.computes_unused_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.computes_unused' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1441 @@
+{
+  "audit": "97e67f2220c0a8d0850ef57df021abf24ad5196ca2e1b9033bea497ac8de2c2f",
+  "compiler": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "contract": "3ad7763d3f33e20a313f679feef58a49fc4c103ce4bb4a1beb4d2f0a6af8af28",
+  "direct_baseline": {
+    "Lean": {
+      "path": "E:\\Lean\\eth-bundle-4.24\\lean-4.24.0-windows\\lib\\lean\\Lean.olean",
+      "sha256": "c99777ad62cb08509c051a44f7d45fe03d476e55acfdfb704fe011964a01afe6"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Log.Base": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Analysis\\SpecialFunctions\\Log\\Base.olean",
+      "sha256": "38007be46dea7415c0fb876c2bbdd354ff7e4f88266d8a22d5da2e1f09e2b0a9"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Analysis\\SpecialFunctions\\Pow\\Real.olean",
+      "sha256": "57a183f597474121558adc705897239bfe14e01904e3e4f73063290199995cf8"
+    },
+    "Mathlib.Data.Finite.Card": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\Finite\\Card.olean",
+      "sha256": "5bf9cb629528ce53b83b8091549e798350d281ee158c30a18b6d4a981093e790"
+    },
+    "Mathlib.Data.Finset.Sort": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\Finset\\Sort.olean",
+      "sha256": "d6558eb8cd0d7082b81a50e9779e1ee42b2ea5f6a3205d0eefb20e8a8bd9c9de"
+    },
+    "Mathlib.Data.Fintype.BigOperators": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\Fintype\\BigOperators.olean",
+      "sha256": "7fe3d5712a14fc92af0a1c93b1652cb0cd706552769382a3052092b40a9c10df"
+    },
+    "Mathlib.Data.Fintype.Pi": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\Fintype\\Pi.olean",
+      "sha256": "e39b9f5fc37267c99f5aaa81be197510f25975a35fc27f0ec44a1bd0ba234511"
+    },
+    "Mathlib.Data.Fintype.Prod": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\Fintype\\Prod.olean",
+      "sha256": "30fa63f06d0a5eabc5503c2a00d798bf45866e221823dc537e4c0a2eb5a2a698"
+    },
+    "Mathlib.Data.List.Basic": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\List\\Basic.olean",
+      "sha256": "99a5cfe069c4a9ab8de484e52e39d702e20a203c212a66155beebff7d7c00145"
+    },
+    "Mathlib.Data.List.Dedup": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\List\\Dedup.olean",
+      "sha256": "e4df36a4768589463a810242ed9bb6a9e9d1d3c86671a8000b19b42196c9a8d0"
+    },
+    "Mathlib.Data.List.Nodup": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\List\\Nodup.olean",
+      "sha256": "846f21cee637454c75be06163e6d7388a523a47afe88c206b6a31de787e89d7f"
+    },
+    "Mathlib.Data.List.NodupEquivFin": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\List\\NodupEquivFin.olean",
+      "sha256": "a48cddf9199dab6ebc66325438844ac1cda9fddb897a0005c6680fbeb857492b"
+    },
+    "Mathlib.Data.Nat.Bits": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\Nat\\Bits.olean",
+      "sha256": "7571745e2af0ab5733386208dff7833006ae3497aabcb88e2e8b0d6cca1f0ef6"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Data\\ZMod\\Basic.olean",
+      "sha256": "fc823cef16cb9b0dd1f0634800f8a1ed46d5a09cb784056180f6abf7f5cfc480"
+    },
+    "Mathlib.Tactic": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-portable-01\\external-lib\\Mathlib\\Tactic.olean",
+      "sha256": "a834c90f55fe9a5870665245d35116b0d5c3674f680a098b5992b06196f64b6a"
+    },
+    "Paper7.CircuitBlocksDeployedReversal": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\CircuitBlocksDeployedReversal.olean",
+      "sha256": "17550208b33fdce2b3f050e10e3addd56734a40ced6221c9601bf125c4aff1de"
+    },
+    "Paper7.CircuitBlocksSparseCSPRate": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\CircuitBlocksSparseCSPRate.olean",
+      "sha256": "53bfff3cb3809f5a969163d5b4fb88ec55901d361de6e13e25fe52292b277438"
+    },
+    "Paper7.CircuitLanguagePhysicalPreimage": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\CircuitLanguagePhysicalPreimage.olean",
+      "sha256": "9fefa1a27ae45a6479fd2e94dc8975a25c885a064c5a8d044b13037ad9a9e294"
+    },
+    "Paper7.NativeBinaryMask": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeBinaryMask.olean",
+      "sha256": "f32507198da3c23294ad278e8436b2e8afd7fe3d9c9b1d367e3c6f2f6b0995b6"
+    },
+    "Paper7.NativeBinaryWords": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeBinaryWords.olean",
+      "sha256": "293d4d3ad41b54ae3193d5f8d837f7d5cf8fe2d801077748bb567125995e1611"
+    },
+    "Paper7.NativeDfsArchiveKeys": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsArchiveKeys.olean",
+      "sha256": "851f75b24fa4d95a84b07bfb7ffa016e74681ce33cfe98582b98c60ff863f19c"
+    },
+    "Paper7.NativeDfsArchiveLookup": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsArchiveLookup.olean",
+      "sha256": "e58fc695e01d889026a29a227ee19614696ed0a2d0cd6463fd55b63bb8403585"
+    },
+    "Paper7.NativeDfsBatchSource": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsBatchSource.olean",
+      "sha256": "6d9f11eefbc9cc5b43f985757a16dc5783c5b9890d9f69b54dbcc4d3067d4361"
+    },
+    "Paper7.NativeDfsComparedFields": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsComparedFields.olean",
+      "sha256": "e1ed91695cc1902ba737a94ea7ad5d8fc8085160098244f896dabeb7a9c7afe2"
+    },
+    "Paper7.NativeDfsFileAlgebra": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsFileAlgebra.olean",
+      "sha256": "6b51f21a3a5dbaf5d5ce5ef53bbef6ed2e29f7b5bd7ba4ec44a5bb30bdd3db07"
+    },
+    "Paper7.NativeDfsFileForward": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsFileForward.olean",
+      "sha256": "47c07004bcc15fb379578ebb84a2a76b15f692c2783e0b1e006d399f26ff1d2a"
+    },
+    "Paper7.NativeDfsFileOperations": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsFileOperations.olean",
+      "sha256": "1419bbdd3559eff7ba7c38f3312b41ce5ff26c2c566464ce766bc1daa7b9150d"
+    },
+    "Paper7.NativeDfsFileSplit": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsFileSplit.olean",
+      "sha256": "d11c64c36664891498145176ef5d14832235f06a47370b6adc761b83f3a84b73"
+    },
+    "Paper7.NativeDfsFileTerms": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsFileTerms.olean",
+      "sha256": "6860a7d9a065d482e8f745122706f9793d61e9dfe2506a3c81e4627fa0aa09ff"
+    },
+    "Paper7.NativeDfsFiniteDispatch": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsFiniteDispatch.olean",
+      "sha256": "9d76fbe5e8ecf2ba9f0a68f478aa4bb607e6b41f6a86a2ddbed32d792ec5a650"
+    },
+    "Paper7.NativeDfsLeafPorts": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsLeafPorts.olean",
+      "sha256": "ab3a37e1ee9a863df224c8d4374e55d6ba0c280008c5534256bb8bbb7f08769b"
+    },
+    "Paper7.NativeDfsManuscript": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsManuscript.olean",
+      "sha256": "3abdec7921561442a1f70beddef0e5eb79b37b462546a5d953fe74310b7d28e1"
+    },
+    "Paper7.NativeDfsMeasuredIteration": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsMeasuredIteration.olean",
+      "sha256": "c532aaaf10ce49fe1b2f8d6940a48857095a2bb337067b1e1688270b0b338018"
+    },
+    "Paper7.NativeDfsOriginArity": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsOriginArity.olean",
+      "sha256": "fce5fdf361de6491735d9763ba1885be71818c985a3cf9bd744ad03283d14e5e"
+    },
+    "Paper7.NativeDfsOriginalIncidences": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsOriginalIncidences.olean",
+      "sha256": "b7c731344d98ac145974c9cb0ae54126d3b77c0f6f27f45d6009003371aa6cf2"
+    },
+    "Paper7.NativeDfsParameterTuple": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsParameterTuple.olean",
+      "sha256": "1e6ab4f8af0646548e1dcb47738f1de7059d5950e52cc9705021c28a8ade48c2"
+    },
+    "Paper7.NativeDfsPolynomialChoice": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsPolynomialChoice.olean",
+      "sha256": "96cf5fd7b41a4a3f8e5b164002960c7e3c9877c13b0e5358c9f5ddc3654e9423"
+    },
+    "Paper7.NativeDfsPolynomialFiles": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsPolynomialFiles.olean",
+      "sha256": "4d718abe816b8b34abc00b72db8cc92cf958cd8545bec338a2f1fdd74a07e3a7"
+    },
+    "Paper7.NativeDfsRootBaseRing": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsRootBaseRing.olean",
+      "sha256": "f2dba0982c2dc22a027bedc11077f1997afcc1edc04aefb443a491d0817ada40"
+    },
+    "Paper7.NativeDfsRootDirect": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsRootDirect.olean",
+      "sha256": "eb55bf8d0260962cbf2739f4006720438b0e8bbd18d396b82cd335d23acd9c86"
+    },
+    "Paper7.NativeDfsUnaryRecordList": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativeDfsUnaryRecordList.olean",
+      "sha256": "5e9ee42aadc58b69046b6c5f689e9ff5cef9dfef0321be6405bf6b01ac2950be"
+    },
+    "Paper7.NativePublicBinaryFiles": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativePublicBinaryFiles.olean",
+      "sha256": "9c5472e4c7b18525b8551cd3af2bf08f482e06f4dc54002721d426570bcf63b2"
+    },
+    "Paper7.NativePublicNumberFiles": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\NativePublicNumberFiles.olean",
+      "sha256": "9ae4b0c994d8e1eff3031b84119144bafb68d7b762cfde77e740f0a2c234c6c6"
+    },
+    "Paper7.WordMultiTapeCursorHalt": {
+      "path": "E:\\Lean\\eth-sharp-upper-dot-isolated\\verify-base-03\\project-lib\\Paper7\\WordMultiTapeCursorHalt.olean",
+      "sha256": "bf8e775e8e515785e300aacfe1bf007582473035bee36c1c92897b10b6a4cdf7"
+    }
+  },
+  "endpoint_decl": "SharpETH.Fixed.ConcreteNative.sharp_fixed_density",
+  "endpoint_module": "SharpFixedDensityEndpoint",
+  "lock": "c3b9eccfacbadc5dad2908ffb4d5844c9dc55951b9422bd5d0ebc799a2fec686",
+  "modules": {
+    "ActualClauseCode": {
+      "imports": [
+        "ActualVertexPort",
+        "PreparedCallbackNative"
+      ],
+      "path": "verification\\fixed-bank\\ActualClauseCode.lean",
+      "sha256": "77ddbe61e650eee46d935f05ecae63b9e55f3e3beb67a793785866d7a9b0b338"
+    },
+    "ActualVertexDispatch": {
+      "imports": [
+        "ActualVertexRecord",
+        "Paper7.NativeDfsPolynomialChoice"
+      ],
+      "path": "verification\\fixed-bank\\ActualVertexDispatch.lean",
+      "sha256": "f93a9044343a644bb43601a90d2e0730f761be9906c0aceb31d994bda41eee74"
+    },
+    "ActualVertexPort": {
+      "imports": [
+        "RawRaggedGeometry",
+        "SignedPresence",
+        "ConcreteWireCodec"
+      ],
+      "path": "verification\\fixed-bank\\ActualVertexPort.lean",
+      "sha256": "c8132b6edd524a2e428c3082942b1f91092802a79600a559d6ad7579f50ef85a"
+    },
+    "ActualVertexRecord": {
+      "imports": [
+        "ActualVertexWidth",
+        "ActualClauseCode",
+        "Paper7.NativePublicBinaryFiles"
+      ],
+      "path": "verification\\fixed-bank\\ActualVertexRecord.lean",
+      "sha256": "4635b2a0574b9bf15389ab7dd981db796b92dd2e3207413788a0286b026d2acc"
+    },
+    "ActualVertexWidth": {
+      "imports": [
+        "RawRaggedGeometry",
+        "Paper7.NativePublicNumberFiles"
+      ],
+      "path": "verification\\fixed-bank\\ActualVertexWidth.lean",
+      "sha256": "5350a9c07b0b11fcead99eed4998ad860169587d50644fcc7b64c67c689e0286"
+    },
+    "AllRaggedRows": {
+      "imports": [
+        "ClauseOccurrenceBank",
+        "VariableExternalDirectory",
+        "InternalChainLinks",
+        "FullChainFile"
+      ],
+      "path": "verification\\fixed-producer\\AllRaggedRows.lean",
+      "sha256": "2b48d57b6bbc4c586eb22eee682a615a148943e649756956c3deda04250cc276"
+    },
+    "CP74CanonicalCountTrim": {
+      "imports": [
+        "CP74CountTrim",
+        "CanonicalCountWord"
+      ],
+      "path": "official\\CP74CanonicalCountTrim.lean",
+      "sha256": "094c6bb8c3b6ed8f38ab0f592b75b605bd038b9cae81b067c61bdc072c4b3ca0"
+    },
+    "CP74CountTrim": {
+      "imports": [
+        "CanonicalRowsCP",
+        "DoubleTrackTrim",
+        "Paper7.CircuitLanguagePhysicalPreimage",
+        "Paper7.CircuitBlocksDeployedReversal"
+      ],
+      "path": "official\\CP74CountTrim.lean",
+      "sha256": "12bae90ac2aff50b93107537bedc6e40b0dccdd9af437cbc2f874e2e6453406a"
+    },
+    "CanonicalBodyComputes": {
+      "imports": [
+        "CanonicalSerialMap",
+        "CanonicalLiteralPrints",
+        "CanonicalDimensionsPrints",
+        "CanonicalListCount"
+      ],
+      "path": "reuse\\canonical\\CanonicalBodyComputes.lean",
+      "sha256": "96aef0ac7b789b0684698a1870d6a9e8abf9c08e4c2bbc498a442ed2427c9a64"
+    },
+    "CanonicalContextMap": {
+      "imports": [
+        "CanonicalContextStep",
+        "CanonicalSerialMap"
+      ],
+      "path": "reuse\\canonical\\CanonicalContextMap.lean",
+      "sha256": "fc9e37984cbaec04010ed101065adba57bfcde500d2ab3b485cb57eeebad5d8e"
+    },
+    "CanonicalContextStep": {
+      "imports": [
+        "CanonicalSerialStep"
+      ],
+      "path": "reuse\\canonical\\CanonicalContextStep.lean",
+      "sha256": "19e66edd4371d05696a0c1f9034fb44c04da9982588fbfc1e114855a8c1ae88a"
+    },
+    "CanonicalCountWord": {
+      "imports": [
+        "Mathlib.Data.Nat.Bits",
+        "Mathlib.Tactic"
+      ],
+      "path": "integrator\\CanonicalCountWord.lean",
+      "sha256": "8e926812677e2da9e929555a5903e78a2eee286fa462e872f31a2aa459edeaf6"
+    },
+    "CanonicalDimensionsPrints": {
+      "imports": [
+        "CanonicalRowsPrints"
+      ],
+      "path": "reuse\\canonical\\CanonicalDimensionsPrints.lean",
+      "sha256": "288609de275970661cf067fcc805f13be210bcfe9bc14a766915b701215b3fef"
+    },
+    "CanonicalFrameCPCursor": {
+      "imports": [
+        "CanonicalFrameMachine",
+        "Paper7.WordMultiTapeCursorHalt"
+      ],
+      "path": "reuse\\canonical\\CanonicalFrameCPCursor.lean",
+      "sha256": "c5840d0d2ccad95a8760113649e2f5fea857a5678b3c4de527aeabb08118f271"
+    },
+    "CanonicalFrameMachine": {
+      "imports": [
+        "CanonicalRagged"
+      ],
+      "path": "reuse\\canonical\\CanonicalFrameMachine.lean",
+      "sha256": "dd99da2e6dcba921d4416b72ef3d3f1e4d52ce2ad109a7367dc32ac6c0eb46e5"
+    },
+    "CanonicalLength": {
+      "imports": [
+        "CanonicalRagged"
+      ],
+      "path": "reuse\\canonical\\CanonicalLength.lean",
+      "sha256": "69e4eac5434ff4b180f661938f03a3250c73d0b7604b7ba31a3cc6555f1b3d30"
+    },
+    "CanonicalListCount": {
+      "imports": [
+        "CanonicalScanPrints",
+        "Paper7.NativeDfsFileOperations"
+      ],
+      "path": "reuse\\canonical\\CanonicalListCount.lean",
+      "sha256": "0e9a019c3a74c0ca82458274b62039f2541cfedc6653b484e42b0d9c15eb4a63"
+    },
+    "CanonicalLiteralPrints": {
+      "imports": [
+        "CanonicalScanPrints",
+        "Paper7.NativeDfsFileOperations"
+      ],
+      "path": "reuse\\canonical\\CanonicalLiteralPrints.lean",
+      "sha256": "0bb8ef78ac41a8882c0788b33948ed53f334869af6318a758661c25eea6f2128"
+    },
+    "CanonicalLoop": {
+      "imports": [
+        "Paper7.NativeDfsPolynomialFiles",
+        "Paper7.NativeDfsMeasuredIteration"
+      ],
+      "path": "reuse\\canonical\\CanonicalLoop.lean",
+      "sha256": "c6b58885367a62cf05eff3b989ade835e988e918b72b82c31c29c6b0260bef13"
+    },
+    "CanonicalNativePrints": {
+      "imports": [
+        "CanonicalRagged",
+        "Paper7.NativeDfsUnaryRecordList"
+      ],
+      "path": "reuse\\canonical\\CanonicalNativePrints.lean",
+      "sha256": "91f8f28070f6072710c05f868fd36636a3ce50cf2f17ec3944a938a45b61ccca"
+    },
+    "CanonicalOccurrence": {
+      "imports": [
+        "CanonicalContextMap",
+        "CanonicalUnused",
+        "CanonicalRowsPrints"
+      ],
+      "path": "reuse\\canonical\\CanonicalOccurrence.lean",
+      "sha256": "a2e326ea3e627ae2ab157d9e9bbb85aa0e2bdf172750779825b9842c29dacec5"
+    },
+    "CanonicalRagged": {
+      "imports": [
+        "Mathlib.Data.List.Basic"
+      ],
+      "path": "reuse\\canonical\\CanonicalRagged.lean",
+      "sha256": "086f0201ff8eaf29278ed7a17fc0bc3a466aaee3a345799b96de46170d9f9033"
+    },
+    "CanonicalRowProjection": {
+      "imports": [
+        "RaggedRecordReader"
+      ],
+      "path": "verification\\fixed-producer\\CanonicalRowProjection.lean",
+      "sha256": "6e5ba7084d5723263c1efccf5a4a884c0656da9778cf5ecb99d4d24d98aa03d5"
+    },
+    "CanonicalRowsCP": {
+      "imports": [
+        "CanonicalFrameCPCursor"
+      ],
+      "path": "reuse\\canonical\\CanonicalRowsCP.lean",
+      "sha256": "02d1172b9c21420a0030626e7e0eac7b08b026660099a3c8c4cf813ce2c68bb4"
+    },
+    "CanonicalRowsNormalize": {
+      "imports": [
+        "CanonicalRowsCP",
+        "Paper7.CircuitLanguagePhysicalPreimage"
+      ],
+      "path": "reuse\\canonical\\CanonicalRowsNormalize.lean",
+      "sha256": "b0440a66067176c6d5b959606c60a97b859ea13bb9070557efb5372bfebd334f"
+    },
+    "CanonicalRowsPrints": {
+      "imports": [
+        "CanonicalRowsNormalize",
+        "CanonicalNativePrints"
+      ],
+      "path": "reuse\\canonical\\CanonicalRowsPrints.lean",
+      "sha256": "ec1f2540795c18eb8abedeb38c1ce9008384454dcb894b70b122dcdbae77faf4"
+    },
+    "CanonicalScan": {
+      "imports": [
+        "CanonicalRowsNormalize",
+        "Paper7.NativeDfsFileAlgebra"
+      ],
+      "path": "reuse\\canonical\\CanonicalScan.lean",
+      "sha256": "116cfb4af849c671e24ef6bd058c69f336794dee1c8853432805ed283d09a58b"
+    },
+    "CanonicalScanPrints": {
+      "imports": [
+        "CanonicalScan"
+      ],
+      "path": "reuse\\canonical\\CanonicalScanPrints.lean",
+      "sha256": "f1e0aa3b40748936c9cad563a81c37ea9af73bece107308d1da954a30cd5f8a4"
+    },
+    "CanonicalScopeDischarge": {
+      "imports": [
+        "TypedRowBinding",
+        "SharpFixedOrderedCanonical"
+      ],
+      "path": "verification\\fixed-producer\\CanonicalScopeDischarge.lean",
+      "sha256": "4117f6bd3433efb1a9bbda0385939911245173802bef05b5d99ff3761a70db59"
+    },
+    "CanonicalSerialMap": {
+      "imports": [
+        "CanonicalSerialStep"
+      ],
+      "path": "reuse\\canonical\\CanonicalSerialMap.lean",
+      "sha256": "f2ed3162be759842b9fccb2af3ac62ca651055b8b184aad52f623a81d1b19f64"
+    },
+    "CanonicalSerialStep": {
+      "imports": [
+        "CanonicalUncons",
+        "CanonicalLoop"
+      ],
+      "path": "reuse\\canonical\\CanonicalSerialStep.lean",
+      "sha256": "a25370ae8bd8fb0ec22f03db18c5fc5fac03eaf6f3f2704ae070d25d5a2a04a1"
+    },
+    "CanonicalUncons": {
+      "imports": [
+        "CanonicalScanPrints",
+        "Paper7.NativeDfsFileOperations"
+      ],
+      "path": "reuse\\canonical\\CanonicalUncons.lean",
+      "sha256": "041cfc421bc13392c4a4f6abc747a5c627a88fe28038b06cbf836ac31811ccb4"
+    },
+    "CanonicalUnused": {
+      "imports": [
+        "CanonicalLiteralPrints",
+        "Paper7.NativeDfsPolynomialFiles",
+        "Paper7.NativeDfsComparedFields"
+      ],
+      "path": "reuse\\canonical\\CanonicalUnused.lean",
+      "sha256": "fd11d1e2d084702cab623528eab36db337a4479076b2e9c990a00cc967e2aa1e"
+    },
+    "CanonicalUnusedCount": {
+      "imports": [
+        "CanonicalOccurrence"
+      ],
+      "path": "reuse\\canonical\\CanonicalUnusedCount.lean",
+      "sha256": "b6c5b55e0131ca7b0a430a857b8802f9ba127eb719c09e8e09170549832fddbe"
+    },
+    "ChainLoopCallback": {
+      "imports": [
+        "RaggedRecordReader"
+      ],
+      "path": "verification\\fixed-producer\\ChainLoopCallback.lean",
+      "sha256": "78cfccbb0bec45c4d78c4e49fcaf3d5300a452b073ae5e5e4f2e2b7fc9387159"
+    },
+    "ChainStepRecord": {
+      "imports": [
+        "RaggedRecordReader"
+      ],
+      "path": "verification\\fixed-producer\\ChainStepRecord.lean",
+      "sha256": "0f5d8f722e4f5d6f5f4b78a154c2774006b949c20fa7589eb0e7997c04814a81"
+    },
+    "ClauseOccurrenceBank": {
+      "imports": [
+        "ExternalOccurrenceRecords"
+      ],
+      "path": "verification\\fixed-producer\\ClauseOccurrenceBank.lean",
+      "sha256": "89ba2d1a9759fb94b5cf65ec5f1435c3d74bd0de44ff5a8e7f4f81974a0ee79a"
+    },
+    "ComputedHeader": {
+      "imports": [
+        "NativeProducerAssembly"
+      ],
+      "path": "verification\\fixed-producer\\ComputedHeader.lean",
+      "sha256": "050a7fe4aa164e6fe699f00e7f56ca948f87c7355ff06a73c23b7bc5899f61b2"
+    },
+    "ConcreteWireCodec": {
+      "imports": [
+        "SharpFixedConcretePack",
+        "PhysicalWordEquality",
+        "Mathlib.Data.List.Dedup"
+      ],
+      "path": "verification\\fixed-producer\\ConcreteWireCodec.lean",
+      "sha256": "c73d93d5e9d8db9152efaf698d0a6f5972ecd3912aa47c4f1fa236c87c551d4b"
+    },
+    "DictionaryIndex": {
+      "imports": [
+        "RaggedRecordReader",
+        "NativeProducerAssembly",
+        "PhysicalWordEquality",
+        "Mathlib.Data.List.Nodup"
+      ],
+      "path": "verification\\fixed-producer\\DictionaryIndex.lean",
+      "sha256": "b6eb075c9ef64ebcbf3b89b410780ea7fca9f77d1eaea06537b2b93dd39a90ba"
+    },
+    "DoubleTrackTrim": {
+      "imports": [
+        "Lean"
+      ],
+      "path": "official\\DoubleTrackTrim.lean",
+      "sha256": "fc21f2451c8c8ede43fddffdfc41a00643f071a7265ba364c234450e14e95537"
+    },
+    "ExternalClauseKeys": {
+      "imports": [
+        "VariablePrefixCount"
+      ],
+      "path": "verification\\fixed-producer\\ExternalClauseKeys.lean",
+      "sha256": "fa5a0dcf196ce6f8e72adb371b5756c498a989ac792ad40e8cbb9d6d958fa38b"
+    },
+    "ExternalOccurrenceRecords": {
+      "imports": [
+        "ExternalClauseKeys",
+        "FramedRecordMap",
+        "PackedOccurrenceOrdinals"
+      ],
+      "path": "verification\\fixed-producer\\ExternalOccurrenceRecords.lean",
+      "sha256": "8d61ef0d866945521b0f81f9ccfa0932872c6003f9c1700f1f3f805d67a3cafd"
+    },
+    "FixedCanonicalFinish": {
+      "imports": [
+        "FixedChargedD1",
+        "FixedNativeExactOutput",
+        "MeasuredCallback"
+      ],
+      "path": "integrator\\FixedCanonicalFinish.lean",
+      "sha256": "97196d246762fbffd8aa6a9678a99204dbca7dbad145d8710952510dafabb588"
+    },
+    "FixedCanonicalInterface": {
+      "imports": [
+        "FixedUniformRate",
+        "SharpFixedUniformDispatch",
+        "SharpFixedCanonicalSize"
+      ],
+      "path": "integrator\\FixedCanonicalInterface.lean",
+      "sha256": "32b8dcf10c1b640255d3354932e3372133cfed7de9560ba05f4efafc4b746436"
+    },
+    "FixedCanonicalRate": {
+      "imports": [
+        "FixedCanonicalFinish",
+        "FixedCanonicalUnused",
+        "CanonicalLength",
+        "FixedRateRegularized"
+      ],
+      "path": "integrator\\FixedCanonicalRate.lean",
+      "sha256": "215ff263cbd6e4146b7586f1ecb76fe94e95c983ef6f2aee45751f64e447a417"
+    },
+    "FixedCanonicalUnused": {
+      "imports": [
+        "SharpFixedCodeNormalization",
+        "CanonicalUnusedCount"
+      ],
+      "path": "integrator\\FixedCanonicalUnused.lean",
+      "sha256": "e2150bb055fc80396ec3f7082ec1c3d56e9046e20ff5a5e1b00fa5e79db480ec"
+    },
+    "FixedChargedD1": {
+      "imports": [
+        "FixedNormalizedD1",
+        "FixedDescriptorBudget"
+      ],
+      "path": "integrator\\FixedChargedD1.lean",
+      "sha256": "1629660f1eba2b6c121640fe4b519466b84b1db54d8ca97850a1882fd2e311c5"
+    },
+    "FixedCountPost": {
+      "imports": [
+        "PhysicalCountPrefix",
+        "CP74CanonicalCountTrim"
+      ],
+      "path": "integrator\\FixedCountPost.lean",
+      "sha256": "5c1f3cbc9d0e6e9eb415056803a0d7c05670addbddbf2e78051281fce4f8d2bf"
+    },
+    "FixedDescriptorBudget": {
+      "imports": [
+        "SharpFixedConcreteNativeJob",
+        "Paper7.NativeDfsManuscript"
+      ],
+      "path": "verification\\FixedDescriptorBudget.lean",
+      "sha256": "d3918151bb892134c8ebdd458c6e093eb636aebf6df8fc7f4ca7397e079b9c4e"
+    },
+    "FixedFinalBankSplice": {
+      "imports": [
+        "FixedFinalProducerSplice",
+        "ActualVertexDispatch"
+      ],
+      "path": "integrator\\FixedFinalBankSplice.lean",
+      "sha256": "837e295c223d69c967b9d410c537a96e96f1632732f3aa16c73633718625906d"
+    },
+    "FixedFinalProducerSplice": {
+      "imports": [
+        "FixedHardInterface",
+        "GraphBytesBinding",
+        "CanonicalScopeDischarge",
+        "CanonicalBodyComputes"
+      ],
+      "path": "integrator\\FixedFinalProducerSplice.lean",
+      "sha256": "cd1b3a00705dd321d85716e2161ff5c8a27f85773adbe739554d53334e223cdb"
+    },
+    "FixedHardDispatch": {
+      "imports": [
+        "FixedTrivialDispatch",
+        "SharpFixedOrderedCanonical"
+      ],
+      "path": "integrator\\FixedHardDispatch.lean",
+      "sha256": "beb884b7220803b9695fd02b15daec3d1b8aa156145e6888bb28165966969346"
+    },
+    "FixedHardInterface": {
+      "imports": [
+        "FixedHardDispatch",
+        "FixedCanonicalInterface"
+      ],
+      "path": "integrator\\FixedHardInterface.lean",
+      "sha256": "a8335c637a7d2bf7c0f607268e9c446830e1366d6f81ebb901c26e72e409be24"
+    },
+    "FixedNativeExactOutput": {
+      "imports": [
+        "NativeCountValue",
+        "FixedCountPost",
+        "SharpFixedConcreteCountWord"
+      ],
+      "path": "integrator\\FixedNativeExactOutput.lean",
+      "sha256": "352b9f8ba83c18402314d6b1c6ae737b6f1fd18f47384c711243ce140634f73a"
+    },
+    "FixedNativeRate": {
+      "imports": [
+        "Paper7.CircuitBlocksSparseCSPRate"
+      ],
+      "path": "integrator\\FixedNativeRate.lean",
+      "sha256": "0b656b91afbfab33beef94817220b05620fac277299f69af71ada89f267656ed"
+    },
+    "FixedNormalizedD1": {
+      "imports": [
+        "FixedNativeRate",
+        "SharpFixedConcreteNativeJob",
+        "SharpFixedNativeScalar",
+        "Paper7.NativeDfsManuscript"
+      ],
+      "path": "integrator\\FixedNormalizedD1.lean",
+      "sha256": "1612ff64916ee6b05a9ee3e62ac483e0383e6bab9b882b36a9c54c78642a5963"
+    },
+    "FixedRateRegularized": {
+      "imports": [
+        "Paper7.CircuitBlocksSparseCSPRate"
+      ],
+      "path": "integrator\\FixedRateRegularized.lean",
+      "sha256": "a9d96d0efe3153e744718bfcd8cb739fd344b0ed8a02b5f7497a7b51297e5eb5"
+    },
+    "FixedTrivialDispatch": {
+      "imports": [
+        "FixedTrivialFlag",
+        "FixedTrivialSemantics",
+        "SharpFixedUniformDispatch"
+      ],
+      "path": "integrator\\FixedTrivialDispatch.lean",
+      "sha256": "9916ed9af0e1ea1f210425dd7ea006c6bd2550954a7fb3533d525ce215c66386"
+    },
+    "FixedTrivialFlag": {
+      "imports": [
+        "FixedTrivialRows",
+        "Paper7.NativeDfsFileForward"
+      ],
+      "path": "integrator\\FixedTrivialFlag.lean",
+      "sha256": "ebc548d0e6976320987286c447697337c614104ee4ce722750438ccdb7378779"
+    },
+    "FixedTrivialRows": {
+      "imports": [
+        "CanonicalUnusedCount",
+        "CanonicalListCount",
+        "FixedCountPost"
+      ],
+      "path": "integrator\\FixedTrivialRows.lean",
+      "sha256": "c6497de705a10b725bd69d4445a5dfe50b87c560322fc1025dd388be29cb7606"
+    },
+    "FixedTrivialSemantics": {
+      "imports": [
+        "SharpFixedCodeRoundtrip"
+      ],
+      "path": "integrator\\FixedTrivialSemantics.lean",
+      "sha256": "44084a8aa81d771304f406173d3de733659b83d065aff7da4ad91afd23ab74a7"
+    },
+    "FixedUniformFinish": {
+      "imports": [
+        "FixedChargedD1",
+        "FixedNativeExactOutput",
+        "MeasuredCallback"
+      ],
+      "path": "integrator\\FixedUniformFinish.lean",
+      "sha256": "b3d8bd65cce41d118e98624f3dd6b8611060db6097bfeb4856fa8d178047204b"
+    },
+    "FixedUniformRate": {
+      "imports": [
+        "FixedUniformFinish",
+        "FixedCanonicalRate",
+        "FixedCanonicalUnused",
+        "CanonicalLength",
+        "FixedRateRegularized"
+      ],
+      "path": "integrator\\FixedUniformRate.lean",
+      "sha256": "66bd4362f80d15433a235ec7072ca2611e0c54e5438537fd1b283744c10aa725"
+    },
+    "FramedFlattenOwner": {
+      "imports": [
+        "FramedRecordMap",
+        "ChainLoopCallback",
+        "PackedOccurrenceOrdinals"
+      ],
+      "path": "verification\\fixed-producer\\FramedFlattenOwner.lean",
+      "sha256": "cc45900e5e6d4f11bad5611772db1878c300ded68cfb92caac6efcdd482daec0"
+    },
+    "FramedRecordCount": {
+      "imports": [
+        "RaggedRecordReader"
+      ],
+      "path": "verification\\fixed-producer\\FramedRecordCount.lean",
+      "sha256": "e505af31cd9e1e7ae681c04e97a9d24983d2a4e805a93f5982aca80cb7c13fe3"
+    },
+    "FramedRecordMap": {
+      "imports": [
+        "NativeProducerAssembly",
+        "FramedRecordCount",
+        "RaggedRecordReader"
+      ],
+      "path": "verification\\fixed-producer\\FramedRecordMap.lean",
+      "sha256": "c8624b85ae4d73bf8853933f7cf5fc2f69b1cacb406ff7bbf3c54eecd3b288b6"
+    },
+    "FullChainFile": {
+      "imports": [
+        "ChainLoopCallback",
+        "SharpFixedGadgets"
+      ],
+      "path": "verification\\fixed-producer\\FullChainFile.lean",
+      "sha256": "c13b1d81d38b2bfd35e9ceadd1460de063e5e66ad33b4a218ef6748ad3126f65"
+    },
+    "GeometryCallbackBank": {
+      "imports": [
+        "NativeProducerAssembly"
+      ],
+      "path": "verification\\fixed-producer\\GeometryCallbackBank.lean",
+      "sha256": "5f4123cf528c3f76cd06d5b9f33a0292378a2fb738f2ccac7f5b4f883921ad81"
+    },
+    "GraphBytesBinding": {
+      "imports": [
+        "TypedGeometryCorrespondence",
+        "RawRaggedHeader"
+      ],
+      "path": "verification\\fixed-producer\\GraphBytesBinding.lean",
+      "sha256": "45a36ef1bdcc1b86cff77801375efc5c8c47359f78613dd6f1dc508846e1a548"
+    },
+    "InternalChainLinks": {
+      "imports": [
+        "ChainStepRecord",
+        "FramedRecordCount",
+        "NativeProducerAssembly"
+      ],
+      "path": "verification\\fixed-producer\\InternalChainLinks.lean",
+      "sha256": "35f10954308bd94483b28cc9194e811e9409b08d25e5c69946441f5e5750231f"
+    },
+    "LabeledClause": {
+      "imports": [
+        "OrderedPorts"
+      ],
+      "path": "integrator\\LabeledClause.lean",
+      "sha256": "004725f186fd1c358a563dcda76cceac10659ae2cbc5168fd0498297c89713bf"
+    },
+    "LatestDictionary": {
+      "imports": [
+        "RaggedRecordReader",
+        "NativeProducerAssembly",
+        "PhysicalWordEquality",
+        "Mathlib.Data.List.Dedup"
+      ],
+      "path": "verification\\fixed-producer\\LatestDictionary.lean",
+      "sha256": "61f93ced29ee0bde7f95bbf0d41ee4265f06ed8b381c3f46d108fc26b98951bf"
+    },
+    "LiteralOccurrenceScan": {
+      "imports": [
+        "CanonicalRowProjection",
+        "NativeProducerAssembly"
+      ],
+      "path": "verification\\fixed-producer\\LiteralOccurrenceScan.lean",
+      "sha256": "1824ad05235e502e7af09ece7aee8d88fe949d62c05e96ffe94f8ffd4a874913"
+    },
+    "MeasuredCallback": {
+      "imports": [
+        "Paper7.NativeDfsPolynomialFiles"
+      ],
+      "path": "integrator\\MeasuredCallback.lean",
+      "sha256": "3d1240c5b96caed5a98ef305bfcec99c35c3215068e4161f1c06aacbb7017fde"
+    },
+    "NativeCountValue": {
+      "imports": [
+        "CanonicalCountWord",
+        "Paper7.NativeBinaryWords"
+      ],
+      "path": "integrator\\NativeCountValue.lean",
+      "sha256": "a7e7fefac1276679aa513cb6e9ea1402f0b87c2be7b1f498007662cdd8e2ef95"
+    },
+    "NativeProducerAssembly": {
+      "imports": [
+        "Paper7.NativeDfsBatchSource",
+        "Paper7.NativePublicBinaryFiles",
+        "Paper7.NativePublicNumberFiles",
+        "Paper7.NativeDfsFileTerms",
+        "Paper7.NativeDfsOriginalIncidences"
+      ],
+      "path": "verification\\fixed-producer\\NativeProducerAssembly.lean",
+      "sha256": "1f168a7a9f76fa71c131fa4552570828310c23007a2a1b6b6b7ae76b73d0d41c"
+    },
+    "NeutralSuffix": {
+      "imports": [
+        "GeometryCallbackBank"
+      ],
+      "path": "verification\\fixed-producer\\NeutralSuffix.lean",
+      "sha256": "a73f2f0a6ed2efcfc2a401f6199cd18a61a47cb4a68ec6e3b471657eac951bdd"
+    },
+    "OrderedPorts": {
+      "imports": [
+        "SharpFixedCNF",
+        "Mathlib.Data.List.Nodup"
+      ],
+      "path": "integrator\\OrderedPorts.lean",
+      "sha256": "a385ad29896b654254c05365e6cadb213d80fe5fdea60b370e343308e57654d6"
+    },
+    "PackedOccurrenceOrdinals": {
+      "imports": [
+        "RaggedRecordReader",
+        "NativeProducerAssembly",
+        "FramedRecordCount",
+        "LatestDictionary",
+        "DictionaryIndex"
+      ],
+      "path": "verification\\fixed-producer\\PackedOccurrenceOrdinals.lean",
+      "sha256": "ce8b28c835d120b4baed9691ebecb44ea4a89eb8f5fab424b35d7bd5ce2c4ecd"
+    },
+    "PhysicalCountPrefix": {
+      "imports": [
+        "Paper7.NativeDfsFileSplit"
+      ],
+      "path": "integrator\\PhysicalCountPrefix.lean",
+      "sha256": "c3c9ae331226ec0bd510d34dc258a3e6a9b21a54965f7e14814a0d2975f47272"
+    },
+    "PhysicalWordEquality": {
+      "imports": [
+        "Paper7.NativeDfsArchiveKeys",
+        "Paper7.NativeDfsComparedFields"
+      ],
+      "path": "verification\\fixed-producer\\PhysicalWordEquality.lean",
+      "sha256": "aea6aca4a8f760ab3efad077e45abe96e82ffbc2b7ea1d73f8186e3742603df0"
+    },
+    "PreparedBankPredicates": {
+      "imports": [
+        "PreparedCallbackRows"
+      ],
+      "path": "verification\\fixed-bank\\PreparedBankPredicates.lean",
+      "sha256": "328d626fe3160c1a4c3a025d462717efebba9c9228af7381f22619a5e87de87a"
+    },
+    "PreparedCallbackFile": {
+      "imports": [
+        "PreparedCallbackRows",
+        "RaggedRecordReader",
+        "FramedRecordCount"
+      ],
+      "path": "verification\\fixed-bank\\PreparedCallbackFile.lean",
+      "sha256": "925adf9e49b25d9b0c17373099262e29864efb96e85e7d8d3338dfe425f94875"
+    },
+    "PreparedCallbackNative": {
+      "imports": [
+        "PreparedCallbackFile",
+        "PreparedBankPredicates"
+      ],
+      "path": "verification\\fixed-bank\\PreparedCallbackNative.lean",
+      "sha256": "d45ec5f78c7dd211207fccbdef5fd9379f4af9ceb09a6d3950d3f6fe0607e9f6"
+    },
+    "PreparedCallbackRows": {
+      "imports": [
+        "SharpFixedNativeCallbackBank",
+        "NativeProducerAssembly",
+        "PhysicalWordEquality",
+        "ConcreteWireCodec"
+      ],
+      "path": "verification\\fixed-bank\\PreparedCallbackRows.lean",
+      "sha256": "c9ae3f3ab708c1ed7f42bb1100822982113bed60a9e62797b381b54a08e728dd"
+    },
+    "PreparedGeometry": {
+      "imports": [
+        "GeometryCallbackBank",
+        "NeutralSuffix",
+        "PackedOccurrenceOrdinals"
+      ],
+      "path": "verification\\fixed-producer\\PreparedGeometry.lean",
+      "sha256": "eaa434abe493d8af3be29f6be281dceea001f473fbda3ee6e49be973b078d653"
+    },
+    "RaggedRecordReader": {
+      "imports": [
+        "CanonicalRagged",
+        "CanonicalLoop",
+        "Paper7.NativeDfsComparedFields",
+        "Paper7.NativeDfsParameterTuple"
+      ],
+      "path": "verification\\fixed-producer\\RaggedRecordReader.lean",
+      "sha256": "661195bea2ecac409dfda65114cbb04ae51e3bd96146743b7483751203c5930c"
+    },
+    "RawRaggedGeometry": {
+      "imports": [
+        "AllRaggedRows",
+        "FramedFlattenOwner",
+        "PreparedGeometry"
+      ],
+      "path": "verification\\fixed-producer\\RawRaggedGeometry.lean",
+      "sha256": "c405e4e9750a59d8bd0168899d63206a1598cb9d377927402376a09f5c18d39e"
+    },
+    "RawRaggedHeader": {
+      "imports": [
+        "RawRaggedGeometry",
+        "ComputedHeader"
+      ],
+      "path": "verification\\fixed-producer\\RawRaggedHeader.lean",
+      "sha256": "1419133479907710e3076619f897f290736c06204daf1fdf9958a1940052cfbc"
+    },
+    "SharpFixedBankKeys": {
+      "imports": [
+        "SharpFixedTruthTable"
+      ],
+      "path": "fixed\\SharpFixedBankKeys.lean",
+      "sha256": "b2d323803d627f5921367c2bc3c2367be4e4b37f5fab431e45043f9b6ca6e23c"
+    },
+    "SharpFixedCNF": {
+      "imports": [
+        "SharpFixedGadgets",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Finite.Card"
+      ],
+      "path": "fixed\\SharpFixedCNF.lean",
+      "sha256": "b26adaa85a68c56070fa1fbd8d6e0d66e210ce88ca013fb727e6151cb6e27418"
+    },
+    "SharpFixedCallbackRows": {
+      "imports": [
+        "SharpFixedIncidenceBank",
+        "SharpFixedBankKeys"
+      ],
+      "path": "fixed\\SharpFixedCallbackRows.lean",
+      "sha256": "c50d003f5023719617bfdfc5ea8eef51a353275dbe42d8540e77e511991a79a7"
+    },
+    "SharpFixedCanonicalDispatch": {
+      "imports": [
+        "SharpFixedCodeRoundtrip",
+        "CanonicalCountWord",
+        "Paper7.NativeDfsFiniteDispatch"
+      ],
+      "path": "fixed\\SharpFixedCanonicalDispatch.lean",
+      "sha256": "726a7f90cab21187a0316a5153386bd4b09c42318af8fc6be43d01d5668e271b"
+    },
+    "SharpFixedCanonicalSize": {
+      "imports": [
+        "SharpFixedCodeRoundtrip"
+      ],
+      "path": "fixed\\SharpFixedCanonicalSize.lean",
+      "sha256": "45f38e4e64a7a82167b6220e18d844e30ecce6b132c88c0a7fa441efe2f5d8d9"
+    },
+    "SharpFixedClauseOrdinals": {
+      "imports": [
+        "LabeledClause",
+        "SharpFixedRowKinds"
+      ],
+      "path": "fixed\\SharpFixedClauseOrdinals.lean",
+      "sha256": "368ec24eef89fda9554950f3bead3230ef2c99fd497834528fcedc7503b3b89c"
+    },
+    "SharpFixedCodeNormalization": {
+      "imports": [
+        "SharpFixedZeroCanonical",
+        "CanonicalUnused"
+      ],
+      "path": "fixed\\SharpFixedCodeNormalization.lean",
+      "sha256": "83cabd80067a2ad8fd1f6eb0e4199449179850cd51047991d2f606b881569c8e"
+    },
+    "SharpFixedCodeRoundtrip": {
+      "imports": [
+        "SharpFixedCodeNormalization"
+      ],
+      "path": "fixed\\SharpFixedCodeRoundtrip.lean",
+      "sha256": "7dcebbb5e98764275ad3a1d442dc47d0e112e1db6c4be719ea6ed20c497c74b5"
+    },
+    "SharpFixedConcreteCountWord": {
+      "imports": [
+        "SharpFixedConcreteMaskEquiv"
+      ],
+      "path": "fixed\\SharpFixedConcreteCountWord.lean",
+      "sha256": "cd82308b92bb9452996bebe317f2fd8096bfd31ea1ca4c3fab449b92555f504d"
+    },
+    "SharpFixedConcreteGuard": {
+      "imports": [
+        "SharpFixedConcretePack",
+        "SharpFixedConcreteNeutral"
+      ],
+      "path": "fixed\\SharpFixedConcreteGuard.lean",
+      "sha256": "afe860cdd63f3bc7446d48be3d68576b1d6f65a5f55d34a96d08bf15f1e5bdd2"
+    },
+    "SharpFixedConcreteMaskEquiv": {
+      "imports": [
+        "SharpFixedConcreteRowSemantic",
+        "SharpFixedConcretePortValues",
+        "SharpFixedNativeScalarCard"
+      ],
+      "path": "fixed\\SharpFixedConcreteMaskEquiv.lean",
+      "sha256": "f5c306ffa28130e0887f1b432ae9c2d01fa82810e219cac77a140a3a3c0041a5"
+    },
+    "SharpFixedConcreteMultiplicity": {
+      "imports": [
+        "SharpFixedConcreteRows"
+      ],
+      "path": "fixed\\SharpFixedConcreteMultiplicity.lean",
+      "sha256": "555c57a1c62b62ca3ccc156ea93661072eaf49c0d6c113d1405b2c2dd1e70453"
+    },
+    "SharpFixedConcreteNative": {
+      "imports": [
+        "SharpFixedConcreteGuard",
+        "SharpFixedNativeIncidence"
+      ],
+      "path": "fixed\\SharpFixedConcreteNative.lean",
+      "sha256": "727f0a1460b85866f73d21b84bc29d4a32cb8e9a2f4ad46f56cf4d7f6d6f8dbe"
+    },
+    "SharpFixedConcreteNativeJob": {
+      "imports": [
+        "SharpFixedConcreteNative",
+        "SharpFixedNativeCallbackBank",
+        "SharpFixedClauseOrdinals"
+      ],
+      "path": "fixed\\SharpFixedConcreteNativeJob.lean",
+      "sha256": "7635f5a5cd53ae11230558522f7cbb85155a10a1f6910a75d3a588e1bcd455f2"
+    },
+    "SharpFixedConcreteNeutral": {
+      "imports": [
+        "SharpFixedIncidenceBank"
+      ],
+      "path": "fixed\\SharpFixedConcreteNeutral.lean",
+      "sha256": "43885ea5f38126f5718f4fc8be086b8e5b81124f06729bf0a970c969db7242a8"
+    },
+    "SharpFixedConcretePack": {
+      "imports": [
+        "SharpFixedConcreteMultiplicity",
+        "Mathlib.Data.List.NodupEquivFin",
+        "Mathlib.Data.List.Dedup"
+      ],
+      "path": "fixed\\SharpFixedConcretePack.lean",
+      "sha256": "f6f9222d83b24eb95187ec035248c2ecafc8f05adba396347731096e57c4bedf"
+    },
+    "SharpFixedConcretePortValues": {
+      "imports": [
+        "SharpFixedConcreteGuard"
+      ],
+      "path": "fixed\\SharpFixedConcretePortValues.lean",
+      "sha256": "83f1427682da934231619dd09ce5d4228b05160d015727bf1ef7e3346e4c91f0"
+    },
+    "SharpFixedConcreteRowSemantic": {
+      "imports": [
+        "SharpFixedConcreteNativeJob"
+      ],
+      "path": "fixed\\SharpFixedConcreteRowSemantic.lean",
+      "sha256": "6f929ed12b2cd4b4e8540fd4c75010adce99764907d1fbe374d856569997a489"
+    },
+    "SharpFixedConcreteRows": {
+      "imports": [
+        "LabeledClause",
+        "SharpFixedIncidenceFilter"
+      ],
+      "path": "fixed\\SharpFixedConcreteRows.lean",
+      "sha256": "18233f7f4ae125f21fb3f007aec5c456a017dd889d562f95fdea1d3eb0f5f4f7"
+    },
+    "SharpFixedDensityEndpoint": {
+      "imports": [
+        "FixedFinalBankSplice",
+        "TypedMetadataSeam"
+      ],
+      "path": "integrator\\SharpFixedDensityEndpoint.lean",
+      "sha256": "f7602dd587a68bff62ea4aeaca402b86d85cce4f20432084cc5b5aa89a3bdda1"
+    },
+    "SharpFixedGadgets": {
+      "imports": [
+        "Mathlib.Tactic",
+        "Mathlib.Data.ZMod.Basic"
+      ],
+      "path": "fixed\\SharpFixedGadgets.lean",
+      "sha256": "5e12ef9494528a85c4be7950e36468ed05d53ecd2b58058ca2ef3056e77ebf14"
+    },
+    "SharpFixedHalfPacking": {
+      "imports": [
+        "SharpFixedTruthTable"
+      ],
+      "path": "fixed\\SharpFixedHalfPacking.lean",
+      "sha256": "afd9d053e68bb373eb24dac22c4d730fde8ac6986ecfd9500fa73d3fd931a19e"
+    },
+    "SharpFixedIncidenceBank": {
+      "imports": [
+        "SharpFixedHalfPacking"
+      ],
+      "path": "fixed\\SharpFixedIncidenceBank.lean",
+      "sha256": "87af9a8d7ae6e673504eb4430cfa24d3b86db096815aa6f9ea1cc6c9ea1dcb63"
+    },
+    "SharpFixedIncidenceFilter": {
+      "imports": [
+        "SharpFixedIncidencePair"
+      ],
+      "path": "fixed\\SharpFixedIncidenceFilter.lean",
+      "sha256": "fd9b0f8c49d8565406987bd60401f60801eeeb6c7296ce1e0f9bc045539fe3dd"
+    },
+    "SharpFixedIncidencePair": {
+      "imports": [
+        "SharpFixedIncidenceBank"
+      ],
+      "path": "fixed\\SharpFixedIncidencePair.lean",
+      "sha256": "65a578b93ef3087ccc2363476585cdafb0f83edb2ab0bcd7515d1c8f3c4ba172"
+    },
+    "SharpFixedNativeCallbackBank": {
+      "imports": [
+        "SharpFixedCallbackRows",
+        "SharpFixedNativeLookup",
+        "SharpFixedNativeIncidence",
+        "Paper7.NativeBinaryMask"
+      ],
+      "path": "fixed\\SharpFixedNativeCallbackBank.lean",
+      "sha256": "aeb6ee1b99d23fb37abc24d11beb022237a4f2cf5a1e6f3df295864d6972d249"
+    },
+    "SharpFixedNativeIncidence": {
+      "imports": [
+        "SharpFixedIncidenceBank",
+        "SharpFixedRowKinds",
+        "SharpFixedRawFields",
+        "SharpFixedNativeLookup",
+        "Paper7.NativeDfsOriginalIncidences",
+        "Paper7.NativeDfsLeafPorts",
+        "Paper7.NativeDfsOriginArity"
+      ],
+      "path": "fixed\\SharpFixedNativeIncidence.lean",
+      "sha256": "003162981e5d0b1daac9ab50c9a5cc8cee04666032c6beb980a3d51df30ab45b"
+    },
+    "SharpFixedNativeLookup": {
+      "imports": [
+        "Paper7.NativeDfsArchiveLookup",
+        "Paper7.NativeDfsRootDirect",
+        "Paper7.NativeDfsPolynomialFiles",
+        "Paper7.NativeDfsFileTerms",
+        "Paper7.NativeBinaryWords"
+      ],
+      "path": "fixed\\SharpFixedNativeLookup.lean",
+      "sha256": "6f759d8b5680ebd0768b22ef6a28a56a14729b0dc4e1a455d2ef0252264021e1"
+    },
+    "SharpFixedNativeScalar": {
+      "imports": [
+        "SharpFixedConcreteNativeJob",
+        "Paper7.NativeDfsRootBaseRing"
+      ],
+      "path": "fixed\\SharpFixedNativeScalar.lean",
+      "sha256": "6a31c32b591b7b3a27af7d7253e1d6d0a2ac00d1569795119b13b96690c60942"
+    },
+    "SharpFixedNativeScalarCard": {
+      "imports": [
+        "SharpFixedNativeScalar"
+      ],
+      "path": "fixed\\SharpFixedNativeScalarCard.lean",
+      "sha256": "78e98a68d9578711dbb6318c1d7a21eb544f545b99fca2948f46542307c7ce80"
+    },
+    "SharpFixedOrderedCanonical": {
+      "imports": [
+        "SharpFixedCodeRoundtrip",
+        "Mathlib.Data.Finset.Sort"
+      ],
+      "path": "fixed\\SharpFixedOrderedCanonical.lean",
+      "sha256": "a2b8eb609db65dfbd757a73d54c828464c9670a2abe8d6086e051900d74ac2e8"
+    },
+    "SharpFixedPortableEnd": {
+      "imports": [
+        "SharpFixedCNF"
+      ],
+      "path": "fixed\\SharpFixedPortableEnd.lean",
+      "sha256": "c39a4f7ad9c5a29c556981eabfe22de0d2701495cd341e0ff3e38b72af8ea501"
+    },
+    "SharpFixedRawFields": {
+      "imports": [
+        "SharpFixedIncidenceBank"
+      ],
+      "path": "fixed\\SharpFixedRawFields.lean",
+      "sha256": "ab7b0286826c563cd194915628e8614c6452032cd347c01bfd69565f757acef6"
+    },
+    "SharpFixedRowKinds": {
+      "imports": [
+        "SharpFixedIncidenceBank"
+      ],
+      "path": "fixed\\SharpFixedRowKinds.lean",
+      "sha256": "93803b157b80c945b9d51a4accfd894e8dcadd552c7440b405c257af134d8086"
+    },
+    "SharpFixedTruthTable": {
+      "imports": [
+        "SharpFixedPortableEnd"
+      ],
+      "path": "fixed\\SharpFixedTruthTable.lean",
+      "sha256": "c64c2a2c0e5a4a75274ec0afd5608fabc188637f3d36df9c95ffa82f25db8516"
+    },
+    "SharpFixedUniformDispatch": {
+      "imports": [
+        "SharpFixedCanonicalDispatch",
+        "CanonicalLength",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.Analysis.SpecialFunctions.Log.Base"
+      ],
+      "path": "fixed\\SharpFixedUniformDispatch.lean",
+      "sha256": "6380791d4fd2294861f23f60f311761880d3ba80c142652ccc6d68b637ba4db0"
+    },
+    "SharpFixedZeroCanonical": {
+      "imports": [
+        "SharpFixedPortableEnd",
+        "CanonicalRowsPrints",
+        "Paper7.NativeDfsPolynomialFiles"
+      ],
+      "path": "fixed\\SharpFixedZeroCanonical.lean",
+      "sha256": "027ba263bc60fb00cd984fb0d93fb593e2ef982628932f9bf7063bcb6cb132a4"
+    },
+    "SignedPresence": {
+      "imports": [
+        "PhysicalWordEquality",
+        "CanonicalRowProjection",
+        "NativeProducerAssembly"
+      ],
+      "path": "verification\\fixed-producer\\SignedPresence.lean",
+      "sha256": "f29dad72f5d262c76ff2844fe8c6df4688630fb8cfe7b670802d36dafed90cea"
+    },
+    "TypedGeometryCorrespondence": {
+      "imports": [
+        "RawRaggedGeometry",
+        "TypedRowBinding",
+        "SharpFixedConcreteNative"
+      ],
+      "path": "verification\\fixed-producer\\TypedGeometryCorrespondence.lean",
+      "sha256": "2566f546247aa87affa5a9d54db64d61e15145d80d83f623dabeda77e0764c63"
+    },
+    "TypedMetadataSeam": {
+      "imports": [
+        "ActualVertexDispatch",
+        "TypedVertexPrimitives",
+        "SharpFixedConcreteNativeJob",
+        "TypedGeometryCorrespondence"
+      ],
+      "path": "verification\\fixed-bank\\TypedMetadataSeam.lean",
+      "sha256": "c39171e30fb38111ce39607ceadedd2b2248340040ad91aa629a8c295ff0176a"
+    },
+    "TypedRowBinding": {
+      "imports": [
+        "AllRaggedRows",
+        "ConcreteWireCodec"
+      ],
+      "path": "verification\\fixed-producer\\TypedRowBinding.lean",
+      "sha256": "7734880d1a26d3dfebdb32f2bc0c3ee1fcefdee5de89f3463f891c136da2cb27"
+    },
+    "TypedVertexPrimitives": {
+      "imports": [
+        "ActualVertexRecord",
+        "SharpFixedConcreteNative",
+        "CanonicalScopeDischarge",
+        "SharpFixedClauseOrdinals"
+      ],
+      "path": "verification\\fixed-bank\\TypedVertexPrimitives.lean",
+      "sha256": "814d81063ccb2f05a1f6810b0c87a57384e187b71b8686907e67a9f9bda09760"
+    },
+    "VariableExternalDirectory": {
+      "imports": [
+        "VariableOwnerDirectory",
+        "ExternalClauseKeys"
+      ],
+      "path": "verification\\fixed-producer\\VariableExternalDirectory.lean",
+      "sha256": "37b74352ff76edf50981f3a4a4ddab6c874bf90ed84772393e30735baaa1e162"
+    },
+    "VariableOwnerDirectory": {
+      "imports": [
+        "VariablePrefixCount"
+      ],
+      "path": "verification\\fixed-producer\\VariableOwnerDirectory.lean",
+      "sha256": "126e7868194ccd81bd595ab9a1db8434fd174fb6e3e2547b371c0f1242d6e31d"
+    },
+    "VariablePrefixCount": {
+      "imports": [
+        "LiteralOccurrenceScan"
+      ],
+      "path": "verification\\fixed-producer\\VariablePrefixCount.lean",
+      "sha256": "7a9bb9114855a3f400abda8cfd75ac99ce9984ad27ac9ab9d0c60c03de6dace5"
+    }
+  },
+  "order": [
+    "CanonicalRagged",
+    "CanonicalFrameMachine",
+    "CanonicalFrameCPCursor",
+    "CanonicalRowsCP",
+    "CanonicalRowsNormalize",
+    "CanonicalScan",
+    "CanonicalScanPrints",
+    "CanonicalUncons",
+    "CanonicalLoop",
+    "CanonicalSerialStep",
+    "CanonicalContextStep",
+    "CanonicalSerialMap",
+    "CanonicalContextMap",
+    "CanonicalLiteralPrints",
+    "CanonicalUnused",
+    "CanonicalNativePrints",
+    "CanonicalRowsPrints",
+    "CanonicalOccurrence",
+    "CanonicalUnusedCount",
+    "CanonicalListCount",
+    "PhysicalCountPrefix",
+    "DoubleTrackTrim",
+    "CP74CountTrim",
+    "CanonicalCountWord",
+    "CP74CanonicalCountTrim",
+    "FixedCountPost",
+    "FixedTrivialRows",
+    "FixedTrivialFlag",
+    "SharpFixedGadgets",
+    "SharpFixedCNF",
+    "SharpFixedPortableEnd",
+    "SharpFixedZeroCanonical",
+    "SharpFixedCodeNormalization",
+    "SharpFixedCodeRoundtrip",
+    "FixedTrivialSemantics",
+    "SharpFixedCanonicalDispatch",
+    "CanonicalLength",
+    "SharpFixedUniformDispatch",
+    "FixedTrivialDispatch",
+    "SharpFixedOrderedCanonical",
+    "FixedHardDispatch",
+    "FixedNativeRate",
+    "OrderedPorts",
+    "LabeledClause",
+    "SharpFixedTruthTable",
+    "SharpFixedHalfPacking",
+    "SharpFixedIncidenceBank",
+    "SharpFixedIncidencePair",
+    "SharpFixedIncidenceFilter",
+    "SharpFixedConcreteRows",
+    "SharpFixedConcreteMultiplicity",
+    "SharpFixedConcretePack",
+    "SharpFixedConcreteNeutral",
+    "SharpFixedConcreteGuard",
+    "SharpFixedRowKinds",
+    "SharpFixedRawFields",
+    "SharpFixedNativeLookup",
+    "SharpFixedNativeIncidence",
+    "SharpFixedConcreteNative",
+    "SharpFixedBankKeys",
+    "SharpFixedCallbackRows",
+    "SharpFixedNativeCallbackBank",
+    "SharpFixedClauseOrdinals",
+    "SharpFixedConcreteNativeJob",
+    "SharpFixedNativeScalar",
+    "FixedNormalizedD1",
+    "FixedDescriptorBudget",
+    "FixedChargedD1",
+    "NativeCountValue",
+    "SharpFixedConcreteRowSemantic",
+    "SharpFixedConcretePortValues",
+    "SharpFixedNativeScalarCard",
+    "SharpFixedConcreteMaskEquiv",
+    "SharpFixedConcreteCountWord",
+    "FixedNativeExactOutput",
+    "MeasuredCallback",
+    "FixedUniformFinish",
+    "FixedCanonicalFinish",
+    "FixedCanonicalUnused",
+    "FixedRateRegularized",
+    "FixedCanonicalRate",
+    "FixedUniformRate",
+    "SharpFixedCanonicalSize",
+    "FixedCanonicalInterface",
+    "FixedHardInterface",
+    "RaggedRecordReader",
+    "CanonicalRowProjection",
+    "NativeProducerAssembly",
+    "LiteralOccurrenceScan",
+    "VariablePrefixCount",
+    "ExternalClauseKeys",
+    "FramedRecordCount",
+    "FramedRecordMap",
+    "PhysicalWordEquality",
+    "LatestDictionary",
+    "DictionaryIndex",
+    "PackedOccurrenceOrdinals",
+    "ExternalOccurrenceRecords",
+    "ClauseOccurrenceBank",
+    "VariableOwnerDirectory",
+    "VariableExternalDirectory",
+    "ChainStepRecord",
+    "InternalChainLinks",
+    "ChainLoopCallback",
+    "FullChainFile",
+    "AllRaggedRows",
+    "FramedFlattenOwner",
+    "GeometryCallbackBank",
+    "NeutralSuffix",
+    "PreparedGeometry",
+    "RawRaggedGeometry",
+    "ConcreteWireCodec",
+    "TypedRowBinding",
+    "TypedGeometryCorrespondence",
+    "ComputedHeader",
+    "RawRaggedHeader",
+    "GraphBytesBinding",
+    "CanonicalScopeDischarge",
+    "CanonicalDimensionsPrints",
+    "CanonicalBodyComputes",
+    "FixedFinalProducerSplice",
+    "ActualVertexWidth",
+    "SignedPresence",
+    "ActualVertexPort",
+    "PreparedCallbackRows",
+    "PreparedCallbackFile",
+    "PreparedBankPredicates",
+    "PreparedCallbackNative",
+    "ActualClauseCode",
+    "ActualVertexRecord",
+    "ActualVertexDispatch",
+    "FixedFinalBankSplice",
+    "TypedVertexPrimitives",
+    "TypedMetadataSeam",
+    "SharpFixedDensityEndpoint"
+  ],
+  "receipts": {
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\cp74-incremental-closure-audit-01\\receipt.json": "5ec09f75e95c549896c7788db7baa80e6fa7c1afa9d6960a7358d73ae939db01",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\fixed-integration-audit\\replay-02\\receipt.json": "10911e29fc9c2d97f3948eb03fda2c88e1b2bc2062991a3430df6b314bd73c63",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\fixed-integration-audit\\replay-complete-03\\receipt.json": "463aa5710aa187efd2ee85d7f804b075d442292cf9116402a8aa5283060e9a6d",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\fixed-producer\\producer-full-audit-03\\receipt.json": "3fc52ca329d8987866925a239c842c8c8c63213d267261fa6ed6ecc429d9a31f"
+  },
+  "scope": "cold-extension/hot-exact-baseline",
+  "tool_sha256": "20bc808248e38cf072f84f4eb389f8f98e5925d703bcbfa400d9dd44f310c4db"
+}

@@ -1,0 +1,3 @@
+'SharpETH.Fixed.exact_original_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.source_residue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.upper_wire_count' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SharpETH.Fixed.ConcreteNative.hard_descriptor_is_native_bank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpETH.Fixed.ConcreteNative.hard_producer_from_metadata_bytes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

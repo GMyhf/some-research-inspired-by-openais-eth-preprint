@@ -1,0 +1,25 @@
+{
+  "object": "3C340A34C60719DBE3075EA2B76822E53EDA7A323C91B2CEF67CADDAB76BF633",
+  "scope": "fully native both sharp bounds; one fixed ordinary routine",
+  "log": "1E50408CFA25126C7450F9E79D2B9989DFB1A8D1A88CDCD3CBA43021247C26F7",
+  "source": "3B0968289D05BA13F9D3948496268238239A4E8AC8142CD622099896FDCEF7D3",
+  "audits": [
+    "'SharpETH.Ordinary.t2_fully_native_both_of_large_realized_syntax' depends on axioms: [propext,\r\n Classical.choice,\r\n Quot.sound]",
+    "'SharpETH.Ordinary.t2_fully_native_both_of_realized_syntax' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SharpETH.Ordinary.t2_fully_native_both' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "status": "strict-pass",
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "parents": {
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\t2-right-high-kernel-01\\receipt.json": "CC84C0B105E614C00E460E64BEBB90A2AB7591F764C0D697C8B6B44EBAA6DD22",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\t2-right-high-kernel-01\\T2RightHighKernelSharp.olean": "98A4B87FA4D9F44EFA244F589643181F8152B396EA9D2DE7677E72B4784B9D90",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\outer\\T2OuterDispatchSolvedEnvelopeReplay04\\receipt.json": "0671FC6CEB37D5E20C0B2CBE754A0ED655489FE9392E836810A576F21292DEB8",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\outer\\T2OuterDispatchSolvedEnvelopeReplay04\\T2OuterDispatchSolvedEnvelope.olean": "F3DBE56125127226EC417EC2968BBBD90F589EC08BDCA8253FB9006431CD5BF7",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\general-sender-bridge\\T2DenseSyntaxTannerAdapterReplay02\\receipt.json": "4C491576AA30C9B595E49F5937C635F29DCED6522CE3DEB96860471FBE88C3C5",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\general-sender-bridge\\T2DenseSyntaxTannerAdapterReplay02\\T2DenseSyntaxTannerAdapter.olean": "04E2145437492E3A27B4F8CED0AB82EFB8F7E0078BE57D44605932DD37B0CBCF",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\t2-right-high-kernel-01\\lean-path.txt": "4D6FE538DE3C4DD9BEB80503355E31E95E3858DC37531D0CEB4A81E01774BD3D",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\outer\\T2OuterDispatchSolvedEnvelopeReplay04\\lean-path.txt": "9811C6ED87524D5C510680A0B36E336C30A1E2BDF3C1132B0687D267D85AAEB6",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\general-sender-bridge\\T2DenseSyntaxTannerAdapterReplay02\\lean-path.txt": "0B73B52D50FE60AF0ABE4A184337C8F0551462D0C0EBED6E26DB0D772DFC1A61",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\lean-cache-coalesce-99001\\verified-copies.json": "277C63B0C4D40E99B9A317131E4F8DCC76C5F042762F71459516E7A153E77177"
+  }
+}

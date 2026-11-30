@@ -1,0 +1,2 @@
+'SharpETH.Fixed.Producer.tuple_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.native_complete_from_computes' depends on axioms: [propext, Classical.choice, Quot.sound]

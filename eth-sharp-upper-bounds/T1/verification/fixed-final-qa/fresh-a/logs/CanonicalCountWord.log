@@ -1,0 +1,5 @@
+'SharpETH.Output.bits_ne_nil_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Output.trim_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Output.canonicalize_countWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Output.prepend_zero_value' depends on axioms: [propext]
+'SharpETH.Output.unused_variable_output' depends on axioms: [propext, Classical.choice, Quot.sound]

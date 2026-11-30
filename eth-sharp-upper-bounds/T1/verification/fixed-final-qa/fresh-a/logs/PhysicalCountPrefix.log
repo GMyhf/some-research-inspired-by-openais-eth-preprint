@@ -1,0 +1,2 @@
+'SharpETH.Ordinary.coefficient_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Ordinary.unused_shift_file' depends on axioms: [propext, Classical.choice, Quot.sound]

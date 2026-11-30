@@ -1,0 +1,3 @@
+'SharpUpper.Canonical.Physical.CPCursor.prints_dimensions_and_body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

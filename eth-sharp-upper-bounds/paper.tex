@@ -1,0 +1,208 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=23mm,bottom=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp Time Upper Bounds for Exact Counting of Bounded-Width CNFs},
+  pdfauthor={Chuhang Ding},pdfsubject={A Lean formalization of the Appendix D upper bounds}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\countsat}{\#\mathrm{SAT}}
+\newcommand{\code}[1]{\texttt{#1}}
+\DeclareMathSizes{10}{10}{8}{6}
+\DeclareMathSizes{10.95}{10.95}{8}{6}
+\emergencystretch=1.5em
+
+\title{Sharp Time Upper Bounds for Exact Counting\protect\\of Bounded-Width CNFs}
+\author{Chuhang Ding\\[2pt]\normalsize Peking University}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We formalize the two time bounds in Appendix~D of OpenAI's
+\emph{The Exponential Time Hypothesis is False} for exact counting of
+canonically encoded bounded-width CNFs. For each fixed clause width,
+one deterministic file-tape machine handles both arbitrary density and
+every fixed-density class. Its time bound has a polynomial factor and
+an exponential factor \(2^{O(n\log\log n/\sqrt{\log n})}\) in general,
+improving to \(2^{O(n/\sqrt{\log n})}\) at fixed density. Correct binary
+output, halting time, and polynomial visited-tape space are certified
+for the same execution. The rates are those of the manuscript; the
+contribution is their machine-level formalization in Lean.
+\end{abstract}
+
+\section{Statement and machine model}
+
+Fix \(k\geq 2\). Let \(F\) be a CNF on \(n\) declared variables,
+with \(m\) clauses and at most \(k\) literals per clause in its canonical
+encoding. Each clause row lists its distinct signed literal codes in
+sorted order, and no row is repeated. The input relation connects the
+actual bits to \(F\). Unused declared variables range over both Boolean
+values. The output is the binary word for the natural number
+\(\countsat(F)\), least significant bit first, with the one-bit word
+\(0\) for zero. Write \(S=n+m+1\) and use base-two logarithms.
+
+Time counts transitions in the deterministic ordinary file-tape model
+of the Lean development. The space bound applies to visited tape cells
+throughout the execution. The machine starts from the canonical formula
+word, without a precomputed network or a table of tensor entries.
+
+\begin{theorem}[One machine for both bounds]\label{thm:both}
+For every fixed \(k\geq 2\), there is a deterministic ordinary file-tape
+routine \(Z_k\) that halts with the exact binary count on every canonical
+input of width at most \(k\). For every such input with \(n\geq20\),
+\[
+ T_{Z_k}(F)\leq S^{O_k(1)}2^{O_k(n\log\log n/\sqrt{\log n})},
+ \qquad W_{Z_k}(F)\leq S^{O_k(1)}.
+\]
+For every fixed real \(D\geq0\), on inputs with \(m\leq Dn\) and \(n\geq20\),
+\[
+ T_{Z_k}(F)\leq S^{O_{k,D}(1)}2^{O_{k,D}(n/\sqrt{\log n})}.
+\]
+The polynomial space bound still applies. The routine is chosen before
+\(D\) and before the input. Smaller sizes are also covered by the
+formal theorem.
+\end{theorem}
+
+The Lean predicate \code{SharpCountsBoth} gives an all-input version.
+Its general-density exponent is \(E+R\max\{0,g(n)\}\), with fixed
+\(E,R\geq0\) and \(g(n)=n\log\log n/\sqrt{\log n}\) on \(n\geq20\).
+Its fixed-density exponent is a constant times
+\(n/\sqrt{\log(n+16)}\); the predicate quantifies over natural density
+bounds, so using \(\lceil D\rceil\) gives the real-density statement.
+Each resource clause refers to the same routine, input word and output
+word. For input bit length \(L\), the checked bounds
+\[
+ n+2+4m \leq L \leq n+2+4m+km(8n+4)
+\]
+make \(L+1\) and \(S\) polynomially related for fixed \(k\).
+
+\section{Why the two exponents differ}
+
+\paragraph{Direct clause contraction (T1).}
+Use one Boolean satisfaction tensor per clause and connect occurrences
+of each variable by equality tensors of arity at most three. Subdividing
+wires yields a bipartite network with ordered ports. Every satisfying
+assignment on the occurring variables extends uniquely to the equality
+wires. The physical construction with neutral padding has at most
+\(4km+n\) wires, maximum arity \(\max\{k,3\}\), precision \(n+1\), and
+truncation order one. The padding makes the precision legal even when
+few variables occur. The run produces its layout and local entry
+computations from the input word, restores the factor \(2^u\) for the
+\(u\) unused variables exactly once, and prints the canonical count.
+The bound \(\countsat(F)\leq 2^n\) makes \(2^{n+1}\) sufficient as a
+modulus. Empty clauses and the formula with no clauses are covered.
+
+The T1 polynomial time prefactor and space bound are chosen before
+the nonnegative real density \(D\). For \(m\leq Dn\), the checked
+exponent is
+\[
+ K_0\bigl(8(4kD+1)+3\bigr)\sqrt{1+\log(8\max\{1,k\})}\,
+      \frac{n}{\sqrt{\log(n+16)}},
+\]
+where \(K_0\) is independent of \(F\) and \(D\). This explicit
+affine dependence on \(D\) is used by the combined routine.
+
+\paragraph{Sparse parity queries (T2).}
+In the dense branch, deterministic sparsification and the initial and
+greedily selected parity rows reduce counting to a stream of queries on
+the original \(n\) variables. Let \(\lambda=\lceil\log n\rceil\) and
+\(\nu=\lceil\log\lambda\rceil\). Every reached query has at most \(6n\)
+equations, each of degree at most \(k\) and with
+\(\lambda^{O_k(1)}\) listed terms. These properties are proved for the
+queries the machine emits, including the evaluation of candidates.
+
+The incidence encoding follows Appendix~D of \cite{eth}. Branching on
+high-incidence variables leaves polylogarithmic occurrence per free
+variable. Group the tests and variables separately into
+\(J=\lceil n^{1/4}\rceil\) groups per side. If \(N_{gh}\) counts
+incidences between groups \(g,h\), and \(N=\sum_{g,h}N_{gh}\), the
+truncated parity lift retains total incidence degree at most
+\(K=O_k(n)\). For fixed block degrees \(0\leq d_{gh}\leq N_{gh}\)
+with sum at most \(K\), rank the subsets in each block; invalid
+wire indices contribute zero. The wire bound is
+\[
+ M\leq \sum_{g,h}\left\lceil\log\binom{N_{gh}}{d_{gh}}\right\rceil
+    \leq J^2+\log\binom{N+K}{K}=O_k(n\nu).
+\]
+Indeed, the product of the block binomial coefficients counts certain
+subsets of at most \(K\) of the \(N\) incidences. They are among the
+monomials of total degree at most \(K\) in \(N\) formal variables.
+Ranking avoids building a table of these subsets.
+
+The ordinary query evaluator charges local entry generation, contraction
+and readout. Its precision and reached branch sizes are budgeted
+against the original declared variable count, not an assumed residual
+size. The degree fits the sublinear contraction threshold for
+sufficiently large \(n\). The contraction scale is consequently
+\[
+ O_k\!\left(\frac{n\nu}{\sqrt{\log(n\nu)}}\right)
+ =O_k\!\left(\frac{n\log\log n}{\sqrt{\log n}}\right).
+\]
+In Appendix~D's rate calculation the high-variable branches contribute
+at most \(n/\sqrt{\lambda}\) to the exponent, and the arrays of block
+degrees contribute \(O_k(\sqrt n\log n)\). The sparsification visits,
+polylogarithmic-exponent search costs and candidate queries are absorbed
+in the same bound. Sequential evaluation and accumulation preserve
+polynomial visited space. A fixed small-query routine covers the
+bounded exceptional query sizes.
+
+\paragraph{Density dispatch.}
+The outer machine obtains \(n,m\) from the input. For \(n\geq20\) it
+uses the clause route if \(m\leq n\nu\) and the parity route otherwise;
+smaller \(n\) use the clause route. The explicit dependence of T1 on
+density yields the general rate on the clause route even when \(m/n\)
+grows up to \(\nu\). For fixed \(D\), eventually
+\(\nu\geq\lceil D\rceil\); every input with \(m\leq Dn\) then takes the
+sharper route. The finite exceptions are absorbed into the constants
+for that density without changing the machine. A separate asymptotic
+claim for each fixed density would not suffice for this dispatch.
+
+\section{Lean endpoints and verification scope}
+\begin{description}
+\item[T1.] \code{SharpFixedDensityEndpoint.lean}:
+\newline\code{SharpETH.Fixed.ConcreteNative.sharp\_fixed\_density}.
+\item[T2.] \code{T2FullyNativeBoth.lean}:
+\newline\code{SharpETH.Ordinary.t2\_fully\_native\_both}.
+For \(k\geq2\), this declaration supplies a routine \(Z\) satisfying
+\code{SharpCountsBoth k Z}.
+The retained Tanner source discharges the realized-query syntax
+condition. The charged residual evaluator and outer composition
+discharge the other intermediate premises; the final endpoint
+assumes no query oracle.
+\end{description}
+
+The verified environment uses Lean 4.24.0, the pinned Mathlib
+revision \code{f897ebcf72cd}, and the Paper~VII CP74 proof baseline.
+The T1 extension was rebuilt in two empty extension object
+directories; its audit covered 2,832 kernel declarations.
+The four final T2 modules were rebuilt in a fresh extension object
+directory with warnings treated as errors; 13 named declarations
+were audited. These replays reused pinned prerequisite objects.
+Both endpoints depend only on \code{propext}, \code{Classical.choice},
+and \code{Quot.sound}, with no dependency on \code{sorryAx}.
+
+The rates in this note match the upper bounds already stated in
+\cite{eth}; sharp here refers to those rates, without an optimality
+or lower-bound claim. The upstream scope note \cite{oaiscope}
+reports a checked arbitrary-density bound with a squared
+\(\log\log n\) factor at the cited revision. The present proof is
+for the local ordinary file-tape model and canonical encoding.
+It does not claim a port to the official Lean comparator or a
+verified parser for arbitrary external formats.
+
+\paragraph{AI contribution disclosure.}
+Chuhang Ding set the research questions and direction and proposed
+conjectures. AI assistants and agents contributed to proofs, tests,
+Lean formalization, review, and writing.
+
+\begin{thebibliography}{9}
+\bibitem{eth}
+OpenAI. \emph{The Exponential Time Hypothesis is False}.
+17 October 2026, revised 25 October 2026. See Theorem~1.1 and
+\href{https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-reduction.tex}{Appendix~D, A sharper bound for exact counting}.
+
+\bibitem{oaiscope}
+OpenAI. \href{https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/378.md}{Lean scope note for \emph{The Exponential Time Hypothesis is False}}.
+\code{openai/math}, revision \code{7ef5c0cc5ca4}.
+\end{thebibliography}
+\end{document}

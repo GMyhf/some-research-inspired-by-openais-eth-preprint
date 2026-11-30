@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Producer.compile_variable_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.physical_all_clause_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.physical_all_chain_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.physical_all_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

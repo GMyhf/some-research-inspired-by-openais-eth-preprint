@@ -1,0 +1,2 @@
+'SharpETH.HighLaunch.RawSharpSyntax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.HighLaunch.actual_high_kernel_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

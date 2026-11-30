@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Incidence.signed_row_iff' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Incidence.equal_row_iff' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Incidence.equal_exact_pair' does not depend on any axioms
+'SharpETH.Fixed.Incidence.neutral_exact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

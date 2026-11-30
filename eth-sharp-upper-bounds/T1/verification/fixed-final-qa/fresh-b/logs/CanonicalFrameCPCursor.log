@@ -1,0 +1,4 @@
+'SharpUpper.Canonical.Physical.CPCursor.consume_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.stops_after_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.prefix_tape_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.exact_step' depends on axioms: [propext, Classical.choice, Quot.sound]

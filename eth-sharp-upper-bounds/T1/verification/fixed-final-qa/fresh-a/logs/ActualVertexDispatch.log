@@ -1,0 +1,4 @@
+'SharpETH.Fixed.PreparedBank.branch_computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.actual_all_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.raw_metadata' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.raw_descriptor_if_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

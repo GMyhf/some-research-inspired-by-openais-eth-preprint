@@ -1,0 +1,2 @@
+'SharpETH.Fixed.Producer.external_directory_exact' depends on axioms: [propext]
+'SharpETH.Fixed.Producer.external_variable_directory' depends on axioms: [propext, Classical.choice, Quot.sound]

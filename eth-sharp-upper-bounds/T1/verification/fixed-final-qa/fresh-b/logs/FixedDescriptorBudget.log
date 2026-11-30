@@ -1,0 +1,5 @@
+'SharpETH.Fixed.DescriptorBudget.rows_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.DescriptorBudget.clauses_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.DescriptorBudget.concrete_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.DescriptorBudget.raw_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.DescriptorBudget.raw_source_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

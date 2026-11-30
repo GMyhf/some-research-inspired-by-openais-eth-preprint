@@ -1,0 +1,25 @@
+{
+  "status": "strict-pass",
+  "scope": "one uniform sharp call kernel for every actual high-mask branch of a covered original raw parity word",
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "parents": {
+    "t2-right-reached-mode-input-01/receipt.json": "B609F7ED75C6CE72B7331398986EFA2EA75808775E28B68040A51EA004B70F67",
+    "t2-right-reached-mode-input-01/lean-path.txt": "D1A4AD6D82C95F5961F8E0BB29D42ECF68B4BEA5A25CE653152827D01FF376B2",
+    "t2-right-reached-mode-input-01/T2RightReachedModeInput.olean": "BA170E63E31819CB37603CDBF47349CA551FCFE6DAE289D4519BBA48ECB7D8A2",
+    "native-descriptor-keyed-145/receipt.json": "D606527A73FC1DBB0234D0E8AB54314E6EF0D5530D06D57FAA416BE6DD54297B",
+    "native-descriptor-keyed-145/NativeModeReachedSharp.olean": "9C97D24678BD6BE8AAF3932C8B044E7ADD9525A98E41FEF452AA881FC21897D1",
+    "../high-launch/replay-951/receipt.json": "3C1C2CD4D5CA52736494C34F7E38EE935C039BC3456AD5635EEEF5BC14881FA7",
+    "../high-launch/replay-951/T2HighReachedPayloadSize.olean": "4FC5B9EA62A9CE686DBC1FC9DEF8A37FA4214242ED59D9088A2282F601E83742",
+    "native-descriptor-keyed-145/lean-path.txt": "E76677D79F7E10C3E9F50093CDF705CD4071A858F89514494C8B6AA907EFCB29",
+    "t2-right-high-kernel-payload-path.txt": "EAFABDA406BB585AEF03BAF33BBBBAB861E9AF577D8C349FE1A38059E046C11F"
+  },
+  "module": "T2RightHighKernelSharp",
+  "source": "29A3D3EED8CDFC0457FB8A73859FD2892661E8C4E57BD2460F45E66164C6558D",
+  "object": "98A4B87FA4D9F44EFA244F589643181F8152B396EA9D2DE7677E72B4784B9D90",
+  "log": "D5AB672ACFCEFD8ABA89DBA2523C9037D0BC6581C7D9757D21C632BB8EA25CFF",
+  "audits": [
+    "'SharpETH.HighLaunch.RawSharpSyntax' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SharpETH.HighLaunch.actual_high_kernel_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

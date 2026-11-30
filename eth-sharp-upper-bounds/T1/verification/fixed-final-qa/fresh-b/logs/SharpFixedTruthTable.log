@@ -1,0 +1,7 @@
+'SharpETH.Fixed.table_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.table_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.clause_entry_iff' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.equality_entry_iff' depends on axioms: [propext]
+'SharpETH.Fixed.padded_false_local' depends on axioms: [propext]
+'SharpETH.Fixed.all_table_cells_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.physical_vertex_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SharpETH.Fixed.ConcreteNative.clause_ports_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.local_clause_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.local_chain_sem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.every_left_iff_graph' depends on axioms: [propext, Classical.choice, Quot.sound]

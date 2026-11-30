@@ -1,0 +1,5 @@
+'SharpETH.Fixed.Producer.all_coded_rows_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.clause_codec_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.external_codec_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.chainScopes_map' depends on axioms: [propext]
+'SharpETH.Fixed.Producer.internal_codec_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'SharpUpper.Canonical.Physical.CPCursor.computes_row_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.computes_formula_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

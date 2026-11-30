@@ -1,0 +1,2 @@
+'SharpETH.Fixed.Incidence.paired_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Incidence.right_is_exact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

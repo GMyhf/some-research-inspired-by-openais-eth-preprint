@@ -1,0 +1,6 @@
+'SharpETH.Fixed.Incidence.keep_owners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Incidence.keep_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Incidence.bank_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Incidence.one_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Incidence.local_word_eq' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Incidence.local_key_eq' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'SharpETH.Fixed.Concrete.flatten_nested' depends on axioms: [propext]
+'SharpETH.Fixed.Concrete.clause_external_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.clause_internal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.chain_external_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.chain_internal_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.emitted_exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]

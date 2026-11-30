@@ -1,0 +1,41 @@
+{
+  "status": "strict-pass",
+  "scope": "two accepted terminal T2 suffix modules independently compiled from source into fresh object directories; original pinned dependencies reused; no full upstream or Paper VII rebuild",
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "compiler": "20BC808248E38CF072F84F4EB389F8F98E5925D703BCBFA400D9DD44F310C4DB",
+  "results": [
+    {
+      "module": "T2LeftReachedModeFee",
+      "source": "A4C1C0F1B97E7698FF3EA368201516DEA1EFB5F076C0A2533950850C1FA0B92C",
+      "originalReceipt": "86E4D4D81E82C06BA2BEFF255BD7B856D69BEDD85B6664AFF38493EB268B28B8",
+      "auditLog": "CBC024F1FC54886C50E80819BA7DA028B8C983F0A15D06B44FB0B5B57B1AB2E3",
+      "originalLog": "CBC024F1FC54886C50E80819BA7DA028B8C983F0A15D06B44FB0B5B57B1AB2E3",
+      "pathList": "9EFEC37F3FD0EA22FF7971D4CAF3CB5D61BC0B5B78F2F8A0A08AEE91DE88F3CE",
+      "freshObject": "71F20C1F9E6F9CDF957E8E53566543D754A579C6F8ADA7BB2C0086F5C1568AF9",
+      "priorObject": "54B0943B52C42BDBD8C3FC5EF2FDB2ECEC521F861E567B6A4425F7A4021EF05B",
+      "audits": [
+        "'SharpETH.HighLaunch.eventually_reached_padded_mode_fee' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "exit": 0
+    },
+    {
+      "module": "T2LeftNeutralPadSize",
+      "source": "3284CBF0E53BBEA249B3A86F3BB8B2D0EFB2F5854D0C787E0077C380BBDC1336",
+      "originalReceipt": "83FCB0907B6B05CD1790977C3D6470BF88AE023992B0DC6AA6BA5165926F9422",
+      "auditLog": "8EE3B2B04FE07E3BC7F5A70AB4A072E2E2D1458945121CD4B3FE3C94DF29299A",
+      "originalLog": "8EE3B2B04FE07E3BC7F5A70AB4A072E2E2D1458945121CD4B3FE3C94DF29299A",
+      "pathList": "B12AE97B97F37262C93B1C63BA3BA2E0E3C275DD83535DD2D0B1A0F2E4E45B63",
+      "freshObject": "91821A8A05E3489DE73A6D122B822F1874FD51E355895CA17C0456E4552659EA",
+      "priorObject": "DED2A45C410ABC13690EBCF7FFC2455451F4417DB231E3228B2E30D5A9BA7E87",
+      "audits": [
+        "'SharpETH.Compact.NeutralPadding.bare_fields_size' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SharpETH.Compact.NeutralPadding.bare_local_input_cap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SharpETH.Compact.NeutralPadding.bare_jet_reply_size' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SharpETH.Compact.NeutralPadding.retained_frame_physical_sizes' depends on axioms: [propext,\r\n Classical.choice,\r\n Quot.sound]",
+        "'SharpETH.Compact.NeutralPadding.retained_compiler_physical_sizes' depends on axioms: [propext,\r\n Classical.choice,\r\n Quot.sound]",
+        "'SharpETH.Compact.NeutralPadding.retained_scalar_cost_envelope' depends on axioms: [propext,\r\n Classical.choice,\r\n Quot.sound]"
+      ],
+      "exit": 0
+    }
+  ]
+}

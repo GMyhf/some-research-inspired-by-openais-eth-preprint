@@ -1,0 +1,3 @@
+'SharpUpper.Canonical.Physical.CPCursor.normalized_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.prints_row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.prints_both_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

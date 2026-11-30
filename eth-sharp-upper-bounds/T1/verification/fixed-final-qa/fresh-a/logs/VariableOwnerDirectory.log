@@ -1,0 +1,3 @@
+'SharpETH.Fixed.Producer.owners_file_exact' depends on axioms: [propext]
+'SharpETH.Fixed.Producer.owner_directory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.read_owner_by_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

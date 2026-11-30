@@ -1,0 +1,2 @@
+'SharpETH.Ordinary.computes_trivial_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Ordinary.measured_forward' depends on axioms: [propext, Classical.choice, Quot.sound]

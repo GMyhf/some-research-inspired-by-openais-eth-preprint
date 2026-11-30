@@ -1,0 +1,17 @@
+{
+  "object": "04E2145437492E3A27B4F8CED0AB82EFB8F7E0078BE57D44605932DD37B0CBCF",
+  "scope": "genuinely reached raw sharp syntax with fixed before-input polylog constants",
+  "log": "1C6007362D18ED1E2893E9F7A6FC89C6647CE0A977D6344B846B0D7F10945B6F",
+  "module": "T2DenseSyntaxTannerAdapter",
+  "audits": [
+    "'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.realized_raw_rows_and_arity' depends on axioms: [propext,\r\n Classical.choice,\r\n Quot.sound]",
+    "'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.actual_tanner_raw_sharp_syntax' depends on axioms: [propext,\r\n Classical.choice,\r\n Quot.sound]"
+  ],
+  "dependencyPath": "0B73B52D50FE60AF0ABE4A184337C8F0551462D0C0EBED6E26DB0D772DFC1A61",
+  "parents": [
+    "32D33DF0D612D7FFE0247DFCB236182C608BE89627520CAB3E16AB9A24142456",
+    "CC84C0B105E614C00E460E64BEBB90A2AB7591F764C0D697C8B6B44EBAA6DD22"
+  ],
+  "status": "strict-pass",
+  "source": "A73910FA3C9B5226E4AA9350AE8D427E6E608299E9FCA4931B5EE3D6044E92E8"
+}

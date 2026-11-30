@@ -1,0 +1,3 @@
+'SharpETH.Fixed.Producer.signed_ticks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.signed_tally_empty' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Producer.signed_present_flag' depends on axioms: [propext, Classical.choice, Quot.sound]

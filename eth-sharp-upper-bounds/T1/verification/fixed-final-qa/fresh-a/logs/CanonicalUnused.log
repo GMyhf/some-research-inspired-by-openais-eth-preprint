@@ -1,0 +1,2 @@
+'SharpUpper.Canonical.computes_unused_of_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.prints_same_id' depends on axioms: [propext, Classical.choice, Quot.sound]

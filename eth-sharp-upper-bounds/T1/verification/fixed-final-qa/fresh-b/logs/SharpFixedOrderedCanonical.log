@@ -1,0 +1,7 @@
+'SharpETH.Fixed.CodeNormalization.relation_to_ordered_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpETH.Fixed.CodeNormalization.formulaCodes_physicallyCanonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpETH.Fixed.CodeNormalization.formulaCodes_relation' depends on axioms: [propext, Classical.choice, Quot.sound]

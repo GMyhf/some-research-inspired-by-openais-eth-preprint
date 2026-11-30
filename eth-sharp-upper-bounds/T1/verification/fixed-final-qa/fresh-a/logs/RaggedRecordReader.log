@@ -1,0 +1,2 @@
+'SharpETH.Fixed.Producer.serial_cons' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Producer.read_serial' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SharpETH.Fixed.mem_labeledPortBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.evalLabeledClause_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.mem_variableOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.variableOrder_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.variableOrder_length' depends on axioms: [propext, Classical.choice, Quot.sound]

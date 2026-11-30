@@ -1,0 +1,37 @@
+{
+  "small_cases": [
+    {
+      "n": 32,
+      "m": 96,
+      "c": 25,
+      "expected_count": "3276800",
+      "expected_unmasked_paper_branch": "clause-network",
+      "attached_vertices": 5
+    },
+    {
+      "n": 32,
+      "m": 97,
+      "c": 24,
+      "expected_count": "3145728",
+      "expected_unmasked_paper_branch": "parity",
+      "attached_vertices": 6
+    }
+  ],
+  "large_cases": [
+    {
+      "n": 257,
+      "m": 1028,
+      "clique": 45,
+      "attached_vertices": 38,
+      "count": "177714492190690252552736671716193854538135473488426625241649774592"
+    },
+    {
+      "n": 257,
+      "m": 1029,
+      "clique": 45,
+      "attached_vertices": 39,
+      "count": "174423483076047840468426733351079153528170001757159465514952556544"
+    }
+  ],
+  "scope": "Arithmetic selector/count reference only, not an ordinary-machine execution. Finite exception may bypass paper dispatch."
+}

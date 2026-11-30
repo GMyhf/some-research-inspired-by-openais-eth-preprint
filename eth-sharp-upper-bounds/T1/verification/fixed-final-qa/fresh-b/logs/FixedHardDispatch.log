@@ -1,0 +1,1 @@
+'SharpETH.Fixed.CanonicalDispatch.uniform_trivial_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SharpETH.PortTrim.CP74.trim_append' depends on axioms: [propext]
+'SharpETH.PortTrim.CP74.normalized_canonicalize' depends on axioms: [propext]
+'SharpETH.PortTrim.CP74.canonical_count_printer' depends on axioms: [propext, Classical.choice, Quot.sound]

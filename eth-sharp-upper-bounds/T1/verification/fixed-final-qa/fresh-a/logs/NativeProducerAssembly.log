@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Producer.size_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.binary_endpoint_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.collect_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.native_raw_assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

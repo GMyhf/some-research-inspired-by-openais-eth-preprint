@@ -1,0 +1,3 @@
+'SharpUpper.Canonical.Physical.CPCursor.row_terminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.row_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.row_warmed' depends on axioms: [propext, Classical.choice, Quot.sound]

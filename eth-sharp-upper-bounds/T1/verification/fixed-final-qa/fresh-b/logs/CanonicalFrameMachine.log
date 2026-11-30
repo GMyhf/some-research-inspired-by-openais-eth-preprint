@@ -1,0 +1,2 @@
+'SharpUpper.Canonical.Physical.escaped_frame_execution' depends on axioms: [propext, Quot.sound]
+'SharpUpper.Canonical.Physical.escaped_frame_with_resources' depends on axioms: [propext, Quot.sound]

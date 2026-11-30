@@ -1,0 +1,7 @@
+'SharpETH.Fixed.PreparedBank.clauseSignature_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.exact_clause_polarities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.port_variables_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.exact_clause_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.left_old_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.left_neutral_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.PreparedBank.right_region_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

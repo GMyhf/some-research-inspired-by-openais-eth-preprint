@@ -19,6 +19,7 @@ Additional machine-checked results: [Paper 5 outer-center fibers](rank-budget-ba
 | [Rank-Budget Barriers for Interpolation Algorithms](rank-budget-barriers/paper/rank_budget_barriers.pdf) | [Paper 5](rank-budget-barriers/README.md) | [Theorem index](rank-budget-barriers/THEOREMS.md) · [Kernel audit](rank-budget-barriers/verification/joint-kernel.txt) |
 | [Native Information and Nonlinear Reconstruction in Interpolation Counting](checked-retained-execution/paper/Paper6.pdf) | [Paper 6](checked-retained-execution/README.md) | [Theorem index](checked-retained-execution/THEOREMS.md) · [Verification record](checked-retained-execution/VERIFICATION.md) |
 | [Paper VII: Finite precision, algebraic interfaces, and exact computation](paper-vii/Paper_VII.pdf) | [Paper 7](paper-vii/README.md) | [Theorem map](paper-vii/verification/theorem-map.tsv) · [Verification scope](paper-vii/verification/SCOPE.md) |
+| [Sharp Time Upper Bounds for Exact Counting of Bounded-Width CNFs](eth-sharp-upper-bounds/paper.pdf) | [Sharp upper bounds](eth-sharp-upper-bounds/README.md) | [Theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) |
 | [Sharp Sample Bounds for Sparse Interpolation on Prescribed Arithmetic Progressions](sparse-interpolation/paper/Grenet.pdf) | [Sparse interpolation](sparse-interpolation/README.md) | [Theorem index](sparse-interpolation/COVERAGE.md) · [Verification record](sparse-interpolation/VERIFICATION.md) |
 
 ## Optimal Degrees for Local Polynomial Reconstruction on the Boolean Cube

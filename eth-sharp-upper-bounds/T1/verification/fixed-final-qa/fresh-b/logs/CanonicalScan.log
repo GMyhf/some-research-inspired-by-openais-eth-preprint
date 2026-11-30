@@ -1,0 +1,2 @@
+'SharpUpper.Canonical.Physical.CPCursor.Scan.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.Scan.total' depends on axioms: [propext, Classical.choice, Quot.sound]

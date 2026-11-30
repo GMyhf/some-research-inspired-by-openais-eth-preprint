@@ -1,0 +1,5 @@
+'SharpETH.Fixed.Producer.collected_keepLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.exact_dictionary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.last_occurrence_regression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.later_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.later_empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

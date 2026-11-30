@@ -1,0 +1,3 @@
+'SharpETH.Fixed.ConcreteNative.canonical_uniform_once_produced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

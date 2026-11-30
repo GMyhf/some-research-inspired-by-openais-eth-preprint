@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Producer.read_clause_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.read_literal_pair_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.read_literal_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.read_literal_sign' depends on axioms: [propext, Classical.choice, Quot.sound]

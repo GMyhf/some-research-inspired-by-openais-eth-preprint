@@ -1,0 +1,3 @@
+'SharpUpper.Canonical.computes_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.computes_ragged_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.computes_cp_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]

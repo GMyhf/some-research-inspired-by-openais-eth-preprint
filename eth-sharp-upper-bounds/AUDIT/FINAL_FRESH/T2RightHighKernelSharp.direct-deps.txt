@@ -1,0 +1,4 @@
+e:\Lean\eth-bundle-4.24\lean-4.24.0-windows\lib\lean\Init.olean
+C:\Users\12345\eth-sharp-upper-dot-20261128\general\lean-cache-coalesce-639315836096986112\segment-0\NativeModeReachedSharp.olean
+C:\Users\12345\eth-sharp-upper-dot-20261128\general\lean-cache-coalesce-639315836096986112\segment-0\T2HighReachedPayloadSize.olean
+C:\Users\12345\eth-sharp-upper-dot-20261128\general\lean-cache-coalesce-639315836096986112\segment-0\T2RightReachedModeInput.olean

@@ -1,0 +1,3 @@
+'SharpETH.Fixed.Producer.chain_mass_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.completed_chain_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.full_chain_file' depends on axioms: [propext, Classical.choice, Quot.sound]

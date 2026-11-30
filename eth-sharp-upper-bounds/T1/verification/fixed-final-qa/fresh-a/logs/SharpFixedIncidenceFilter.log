@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Incidence.left_filter_is_bank_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Incidence.actual_left_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Incidence.callback_mem' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Incidence.actual_right_equality' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SharpETH.Fixed.Producer.geometry_header_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.raw_from_verified_descriptor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.geometry_bytes_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

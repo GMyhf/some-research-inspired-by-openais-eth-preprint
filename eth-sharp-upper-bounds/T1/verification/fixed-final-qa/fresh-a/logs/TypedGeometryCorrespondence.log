@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Producer.coded_owner_map' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Producer.actual_packed_records_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.typed_geometry_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.relative_left_right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'SharpETH.Fixed.CanonicalDispatch.easy_valid' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.CanonicalDispatch.easy_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.CanonicalDispatch.selected_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]

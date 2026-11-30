@@ -1,0 +1,3 @@
+'SharpUpper.Canonical.Physical.CPCursor.Scan.initial_cfg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.Scan.warmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.Physical.CPCursor.Scan.prints' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Producer.pair_tensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.actual_wire_codec_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.coded_inventory_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.coded_ordinal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SharpETH.Fixed.equality_iff_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.sourceEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.count_unused_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.external_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.old_wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.subdivided_padded_wire_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

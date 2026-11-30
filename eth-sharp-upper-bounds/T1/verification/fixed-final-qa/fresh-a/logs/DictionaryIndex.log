@@ -1,0 +1,2 @@
+'SharpETH.Fixed.Producer.collected_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.compute_idxOf' depends on axioms: [propext, Classical.choice, Quot.sound]

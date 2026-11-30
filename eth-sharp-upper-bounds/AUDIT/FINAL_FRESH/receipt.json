@@ -1,0 +1,51 @@
+{
+  "filtered_paths": {
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\t2-right-high-kernel-01": "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\T2CanonicalFreshReplay\\fresh-04\\filter-0",
+    "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\general\\lean-cache-coalesce-99001\\segment-0": "C:\\Users\\12345\\eth-sharp-upper-dot-20261128\\verification\\T2CanonicalFreshReplay\\fresh-04\\filter-1"
+  },
+  "scope": "Independent fresh rebuild of the final authored canonical merge targets in topological order; locks previously verified prerequisite modules, not a rebuild of official upstream or inherited proof closure",
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "status": "strict-pass",
+  "modules": [
+    {
+      "source_sha256": "E5FFE77AB716EF58FAECC15CD775B71356725C4B9F5ECECCEFD80FEB600811B4",
+      "fresh_object_sha256": "F3DBE56125127226EC417EC2968BBBD90F589EC08BDCA8253FB9006431CD5BF7",
+      "module": "T2OuterDispatchSolvedEnvelope",
+      "log_sha256": "DCA64C0D664DBA7456F9137F0628C1908C0B0DB4BCB3AB83D54B3FAC9E4CDD3D",
+      "accepted_object_sha256": "F3DBE56125127226EC417EC2968BBBD90F589EC08BDCA8253FB9006431CD5BF7",
+      "named_audits": 6,
+      "prior_fresh_run": "fresh-03",
+      "accepted_receipt": "0671FC6CEB37D5E20C0B2CBE754A0ED655489FE9392E836810A576F21292DEB8"
+    },
+    {
+      "source_sha256": "29A3D3EED8CDFC0457FB8A73859FD2892661E8C4E57BD2460F45E66164C6558D",
+      "fresh_object_sha256": "8F1F9F29F6556EFA9035CA4AD20BED68BD06A6DC0D261239211550E8ED333680",
+      "module": "T2RightHighKernelSharp",
+      "log_sha256": "D5AB672ACFCEFD8ABA89DBA2523C9037D0BC6581C7D9757D21C632BB8EA25CFF",
+      "accepted_object_sha256": "98A4B87FA4D9F44EFA244F589643181F8152B396EA9D2DE7677E72B4784B9D90",
+      "named_audits": 2,
+      "prior_fresh_run": "fresh-03",
+      "accepted_receipt": "CC84C0B105E614C00E460E64BEBB90A2AB7591F764C0D697C8B6B44EBAA6DD22"
+    },
+    {
+      "source_sha256": "A73910FA3C9B5226E4AA9350AE8D427E6E608299E9FCA4931B5EE3D6044E92E8",
+      "fresh_object_sha256": "04E2145437492E3A27B4F8CED0AB82EFB8F7E0078BE57D44605932DD37B0CBCF",
+      "module": "T2DenseSyntaxTannerAdapter",
+      "log_sha256": "1C6007362D18ED1E2893E9F7A6FC89C6647CE0A977D6344B846B0D7F10945B6F",
+      "accepted_object_sha256": "04E2145437492E3A27B4F8CED0AB82EFB8F7E0078BE57D44605932DD37B0CBCF",
+      "named_audits": 2,
+      "prior_fresh_run": null,
+      "accepted_receipt": "4C491576AA30C9B595E49F5937C635F29DCED6522CE3DEB96860471FBE88C3C5"
+    },
+    {
+      "source_sha256": "3B0968289D05BA13F9D3948496268238239A4E8AC8142CD622099896FDCEF7D3",
+      "fresh_object_sha256": "426BF141CEF84DA81F8DD08548683E9877049966EB7DD0C90D4664ABD816D5A8",
+      "module": "T2FullyNativeBoth",
+      "log_sha256": "1E50408CFA25126C7450F9E79D2B9989DFB1A8D1A88CDCD3CBA43021247C26F7",
+      "accepted_object_sha256": "3C340A34C60719DBE3075EA2B76822E53EDA7A323C91B2CEF67CADDAB76BF633",
+      "named_audits": 3,
+      "prior_fresh_run": null,
+      "accepted_receipt": "67840AD81BE86C3A0179491EAC659829C3980730302F9A1836DF85857B9E16D2"
+    }
+  ]
+}

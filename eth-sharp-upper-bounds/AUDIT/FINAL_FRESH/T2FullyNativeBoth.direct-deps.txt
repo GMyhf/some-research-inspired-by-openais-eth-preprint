@@ -1,0 +1,4 @@
+e:\Lean\eth-bundle-4.24\lean-4.24.0-windows\lib\lean\Init.olean
+C:\Users\12345\eth-sharp-upper-dot-20261128\verification\T2CanonicalFreshReplay\fresh-04\objects\T2RightHighKernelSharp.olean
+C:\Users\12345\eth-sharp-upper-dot-20261128\verification\T2CanonicalFreshReplay\fresh-04\objects\T2OuterDispatchSolvedEnvelope.olean
+C:\Users\12345\eth-sharp-upper-dot-20261128\verification\T2CanonicalFreshReplay\fresh-04\objects\T2DenseSyntaxTannerAdapter.olean

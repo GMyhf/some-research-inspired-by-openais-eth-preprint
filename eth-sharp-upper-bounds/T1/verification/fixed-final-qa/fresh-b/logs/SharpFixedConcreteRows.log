@@ -1,0 +1,7 @@
+'SharpETH.Fixed.Concrete.clauseWires_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.clauseWires_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.clauseWires_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.scan_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.internal_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.concrete_chain_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Concrete.emitted_row_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

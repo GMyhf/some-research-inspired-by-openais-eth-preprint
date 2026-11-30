@@ -1,0 +1,24 @@
+{
+  "retained": 12,
+  "residual": 8,
+  "p": 13,
+  "parityClause": "x0+x1+x2 = 0 mod 2",
+  "degreeOneUnusedRank": 3,
+  "fibres": [
+    256,
+    -384,
+    384,
+    -128
+  ],
+  "trueCount": 128,
+  "proper": {
+    "degree1": 7808,
+    "prefix": 8064,
+    "badRankAlias": 7680
+  },
+  "wrong": {
+    "degree1": 128,
+    "prefix": 384
+  },
+  "scope": "Internal coefficient algebra only; no actual high-branch reachability."
+}

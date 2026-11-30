@@ -1,0 +1,4 @@
+'SharpETH.Fixed.Producer.ticks_true_iff' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Producer.ticks_only_true' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.Producer.once_per_clause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.count_variable_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

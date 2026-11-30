@@ -1,0 +1,6 @@
+'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.realized_raw_rows_and_arity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.actual_tanner_raw_sharp_syntax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

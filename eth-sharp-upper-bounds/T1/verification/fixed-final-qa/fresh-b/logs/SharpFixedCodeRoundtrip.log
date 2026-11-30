@@ -1,0 +1,5 @@
+'SharpETH.Fixed.CodeNormalization.encode_pair_legal' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.CodeNormalization.decode_encode_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.CodeNormalization.encode_decode_literal' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.CodeNormalization.relation_decodes_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.CodeNormalization.relation_unused' depends on axioms: [propext, Classical.choice, Quot.sound]

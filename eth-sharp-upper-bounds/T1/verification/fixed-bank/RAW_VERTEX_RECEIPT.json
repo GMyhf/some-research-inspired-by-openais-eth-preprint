@@ -1,0 +1,71 @@
+{
+  "status": "strict-pass-per-module",
+  "scope": "actual complete prepared metadata emitted from legal canonical raw ragged CNF, with unconditional byte identity to typed optimizer inputs for exact canonical code relation and bounded graph arity",
+  "compiler": "797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+  "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "modules": [
+    {
+      "module": "ActualVertexPort",
+      "source_sha256": "C8132B6EDD524A2E428C3082942B1F91092802A79600A559D6AD7579F50EF85A",
+      "object": "ActualPortDiag03/ActualVertexPort.olean",
+      "object_sha256": "75014FB2FEC08708C258CBD4CCC734ED608789A0D1DA1201B257AB88040C65B2",
+      "log": "ActualPortDiag03/compile.log",
+      "log_sha256": "AB30A2A06ECA973C1DE6463E7AC7FFD4D94F0A1E1F4E471E39D2629C642E33B3",
+      "audits": 7
+    },
+    {
+      "module": "ActualVertexWidth",
+      "source_sha256": "5350A9C07B0B11FCEAD99EED4998AD860169587D50644FCC7B64C67C689E0286",
+      "object": "ActualWidthDiag01/ActualVertexWidth.olean",
+      "object_sha256": "2E74806036F4084F03C3D71ED9D312E64757E83B454DA4CC9B9EACBA8DFA85AB",
+      "log": "ActualWidthDiag01/compile.log",
+      "log_sha256": "6B79B740FE86ABFDA58934CDF6B77CF57930F28CF4779B1BAD9F4F7A23F7D2A7",
+      "audits": 3
+    },
+    {
+      "module": "ActualClauseCode",
+      "source_sha256": "77DDBE61E650EEE46D935F05ECAE63B9E55F3E3BEB67A793785866D7A9B0B338",
+      "object": "ActualRecordDiag01/ActualClauseCode.olean",
+      "object_sha256": "1A1D3D6206453C4F077B61EB8C06848AC827648179A624F588A1DB8EAE50A3AB",
+      "log": "ActualRecordDiag01/clause.log",
+      "log_sha256": "3D981DA95E6BE4F39C0D4605492FE6524340CDAB007447350F720C39155CD37F",
+      "audits": 4
+    },
+    {
+      "module": "ActualVertexRecord",
+      "source_sha256": "4635B2A0574B9BF15389AB7DD981DB796B92DD2E3207413788A0286B026D2ACC",
+      "object": "ActualRecordDiag01/ActualVertexRecord.olean",
+      "object_sha256": "EF8F1903BBEEEEACD8151859613BF84D3A79F7DAA19FDEBDEAEC42C1D927F86C",
+      "log": "ActualRecordDiag01/record.log",
+      "log_sha256": "82217D90BF97A01B28CB1B0997B755A12459865EEC027B6AF53307DC9F737DCF",
+      "audits": 5
+    },
+    {
+      "module": "ActualVertexDispatch",
+      "source_sha256": "F93A9044343A644BB43601A90D2E0730F761BE9906C0ACEB31D994BDA41EEE74",
+      "object": "ActualDispatchDiag03/ActualVertexDispatch.olean",
+      "object_sha256": "9B852C630F307DFC7045C720F18FC44FF5802AC5BE1965155538273473ABFC27",
+      "log": "ActualDispatchDiag03/compile.log",
+      "log_sha256": "CFDBC0EB631A8840AF5CD7955685943B46A620931829A66B000E49357B634BEA",
+      "audits": 4
+    },
+    {
+      "module": "TypedVertexPrimitives",
+      "source_sha256": "814D81063CCB2F05A1F6810B0C87A57384E187B71B8686907E67A9F9BDA09760",
+      "object": "TypedVertexDiag03/TypedVertexPrimitives.olean",
+      "object_sha256": "5FB80A0FA9B39449372E354EB3FF8740519651299A8587E40450F7742DE72DF9",
+      "log": "TypedVertexDiag03/compile.log",
+      "log_sha256": "ED50F6B6B4C3BFD8D75239122F922B15891F9BE0F8BCDBFF741D239185161666",
+      "audits": 7
+    },
+    {
+      "module": "TypedMetadataSeam",
+      "source_sha256": "C39171E30FB38111CE39607CEADEDD2B2248340040AD91AA629A8C295FF0176A",
+      "object": "TypedSeamDiag05/TypedMetadataSeam.olean",
+      "object_sha256": "C199845331CDABE0CAC731B899FD5D6C79EC01FB31C761959335FD9F6E0532CC",
+      "log": "TypedSeamDiag05/compile.log",
+      "log_sha256": "A9E4717C17BF9D98C6FC3774ED9C32AF26E34A56E4D65824235C11DC2DA4F8EF",
+      "audits": 3
+    }
+  ]
+}

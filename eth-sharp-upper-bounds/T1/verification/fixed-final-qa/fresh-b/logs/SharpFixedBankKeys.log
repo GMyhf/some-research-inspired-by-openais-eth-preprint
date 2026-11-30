@@ -1,0 +1,5 @@
+'SharpETH.Fixed.NativeTable.masks_length' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.NativeTable.mem_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.NativeTable.masks_nodup' depends on axioms: [propext, Quot.sound]
+'SharpETH.Fixed.NativeTable.injective_fixed_key' depends on axioms: [propext]
+'SharpETH.Fixed.NativeTable.scan_single' depends on axioms: [propext, Quot.sound]

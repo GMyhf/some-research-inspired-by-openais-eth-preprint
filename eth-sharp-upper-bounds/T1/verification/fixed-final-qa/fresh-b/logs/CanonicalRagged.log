@@ -1,0 +1,9 @@
+'SharpUpper.Canonical.translateInput_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.cpInput_length' depends on axioms: [propext, Quot.sound]
+'SharpUpper.Canonical.numericFields_length' depends on axioms: [propext, Quot.sound]
+'SharpUpper.Canonical.readNat_unary' does not depend on any axioms
+'SharpUpper.Canonical.readFrame_frame' depends on axioms: [propext]
+'SharpUpper.Canonical.readList_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.parse_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.translate_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpUpper.Canonical.signed_code' depends on axioms: [propext, Quot.sound]

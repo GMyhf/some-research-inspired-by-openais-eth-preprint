@@ -1,0 +1,16 @@
+'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.tanner_outer_charge_poly_eval' depends on axioms: [propext]
+'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.packed_tanner_rate_at_actual_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.actual_basis_frame_caps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.actual_tanner_tariffs_from_packed_bytes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ETHSharpOuter.SparseDfs.Flower.LeafRenderer.actual_tanner_tariffs_are_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SharpETH.Ordinary.t2_both_at_cutoff_from_reached_residual_only' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

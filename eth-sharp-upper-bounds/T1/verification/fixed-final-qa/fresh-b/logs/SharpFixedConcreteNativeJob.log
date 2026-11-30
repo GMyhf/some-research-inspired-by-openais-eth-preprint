@@ -1,0 +1,3 @@
+'SharpETH.Fixed.ConcreteNative.emitted_clause_kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.emitted_chain_kind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.all_literal_callbacks' depends on axioms: [propext, Classical.choice, Quot.sound]

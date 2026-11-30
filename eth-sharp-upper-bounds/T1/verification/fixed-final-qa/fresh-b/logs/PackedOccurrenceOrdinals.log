@@ -1,0 +1,5 @@
+'SharpETH.Fixed.Producer.keys_from_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.dictionary_from_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.occurrence_pair_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.left_owner_from_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.right_ordinal_from_packed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SharpETH.Fixed.ConcreteNative.exact_edge_extent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.concrete_arity_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.fiber_arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.ConcreteNative.concrete_maximum_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

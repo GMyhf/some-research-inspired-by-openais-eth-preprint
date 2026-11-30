@@ -1,0 +1,3 @@
+'SharpETH.Fixed.Producer.orderedClauses_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.physical_row_reencodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Fixed.Producer.canonical_scope_match' depends on axioms: [propext, Classical.choice, Quot.sound]

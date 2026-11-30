@@ -1,0 +1,10 @@
+{
+  "scope": "initial strict unassisted endpoint only, retained pinned dependencies; fresh independent replay still required",
+  "inputs": {
+    "integrator\\SharpFixedDensityEndpoint.lean": "f7602dd587a68bff62ea4aeaca402b86d85cce4f20432084cc5b5aa89a3bdda1",
+    "integrator\\FixedEndpointFirstDiag02\\SharpFixedDensityEndpoint.olean": "6b975dec44d6b40da11d13a3e15a26e64259d66b2159715e0b2437b6eb531b4d",
+    "integrator\\FixedEndpointFirstDiag02\\SharpFixedDensityEndpoint.log": "154f32f3216ee2c4a487f901291edf9c77c5e44e571d0ae4153c6b69cc404d3a",
+    "integrator\\MetadataSpliceDiag01\\receipt.json": "f71b1629965fc1f58263509f4dd705cf3eaebc955c12dd090e7a4cec90a2b4d4",
+    "verification\\fixed-bank\\TypedSeamDiag05\\TypedMetadataSeam.olean": "c199845331cdabe0cac731b899fd5d6c79ec01fb31c761959335fd9f6e0532cc"
+  }
+}

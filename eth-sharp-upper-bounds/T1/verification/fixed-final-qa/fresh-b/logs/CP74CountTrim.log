@@ -1,0 +1,6 @@
+'SharpETH.PortTrim.CP74.step_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.PortTrim.CP74.step_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.PortTrim.CP74.run_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.PortTrim.CP74.cleans_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.PortTrim.CP74.normalized_eq' depends on axioms: [propext]
+'SharpETH.PortTrim.CP74.actual_count_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
