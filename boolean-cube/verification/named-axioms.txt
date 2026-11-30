@@ -1,0 +1,277 @@
+'LocalReconstruction.walsh_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.walsh_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.walshBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.walshBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.walsh_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.frequency_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.flipInvariant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.kernel_walsh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.matrix_to_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.edges_to_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.matrix_iff_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.layer_gap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.layer_gap_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.layers_iff_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.layer_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.layer_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.maxGap_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_exact_integer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.root_kernel_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.splineSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.spline_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.bilinear_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.square_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.bilinear_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_exact_real_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.log_factorial_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.binomial_log_stirling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.centered_entropy_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.local_binomial_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.uniform_local_binomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.exists_optimal_symmetric_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetricDegree_le_maxGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.realSymmetricScheme_symmetricDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetricDegree_le_of_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_periodic_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_central_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_cut_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_local_log_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_gaussian_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_degree_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_degree_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.symmetric_degree_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.weighted_tail_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.local_binomial_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.weighted_binomial_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.realAsymmetricScheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetricDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.realSymmetricScheme.asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.realSymmetricScheme_at_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetricDegree_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetricDegree_le_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetricDegree_le_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetric_bilinear_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetric_reflected_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetric_endpoint_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.budgetTail_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetric_second_order_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetric_second_order_lower_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetricDegree_le_symmetricDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetric_second_order_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.asymmetric_degree_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.matrix_bilinear_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.matrix_square_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.matrix_square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.matrix_bilinear_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.unrestrictedDegree_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.unrestrictedDegree_le_asymmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.unrestricted_bilinear_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.unrestricted_reflected_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.unrestricted_second_order_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.unrestricted_second_order_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.unrestricted_degree_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.mem_vanishingSplines_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.restriction_target_finrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.restriction_kernel_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.restriction_kernel_dimension_eq18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.printedLabels_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.printedLabels_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.printed_restriction_kernel_dimension_eq18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishingPolynomial_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishingPolynomial_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishingPolynomial_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishingPolynomial_deleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.ofVanishingFamily_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.evalVanishing_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.shiftVanishingX_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.shiftVanishingX_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.evaluation_kernel_eq_shiftX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.evaluation_kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.evaluation_kernel_dimension_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishing_dimension_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.higher_frequency_evaluation_vanishes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.evaluationMode_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.evaluationMode_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.evaluationMode_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.ambient_evaluation_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.lower_frequency_vanishing_evaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishing_evaluation_image_in_slab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.slab_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishing_evaluation_dimension_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.vanishing_dimension_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_measurement_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_symmetric_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_bit_flip_sqrt_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_unrestricted_sqrt_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_bit_flip_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_unrestricted_second_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_input_product_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_input_product_dvd_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_input_divisibility_iff_zero_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_input_test_space_membership' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_input_test_space_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.exact_spectral_matrix_eq8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_periodic_matrix_scheme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_central_pair_eq12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_period_exponential_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_period_power_vs_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_geometric_tail_little_o' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_outer_cost_negligible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_periodic_layers_fit_printed_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_scale_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_scale_log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_root_sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_cut_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_gap_in_moderate_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_gap_squared_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_gap_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.actualRetainedRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.RetainedRun.bounds_eq_of_overlap' depends on axioms: [propext, Quot.sound]
+'LocalReconstruction.Paper1Coverage.RetainedRun.bounds_eq_of_adjacent' depends on axioms: [propext, Quot.sound]
+'LocalReconstruction.Paper1Coverage.actualRunParity_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.actualRunParity_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.actualRunParity_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_run_polynomials_satisfy_eq9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.mem_literalPeriodicLayers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.mem_literal_periodic_eq11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_periodic_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_periodic_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.no_literal_periodic_between_centers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_periodic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_ratio_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_ratio_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.binomial_ray_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_left_tail_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_periodic_cost_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.literal_periodic_total_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_pair_input_iff_matrix_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.selected_walsh_rows_ternary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.selected_walsh_rows_row_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.arbitrary_walsh_space_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.arbitrary_family_row_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.arbitrary_family_budget_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.rational_unrestricted_degree_le_ternary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_minima_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.bit_flip_square_normalized_eq20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.mem_printedAdjacentPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReconstruction.Paper1Coverage.retained_interval_bounded_by_adjacent_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.gap_eq_printed_virtual_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.signed_gap_eq_printed_virtual_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.original_budget_keeps_a_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalReconstruction.Paper1Coverage.full_walsh_budget_degree_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -225,8 +225,7 @@ def indexHalf : ℕ → Run (ℕ × Bool)
     · by_cases h : n%2 = 1
       · have h' : (n+2)%2 = 1 := by omega
         simp [h,h']
-      · have h' : (n+2)%2 ≠ 1 := by omega
-        simp [h,h']
+      · simp [h]
 
 theorem indexHalf_steps : ∀ n : ℕ, (indexHalf n).steps ≤ 16*(n+1)
   | 0 => by decide

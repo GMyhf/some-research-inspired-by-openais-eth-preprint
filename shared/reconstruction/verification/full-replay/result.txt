@@ -1,0 +1,2 @@
+Verified 124 Lean source modules and 1427 public theorem declarations.
+Modules by source: 106 shared, 11 Paper 2, 7 Paper 3.

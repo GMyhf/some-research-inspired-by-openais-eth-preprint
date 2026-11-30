@@ -225,7 +225,7 @@ def pairCells (is : List (Fin q)) (u v : CellWord) : Run (Expr q × Expr q) :=
   cases hu : scan (decodeWord q u) (decodeWord q u) <;>
     cases hv : scan (decodeWord q v) (decodeWord q v) <;>
     simp only [pairCells, scanCells_value, pairExpr, hu, hv, emit]
-  · simp [decodeWord, parityCells_value, parityBits_eq] <;> rfl
+  · simp [decodeWord, parityCells_value, parityBits_eq]; rfl
   · simp [decodeWord, decodeBits, AffineEdge.complement]
 
 theorem pairCells_steps (is : List (Fin q)) (hi : is.length ≤ q) (u v : CellWord) :

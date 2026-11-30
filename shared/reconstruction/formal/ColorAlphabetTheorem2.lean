@@ -162,7 +162,7 @@ theorem odd_alphabet_gap (r : ℕ) (hr : 3 ≤ r) (ho : r % 2 = 1) :
       Nat.cast_ofNat, Nat.cast_one] at hu
     convert hu.sub hl using 2
     have h3 : (3 : ℝ) ≤ r := by exact_mod_cast hr
-    field_simp (disch := nlinarith) <;> ring
+    field_simp (disch := nlinarith); ring
 
 
 /-- The construction gives the unnormalized finite bounds of Theorem 2. -/
@@ -217,10 +217,10 @@ theorem odd_alphabet_gap_strict (q r : ℕ) (hq : 2 ≤ q) (hr : 3 ≤ r) (ho : 
       (r : ℝ)/(2*(r : ℝ)+1) - ((r : ℝ)-1)/(2*(r : ℝ)-1) := by
     have hc : (r : ℝ)/(2*(r : ℝ)+1)*(2/(3*(r : ℝ)))^2 =
         4/(9*(r : ℝ)*(2*(r : ℝ)+1)) := by
-      field_simp (disch := positivity) <;> ring
+      field_simp (disch := positivity); ring
     have hd : (r : ℝ)/(2*(r : ℝ)+1) - ((r : ℝ)-1)/(2*(r : ℝ)-1) =
         1/((2*(r : ℝ)+1)*(2*(r : ℝ)-1)) := by
-      field_simp (disch := linarith) <;> ring
+      field_simp (disch := linarith); ring
     rw [hc, hd]
     apply (div_lt_div_iff₀ (by positivity) hpos).mpr
     nlinarith [mul_pos (show 0 < 2*(r : ℝ)+1 by positivity)

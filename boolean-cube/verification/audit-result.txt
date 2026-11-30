@@ -1,0 +1,2 @@
+Verified 165 axiom reports (76 baseline, 89 supplement).
+Audited 216 public theorem declarations across 37 library modules.

@@ -47,6 +47,8 @@ theorem tensorRows_recovers (e : R → L × L → F) (color : R → G) (accept :
       (∀ k, ¬ accept (color k + g) → d k = 0) ∧
       ∀ v, v.1 ≠ u.2 → ∑ k, d k * e k v = if u = v then 1 else 0) :
     Recovers (tensorRows e q color accept) := by
+  have _decidableRows : DecidableEq R := inferInstance
+  have _decidableColors : DecidableEq G := inferInstance
   classical
   choose b hb using expand
   choose d hds hde using decode

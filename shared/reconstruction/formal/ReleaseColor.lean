@@ -198,6 +198,7 @@ private def splitFiber (color : R → G) (q : ℕ) (g : G) :
 
 theorem convolutionPower_card (color : R → G) (q : ℕ) (g : G) :
     Fintype.card (Fiber color q g) = convolutionPower (colorMass color) q g := by
+  have _decidableRows : DecidableEq R := inferInstance
   classical
   induction q generalizing g with
   | zero =>
@@ -227,7 +228,7 @@ theorem convolutionPower_card (color : R → G) (q : ℕ) (g : G) :
         apply Finset.sum_congr rfl
         intro k hk
         rw [(Finset.mem_filter.mp hk).2]
-      _ = _ := by simp [Finset.sum_const, nsmul_eq_mul]
+      _ = _ := by simp [Finset.sum_const]
 
 theorem selected_card (color : R → G) (colors : Finset G) (h : G) (q : ℕ) :
     Fintype.card (ColorRows q color (translated colors h)) =

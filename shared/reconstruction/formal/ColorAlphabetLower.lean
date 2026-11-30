@@ -41,7 +41,7 @@ theorem uniform_converse_double_sum (q r : ℕ) :
     _ = (j : ℚ) * ((x^q-y^q)/(x-y)) := by
       rw [rate, hden]
       simp only [x, y, Nat.cast_add, Nat.cast_one, ← pow_mul]
-      field_simp (disch := linarith) <;> ring
+      field_simp (disch := linarith); ring
     _ = (j : ℚ) * ∑ t ∈ Finset.range q, y^t * x^(q-1-t) := by rw [hg, hquot]
     _ = _ := by
       rw [Finset.mul_sum]
@@ -58,7 +58,7 @@ private theorem rate_increment (j : ℕ) (hj : 0 < j) :
   have h3 : (4*(j : ℚ)^2-1) ≠ 0 := by nlinarith
   unfold rate
   push_cast
-  field_simp (disch := nlinarith) <;> ring
+  field_simp (disch := nlinarith); ring
 
 theorem uniform_converse_telescoped (q r : ℕ) (hr : 0 < r) :
     uniformConverse q r =
@@ -101,7 +101,7 @@ theorem uniform_rank_lower_polynomial {F I : Type*} [Field F] [Fintype I] (q r :
 theorem binary_converse_value (q : ℕ) :
     uniformConverse q 2 = ((4^q : ℚ)-1)/3 := by
   rw [uniformConverse]
-  norm_num [Finset.sum_range_succ, rate, pow_mul] <;> ring
+  norm_num [Finset.sum_range_succ, rate, pow_mul]; ring
 
 theorem binary_field_rank_lower {F I : Type*} [Field F] [Fintype I] (q : ℕ)
     (C : Matrix I (Word (fun _ : Fin q => Fin 2)) F) (hC : Recovers C) :

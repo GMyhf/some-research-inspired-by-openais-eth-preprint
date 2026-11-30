@@ -35,6 +35,7 @@ private theorem convolution_succ (color : R → G) (m d : ℕ)
     (q : ℕ) (g : G) :
     Fintype.card (Fiber color (q + 1) g) =
       m * Fintype.card R ^ q + d * Fintype.card (Fiber color q g) := by
+  have _decidableRows : DecidableEq R := inferInstance
   classical
   have hif (s : Fin q → R) : (g - totalColor color s = 0) ↔ totalColor color s = g :=
     sub_eq_zero.trans eq_comm
@@ -71,7 +72,7 @@ private theorem fiber_count_base (color : R → G) (m d : ℕ)
       simp [hg, baseCount]
   | succ q ih =>
     rw [convolution_succ color m d hcolor, ih, baseCount]
-    by_cases hg : g = 0 <;> simp [hg, pow_succ] <;> ring
+    by_cases hg : g = 0 <;> simp [hg, pow_succ]; ring
 
 private theorem baseCount_identity (N p m d : ℕ) (hN : N = p*m+d) (q : ℕ) :
     p * baseCount N m d q + d ^ q = N ^ q := by

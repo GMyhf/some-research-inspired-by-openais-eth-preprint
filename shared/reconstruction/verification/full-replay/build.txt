@@ -1,0 +1,587 @@
+✔ [917/982] Built AffineEdgeCount (6.8s)
+✔ [1081/1209] Built AffineCostBits (7.2s)
+✔ [1711/1732] Built AffineEdgeModel (7.8s)
+✔ [1712/1733] Built AffineCostFraction (10s)
+✔ [1713/1733] Built AffineEdgeCenter (7.3s)
+✔ [1714/1733] Built AffineEdgeDual (11s)
+✔ [1715/1733] Built AffineCostOutput (6.7s)
+✔ [1716/1735] Built AffineEdgeEncoderData (7.8s)
+✔ [1717/1737] Built AffineEdgeDimension (8.8s)
+✔ [1718/1737] Built AffineEdgeOrbit (10s)
+✔ [1719/1737] Built AffineEdge (8.2s)
+✔ [1720/1737] Built AffineEdgeOrbitBoundaryLower (8.0s)
+✔ [1721/1738] Built AffineEdgeAffine (23s)
+✔ [1722/1739] Built AffineEdgeOrbitZero (8.5s)
+✔ [1723/1798] Built AffineEdgeOrbitBoundary (7.6s)
+✔ [1964/1985] Built AffineEdgeEncoder (9.3s)
+✔ [1967/1986] Built TernaryCodeLower (7.8s)
+✔ [1969/1987] Built AffineCostRows (8.3s)
+✔ [1972/1988] Built TernaryCode (7.9s)
+✔ [1973/1988] Built AffineCostRecovery (8.1s)
+✔ [1974/1989] Built AffineCostExpr (7.9s)
+✔ [1977/1990] Built AffineEdgeOrbitCompare (9.2s)
+✔ [1978/1990] Built AffineCostCoefficients (9.2s)
+✔ [1979/1991] Built AffineCostExecute (8.6s)
+✔ [1981/1991] Built AffineCompilePrimitives (8.3s)
+✔ [1983/1991] Built AffineEdgeOrbitResults (7.9s)
+✔ [1985/1991] Built AffineCostMatrix (7.8s)
+ℹ [1986/2016] Built AffineCostChecks (9.6s)
+info: AffineCostChecks.lean:13:0: (512, true, 44600160)
+info: AffineCostChecks.lean:19:0: true
+info: AffineCostChecks.lean:22:0: [mkRat 1 1, mkRat (-13) 24, mkRat 0 1]
+info: AffineCostChecks.lean:30:0: 'AffineCost.explicit_rowSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:31:0: 'AffineCost.coefficientExpr_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:32:0: 'AffineCost.Bit.add_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:33:0: 'AffineCost.Bit.mul_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:34:0: 'AffineCost.Expr.execute_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:35:0: 'AffineCost.Expr.execute_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:36:0: 'AffineCost.Bit.readFraction_emit' depends on axioms: [propext, Quot.sound]
+info: AffineCostChecks.lean:37:0: 'AffineCost.matrixRun_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:38:0: 'AffineCost.runCompiled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:39:0: 'AffineCost.runCompiled_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:40:0: 'AffineCost.runCompiledOutput_eq' depends on axioms: [propext]
+info: AffineCostChecks.lean:41:0: 'AffineCost.runCompiledOutput_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:42:0: 'AffineCost.runCompiledOutput_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostChecks.lean:43:0: 'AffineCost.runCompiledOutput_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2096/2107] Built AffineCompileExpr (12s)
+✔ [2099/2109] Built BareissArithmeticUnsigned (7.0s)
+✔ [2101/2109] Built AffineCompileTree (9.2s)
+✔ [2102/2109] Built BareissArithmetic (6.8s)
+✔ [2103/2109] Built BareissHeight (7.0s)
+ℹ [2104/2109] Built AffineEdgeChecks (11s)
+info: AffineEdgeChecks.lean:62:0: 'AffineEdge.affine_test_of_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:63:0: 'AffineEdge.centerCondition_of_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:64:0: 'AffineEdge.edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:65:0: 'AffineEdge.rank_lower_of_centerCondition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:66:0: 'AffineEdge.paired_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:67:0: 'AffineEdge.paired_iff_polynomial_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:68:0: 'AffineEdge.rowSystem_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:69:0: 'AffineEdge.reconstruct_matrix_of_rowSystems' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:70:0: 'AffineEdge.binaryEncoder_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:71:0: 'AffineEdge.binaryEncoder_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:72:0: 'AffineEdge.Orbit.orbitwise_zero_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:73:0: 'AffineEdge.Orbit.zeroEncoder_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:74:0: 'AffineEdge.Orbit.orbitwise_boundary_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:75:0: 'AffineEdge.Orbit.boundaryEncoder_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:76:0: 'AffineEdge.Orbit.zero_rank_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineEdgeChecks.lean:77:0: 'AffineEdge.Orbit.boundary_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2105/2109] Built AffineCompile (7.0s)
+✔ [2106/2109] Built BareissHeightEncoder (8.7s)
+ℹ [2107/2114] Built AffineCostAudit (9.4s)
+info: AffineCostAudit.lean:40:0: (512, true, 46483048)
+info: AffineCostAudit.lean:50:0: 'AffineCost.decoder_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostAudit.lean:51:0: 'AffineCost.decoder_bit_complexity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AffineCostAudit.lean:52:0: 'AffineCost.decoder_output_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3127/3142] Built BareissHeightDense (9.5s)
+✔ [3128/3145] Built BareissPaperGenerate (9.3s)
+✔ [3129/3146] Built BareissSolverCore (13s)
+✔ [3130/3146] Built BareissPaperInput (7.6s)
+✔ [3131/3146] Built ColorAlphabetModel (8.1s)
+✔ [3132/3146] Built ColorAlphabetCyclic (7.2s)
+✔ [3133/3146] Built BareissSolverMinors (10s)
+✔ [3134/3146] Built BareissPaperMaterialize (9.5s)
+✔ [3135/3146] Built ColorAlphabetTensor (9.3s)
+✔ [3136/3150] Built ColorAlphabetCount (7.9s)
+✔ [3137/3150] Built BareissSolverCramer (11s)
+✔ [3138/3150] Built ColorAlphabetMatching (7.1s)
+✔ [3139/3150] Built BareissSolverInteger (10s)
+✔ [3140/3156] Built ColorAlphabetLocal (7.7s)
+✔ [3141/3157] Built ColorAlphabetUpper (7.7s)
+✔ [3142/3157] Built BareissSolverCorrect (9.7s)
+✔ [3143/3158] Built ReceiverOrderGroupcast (7.6s)
+✔ [3144/3158] Built ColorAlphabetFinite (8.7s)
+✔ [3145/3158] Built BareissSolver (9.6s)
+✔ [3146/3158] Built ReceiverOrderScore (8.0s)
+ℹ [3147/3158] Built DeterminantBudget (9.4s)
+info: DeterminantBudget.lean:157:0: 'Reconstruction.det_degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DeterminantBudget.lean:158:0: 'Reconstruction.det_dvd_of_zero_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DeterminantBudget.lean:159:0: 'Reconstruction.nullity_factor_dvd_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DeterminantBudget.lean:160:0: 'Reconstruction.determinant_nullity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DeterminantBudget.lean:161:0: 'Reconstruction.normalized_nullity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3148/3158] Built BareissPaperOutput (10s)
+✔ [3149/3158] Built BareissSolverTrace (9.3s)
+✔ [3150/3158] Built ReceiverOrderPotential (8.1s)
+✔ [3151/3158] Built ReceiverOrderOptimal (7.9s)
+✔ [3152/3159] Built BareissSolverBounds (9.8s)
+✔ [3153/3159] Built ColorAlphabetLower (8.5s)
+✔ [3155/3163] Built BareissPaperTraceCost (9.8s)
+✔ [3156/3163] Built ColorAlphabetField (7.4s)
+✔ [3157/3179] Built ColorAlphabetTheorem2 (11s)
+✔ [3169/3179] Built BareissPaper (9.5s)
+✔ [3171/3184] Built LayoutBudget (9.4s)
+✔ [3172/3185] Built ExpansionGraphBase (7.0s)
+✔ [3173/3185] Built LayoutMismatchTensor (7.8s)
+✔ [3174/3185] Built LayoutMoments (10s)
+✔ [3175/3185] Built ExpansionGraphCNF (7.1s)
+✔ [3176/3187] Built ExpansionGraphCycle (10s)
+✔ [3177/3187] Built ExpansionGraphPerm (10s)
+✔ [3178/3187] Built LayoutMismatchPacking (10s)
+✔ [3179/3188] Built LayoutMomentsHalf (9.9s)
+✔ [3180/3188] Built ExpansionGraphCost (6.6s)
+✔ [3181/3189] Built LayoutMomentsSelection (9.2s)
+✔ [3182/3190] Built ExpansionGraph (8.8s)
+✔ [3183/3190] Built LayoutMismatchCount (7.2s)
+✔ [3184/3190] Built ExpansionGraphCostConformance (5.9s)
+✔ [3185/3191] Built ReleaseColor (7.9s)
+✔ [3186/3191] Built LayoutMomentsPrincipal (10s)
+✔ [3187/3192] Built ReleaseColorCyclic (8.0s)
+✔ [3188/3193] Built LayoutMismatch (7.9s)
+✔ [3189/3193] Built ReleaseColorEndpoints (7.4s)
+✔ [3190/3194] Built ReleaseColorGroupcast (7.9s)
+✔ [3191/3195] Built ReleaseColorInterpolation (7.3s)
+✔ [3192/3196] Built LayoutMomentsMismatch (10s)
+✔ [3193/3196] Built ReleaseColorRoundRank (7.8s)
+✔ [3194/3201] Built ReleaseColorSemantics (7.8s)
+✔ [3195/3224] Built ReleaseColorWalsh (7.2s)
+✔ [3210/3225] Built VisitRuntimeCosts (7.0s)
+ℹ [3213/3226] Built ResearchCertificates (7.5s)
+info: ResearchCertificates.lean:133:0: 'Reconstruction.bilinear_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResearchCertificates.lean:134:0: 'Reconstruction.square_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3214/3226] Built VisitRuntimeNumerical (12s)
+ℹ [3215/3226] Built UnrestrictedRank (8.0s)
+info: UnrestrictedRank.lean:75:0: 'Reconstruction.auxiliary_kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UnrestrictedRank.lean:191:0: 'Reconstruction.weighted_feature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UnrestrictedRank.lean:230:0: 'Reconstruction.cube_feature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UnrestrictedRank.lean:279:0: 'Reconstruction.boolean_measurement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3216/3233] Built VisitRuntimeDegree (7.2s)
+✔ [3217/3234] Built VisitRuntimeRank (10s)
+ℹ [3218/3236] Built P2PublishedFiltrationBasis (7.9s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:127:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.rootProduct_monic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:128:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.rootProduct_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:129:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.rootProduct_atZero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:130:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.rootProduct_at_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:131:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.input_mode_is_basis_times_normalized_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:132:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.basis_entry_half_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:133:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.published_basis_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationBasis.lean:134:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.publishedBasisEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3219/3236] Built VisitRuntimeAssembly (9.7s)
+ℹ [3220/3236] Built P2PublishedFiltrationSpaces (8.7s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationSpaces.lean:131:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.mem_Hlt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationSpaces.lean:132:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.Hlt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationSpaces.lean:133:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.root_mul_degree_lt_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationSpaces.lean:134:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.filtrationCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationSpaces.lean:135:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.Hlt_finrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationSpaces.lean:136:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.Hlt_dim_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3221/3236] Built P2CloseoutLiteralLists (10s)
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutLiteralLists.lean:109:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.taggedMenu_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutLiteralLists.lean:110:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.taggedMenu_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutLiteralLists.lean:111:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.taggedMenu_scope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutLiteralLists.lean:112:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.taggedMenu_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutLiteralLists.lean:113:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.corollary_two_literal_lists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutLiteralLists.lean:114:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.corollary_five_literal_lists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3222/3239] Built VisitRuntimeGraph (10s)
+ℹ [3223/3239] Built P2PublishedFiltrationEq9 (11s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationEq9.lean:177:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.full_nodal_check_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationEq9.lean:178:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.mem_Ilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationEq9.lean:179:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.tensorAt_nodal_half_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationEq9.lean:180:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.exact_nodal_kernel_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationEq9.lean:181:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.half_nodal_target_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationEq9.lean:182:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.nodal_kernel_codimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationEq9.lean:183:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.equation_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [3224/3239] Built VisitRuntime (12s)
+ℹ [3225/3241] Built P3BareissBitCells (9.6s)
+info: ../../../ternary-local-recovery/supplements/P3BareissBitCells.lean:121:0: 'Paper3.BareissBit.paidZero_correct' depends on axioms: [propext]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitCells.lean:122:0: 'Paper3.BareissBit.paidInt_correct' depends on axioms: [propext]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitCells.lean:123:0: 'Paper3.BareissBit.scalar_output_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitCells.lean:124:0: 'Paper3.BareissBit.paidZero_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitCells.lean:125:0: 'Paper3.BareissBit.paidInt_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3226/3241] Built P2PublishedFiltrationSource (7.4s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationSource.lean:40:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.equation_nine_actual_incidence_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3227/3241] Built P2PublishedFiltrationTest (7.9s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationTest.lean:138:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.tensor_polynomial_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationTest.lean:139:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.tensor_polynomial_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationTest.lean:140:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.low_basis_orthogonal_at_allowed_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationTest.lean:141:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.nodal_test_annihilates_allowed_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationTest.lean:142:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.read_tensor_coordinate_at_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationTest.lean:143:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.forced_origin_coordinate_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3228/3241] Built P2PublishedFiltrationOrigin (8.0s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationOrigin.lean:154:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.degree_lt_mulX_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationOrigin.lean:155:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.root_divisible_coordinate_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationOrigin.lean:156:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.full_check_mulX' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationOrigin.lean:157:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.timesXIntoOriginKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationOrigin.lean:158:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.originKernelEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationOrigin.lean:159:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.Ilt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationOrigin.lean:160:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.origin_dim_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3229/3241] Built P2CloseoutA2Actual (11s)
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutA2Actual.lean:168:0: 'Reconstruction.VisitRuntime.PublishedA2.thirdClause_mem' depends on axioms: [propext, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutA2Actual.lean:169:0: 'Reconstruction.VisitRuntime.PublishedA2.get_actualThirdSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutA2Actual.lean:170:0: 'Reconstruction.VisitRuntime.PublishedA2.actualGraphFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutA2Actual.lean:171:0: 'Reconstruction.VisitRuntime.PublishedA2.same_emitted_A2_cost_count_and_visits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3230/3241] Built VisitRuntimeAudit (14s)
+info: VisitRuntimeAudit.lean:3:0: 'Reconstruction.VisitRuntime.reachableImage_card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:4:0: 'Reconstruction.VisitRuntime.Visits.rank_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:5:0: 'Reconstruction.VisitRuntime.Visits.taylor_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:6:0: 'Reconstruction.VisitRuntime.Visits.largest_size_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:7:0: 'Reconstruction.VisitRuntime.Visits.scan_pow_le_at_every_node' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: VisitRuntimeAudit.lean:8:0: 'Reconstruction.LayoutBudget.principal_subset_imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:9:0: 'Reconstruction.determinant_nullity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:10:0: 'Reconstruction.LayoutMismatch.mismatch_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:11:0: 'Reconstruction.VisitRuntime.CandidateFactors.corollaryTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:12:0: 'Reconstruction.VisitRuntime.CandidateFactors.corollaryFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:13:0: 'Reconstruction.VisitRuntime.CandidateFactors.zeroDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:14:0: 'Reconstruction.ExpansionGraph.exists_expanding_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:15:0: 'Reconstruction.VisitRuntime.theorem3_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:16:0: 'Reconstruction.VisitRuntime.theorem6_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:17:0: 'Reconstruction.VisitRuntime.graph_preSubstitution_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:18:0: 'Reconstruction.VisitRuntime.theorems3_and6_of_expanding_graphs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: VisitRuntimeAudit.lean:19:0: 'Reconstruction.VisitRuntime.theorems3_and6_graph_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:20:0: 'Reconstruction.VisitRuntime.parsimonious_extension_runtime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: VisitRuntimeAudit.lean:22:0: Reconstruction.VisitRuntime.theorems3_and6_graph_family {A c₀ : ℝ} (hA : 0 < A) (hc₀ : 0 < c₀) :
+  ∃ C₃ C₆ Cᵤ,
+    0 < C₃ ∧
+      0 < C₆ ∧
+        0 < Cᵤ ∧
+          ∃ n₀,
+            ∀ n ≥ n₀,
+              128 ∣ n →
+                ∃ G x,
+                  (∀ C ∈ Reconstruction.ExpansionGraph.positiveGraphCNF G, C.length = 2 ∧ ∀ l ∈ C, l.2 = true) ∧
+                    (∀ (v : Fin n),
+                        Reconstruction.ExpansionGraph.occurs v (Reconstruction.ExpansionGraph.positiveGraphCNF G) ≤ 3) ∧
+                      ∀ {Q r R d₀ T : ℕ}
+                        (L :
+                          Reconstruction.VisitRuntime.PhysicalLayout (Fin n)
+                            (Fin (List.length (Reconstruction.ExpansionGraph.positiveGraphCNF G))) Q r R)
+                        (_W : Reconstruction.VisitRuntime.Visits L d₀ T),
+                        L.scope =
+                            Reconstruction.VisitRuntime.formulaScope
+                              (Reconstruction.ExpansionGraph.positiveGraphCNF G) →
+                          c₀ * ↑n ≤ ↑d₀ →
+                            (L.balanced → 2 ^ (C₃ * Reconstruction.VisitRuntime.arbitraryNodeScale n) ≤ ↑T) ∧
+                              (L.balanced →
+                                  ↑r ^ (2 * Q) ≤ ↑n ^ A →
+                                    C₆ * (↑n * Reconstruction.VisitRuntime.scheduledRate n) ≤ Real.log ↑T) ∧
+                                (Reconstruction.VisitRuntime.ScansAtEveryNode L T →
+                                  2 ^ (Cᵤ * Reconstruction.VisitRuntime.arbitraryNodeScale n) ≤ ↑T)
+info: VisitRuntimeAudit.lean:23:0: Reconstruction.VisitRuntime.parsimonious_extension_runtime {A c₀ : ℝ} (hA : 0 < A) (hc₀ : 0 < c₀) :
+  ∃ C₃ C₆,
+    0 < C₃ ∧
+      0 < C₆ ∧
+        ∃ N₀,
+          ∀ {n w : ℕ} (F : Reconstruction.ExpansionGraph.CNF (Fin n)),
+            Reconstruction.ExpansionGraph.WidthAtMost F w →
+              ∃ G x,
+                have H := Reconstruction.ExpansionGraph.gateExtension G (Reconstruction.ExpansionGraph.padCNF F);
+                have N := Fintype.card (Reconstruction.ExpansionGraph.GateVar G);
+                Nat.card (Reconstruction.ExpansionGraph.Models H) = Nat.card (Reconstruction.ExpansionGraph.Models F) ∧
+                  2 * N ≤ 5 * (n + Reconstruction.ExpansionGraph.paddingCount n) ∧
+                    List.length H =
+                        List.length F + Reconstruction.ExpansionGraph.paddingCount n + 3 * Fintype.card ↑G.edgeSet ∧
+                      Reconstruction.ExpansionGraph.WidthAtMost H (max 3 w) ∧
+                        (∀ (v : Reconstruction.ExpansionGraph.PaddedVar n),
+                            Reconstruction.ExpansionGraph.occurs (Sum.inl v) H ≤
+                              Reconstruction.ExpansionGraph.occurs v (Reconstruction.ExpansionGraph.padCNF F) + 6) ∧
+                          (∀ (e : ↑G.edgeSet), Reconstruction.ExpansionGraph.occurs (Sum.inr e) H = 3) ∧
+                            ∀ {Q r R d₀ T : ℕ}
+                              (L :
+                                Reconstruction.VisitRuntime.PhysicalLayout (Reconstruction.ExpansionGraph.GateVar G)
+                                  (Fin (List.length H)) Q r R)
+                              (_W : Reconstruction.VisitRuntime.Visits L d₀ T),
+                              L.scope = Reconstruction.VisitRuntime.formulaScope H →
+                                N₀ ≤ N →
+                                  c₀ * ↑N ≤ ↑d₀ →
+                                    L.balanced →
+                                      2 ^ (C₃ * Reconstruction.VisitRuntime.arbitraryNodeScale N) ≤ ↑T ∧
+                                        (↑r ^ (2 * Q) ≤ ↑N ^ A →
+                                          C₆ * (↑N * Reconstruction.VisitRuntime.scheduledRate N) ≤ Real.log ↑T)
+✔ [3231/3241] Built VisitSigned (13s)
+✔ [3233/3243] Built ReleaseLayoutNumerical (10s)
+ℹ [3234/3243] Built P3BareissBitForward (10s)
+info: ../../../ternary-local-recovery/supplements/P3BareissBitForward.lean:156:0: 'Paper3.BareissBit.paidScan_correct' depends on axioms: [propext, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitForward.lean:157:0: 'Paper3.BareissBit.paidScan_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitForward.lean:158:0: 'Paper3.BareissBit.paidForwardCell_correct' depends on axioms: [propext]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitForward.lean:159:0: 'Paper3.BareissBit.paidForwardCell_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitForward.lean:160:0: 'Paper3.BareissBit.onDenseTable_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitForward.lean:161:0: 'Paper3.BareissBit.paidForward_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitForward.lean:162:0: 'Paper3.BareissBit.paidForward_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3235/3243] Built P2PublishedFiltrationIncrement (8.9s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationIncrement.lean:152:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.beyond_degree_origin_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationIncrement.lean:153:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.origin_increment_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationIncrement.lean:154:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.finite_codimension_lower_by_deleted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationIncrement.lean:155:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.sum_deleted_is_literal_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationIncrement.lean:156:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.displayed_filtration_mismatch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3236/3243] Built P3WalshGeometry (7.7s)
+info: ../../../ternary-local-recovery/supplements/P3WalshGeometry.lean:153:0: 'Paper3.WalshAssembly.orbitCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshGeometry.lean:154:0: 'Paper3.WalshAssembly.sum_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshGeometry.lean:155:0: 'Paper3.WalshAssembly.near_key_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshGeometry.lean:156:0: 'Paper3.WalshAssembly.active_known' depends on axioms: [propext]
+info: ../../../ternary-local-recovery/supplements/P3WalshGeometry.lean:157:0: 'Paper3.WalshAssembly.full_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3237/3243] Built ReleaseLayoutSigned (9.4s)
+ℹ [3238/3243] Built P2PublishedFiltrationConclude (8.6s)
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationConclude.lean:107:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.mismatch_rank_selected_via_filtration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2PublishedFiltrationConclude.lean:108:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.mismatch_rank_via_filtration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3239/3243] Built P3BareissBitBackward (10s)
+info: ../../../ternary-local-recovery/supplements/P3BareissBitBackward.lean:110:0: 'Paper3.BareissBit.paidDot_correct' depends on axioms: [propext]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitBackward.lean:111:0: 'Paper3.BareissBit.paidDot_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitBackward.lean:112:0: 'Paper3.BareissBit.paidBackward_correct' depends on axioms: [propext]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitBackward.lean:113:0: 'Paper3.BareissBit.paidBackward_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3240/3243] Built P3WalshAssembly (8.6s)
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:210:0: 'Paper3.WalshAssembly.printedC_orbitwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:211:0: 'Paper3.WalshAssembly.printedP_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:212:0: 'Paper3.WalshAssembly.printedP_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:213:0: 'Paper3.WalshAssembly.literal_constant_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:214:0: 'Paper3.WalshAssembly.literal_full_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:215:0: 'Paper3.WalshAssembly.printedP_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:216:0: 'Paper3.WalshAssembly.original_Walsh_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3WalshAssembly.lean:217:0: 'Paper3.WalshAssembly.original_Walsh_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3241/3243] Built P3BareissBitRun (10s)
+info: ../../../ternary-local-recovery/supplements/P3BareissBitRun.lean:195:0: 'Paper3.BareissBit.branchCap_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitRun.lean:196:0: 'Paper3.BareissBit.paidPivot_correct' depends on axioms: [propext, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitRun.lean:197:0: 'Paper3.BareissBit.paidRhs_correct' depends on axioms: [propext, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitRun.lean:198:0: 'Paper3.BareissBit.paidRun_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitRun.lean:199:0: 'Paper3.BareissBit.paidRun_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3242/3243] Built P2CloseoutAudit (18s)
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:14:0: 'Reconstruction.VisitRuntime.reachableImage_card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:15:0: 'Reconstruction.VisitRuntime.Visits.rank_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:16:0: 'Reconstruction.VisitRuntime.Visits.taylor_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:17:0: 'Reconstruction.VisitRuntime.Visits.scan_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:20:0: 'Reconstruction.LayoutBudget.principal_subset_imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:21:0: 'Reconstruction.normalized_nullity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:22:0: 'Reconstruction.LayoutMoments.corollary_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:23:0: 'Reconstruction.VisitRuntime.theorems3_and6_graph_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:24:0: 'Reconstruction.VisitRuntime.theorem3_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:25:0: 'Reconstruction.VisitRuntime.graph_preSubstitution_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:26:0: 'Reconstruction.VisitRuntime.theorem3_signed_graph_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:29:0: 'Reconstruction.LayoutMismatch.mismatch_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:30:0: 'Reconstruction.LayoutMismatch.phi_eq_positive_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:31:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.Hlt_dim_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:32:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.equation_nine_actual_incidence_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:33:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.originKernelEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:34:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.displayed_filtration_mismatch_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:35:0: 'Reconstruction.LayoutMismatch.PublishedFiltration.mismatch_rank_via_filtration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:38:0: 'Reconstruction.LayoutMoments.corollary_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:39:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.corollary_two_literal_lists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:40:0: 'Reconstruction.LayoutMoments.PublishedCandidateList.corollary_five_literal_lists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:41:0: 'Reconstruction.VisitRuntime.theorem6_numerical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:42:0: 'Reconstruction.VisitRuntime.unbalanced_from_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:43:0: 'Reconstruction.VisitRuntime.paper_log_cost_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:46:0: 'Reconstruction.ExpansionGraph.exists_expanding_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:47:0: 'Reconstruction.ExpansionGraph.exists_expanding_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:48:0: 'Reconstruction.ExpansionGraph.replacement_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:49:0: 'Reconstruction.VisitRuntime.paper_entropy_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:50:0: 'Reconstruction.ExpansionGraph.exists_parsimonious_expanding_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:51:0: 'Reconstruction.ExpansionGraph.gateExtension_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:52:0: 'Reconstruction.ExpansionGraph.gateExtension_occurs_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:53:0: 'Reconstruction.ExpansionGraph.gateExtension_occurs_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:54:0: 'Reconstruction.ExpansionGraph.paddingCount_le' depends on axioms: [propext, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:55:0: 'Reconstruction.ExpansionGraph.paddingModelsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:56:0: 'Reconstruction.ExpansionGraph.constructFromEdges_linear_parsimonious' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:57:0: 'Reconstruction.ExpansionGraph.constructFromEdges_degree_three_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:58:0: 'Reconstruction.VisitRuntime.parsimonious_extension_runtime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:60:0: Reconstruction.VisitRuntime.PhysicalLayout.balanced.{u_1, u_2} {V : Type u_1} {Factor : Type u_2} [Fintype V]
+  [DecidableEq V] {Q r R : ℕ} (L : Reconstruction.VisitRuntime.PhysicalLayout V Factor Q r R) : Prop
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:61:0: Reconstruction.VisitRuntime.Visits.{u_1, u_2} {V : Type u_1} {Factor : Type u_2} [Fintype V] [DecidableEq V] {Q r R : ℕ}
+  (L : Reconstruction.VisitRuntime.PhysicalLayout V Factor Q r R) (d₀ T : ℕ) : Type u_1
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:62:0: Reconstruction.VisitRuntime.theorems3_and6_graph_family {A c₀ : ℝ} (hA : 0 < A) (hc₀ : 0 < c₀) :
+  ∃ C₃ C₆ Cᵤ,
+    0 < C₃ ∧
+      0 < C₆ ∧
+        0 < Cᵤ ∧
+          ∃ n₀,
+            ∀ n ≥ n₀,
+              128 ∣ n →
+                ∃ G x,
+                  (∀ C ∈ Reconstruction.ExpansionGraph.positiveGraphCNF G, C.length = 2 ∧ ∀ l ∈ C, l.2 = true) ∧
+                    (∀ (v : Fin n),
+                        Reconstruction.ExpansionGraph.occurs v (Reconstruction.ExpansionGraph.positiveGraphCNF G) ≤ 3) ∧
+                      ∀ {Q r R d₀ T : ℕ}
+                        (L :
+                          Reconstruction.VisitRuntime.PhysicalLayout (Fin n)
+                            (Fin (List.length (Reconstruction.ExpansionGraph.positiveGraphCNF G))) Q r R)
+                        (_W : Reconstruction.VisitRuntime.Visits L d₀ T),
+                        L.scope =
+                            Reconstruction.VisitRuntime.formulaScope
+                              (Reconstruction.ExpansionGraph.positiveGraphCNF G) →
+                          c₀ * ↑n ≤ ↑d₀ →
+                            (L.balanced → 2 ^ (C₃ * Reconstruction.VisitRuntime.arbitraryNodeScale n) ≤ ↑T) ∧
+                              (L.balanced →
+                                  ↑r ^ (2 * Q) ≤ ↑n ^ A →
+                                    C₆ * (↑n * Reconstruction.VisitRuntime.scheduledRate n) ≤ Real.log ↑T) ∧
+                                (Reconstruction.VisitRuntime.ScansAtEveryNode L T →
+                                  2 ^ (Cᵤ * Reconstruction.VisitRuntime.arbitraryNodeScale n) ≤ ↑T)
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:63:0: Reconstruction.VisitRuntime.parsimonious_extension_runtime {A c₀ : ℝ} (hA : 0 < A) (hc₀ : 0 < c₀) :
+  ∃ C₃ C₆,
+    0 < C₃ ∧
+      0 < C₆ ∧
+        ∃ N₀,
+          ∀ {n w : ℕ} (F : Reconstruction.ExpansionGraph.CNF (Fin n)),
+            Reconstruction.ExpansionGraph.WidthAtMost F w →
+              ∃ G x,
+                have H := Reconstruction.ExpansionGraph.gateExtension G (Reconstruction.ExpansionGraph.padCNF F);
+                have N := Fintype.card (Reconstruction.ExpansionGraph.GateVar G);
+                Nat.card (Reconstruction.ExpansionGraph.Models H) = Nat.card (Reconstruction.ExpansionGraph.Models F) ∧
+                  2 * N ≤ 5 * (n + Reconstruction.ExpansionGraph.paddingCount n) ∧
+                    List.length H =
+                        List.length F + Reconstruction.ExpansionGraph.paddingCount n + 3 * Fintype.card ↑G.edgeSet ∧
+                      Reconstruction.ExpansionGraph.WidthAtMost H (max 3 w) ∧
+                        (∀ (v : Reconstruction.ExpansionGraph.PaddedVar n),
+                            Reconstruction.ExpansionGraph.occurs (Sum.inl v) H ≤
+                              Reconstruction.ExpansionGraph.occurs v (Reconstruction.ExpansionGraph.padCNF F) + 6) ∧
+                          (∀ (e : ↑G.edgeSet), Reconstruction.ExpansionGraph.occurs (Sum.inr e) H = 3) ∧
+                            ∀ {Q r R d₀ T : ℕ}
+                              (L :
+                                Reconstruction.VisitRuntime.PhysicalLayout (Reconstruction.ExpansionGraph.GateVar G)
+                                  (Fin (List.length H)) Q r R)
+                              (_W : Reconstruction.VisitRuntime.Visits L d₀ T),
+                              L.scope = Reconstruction.VisitRuntime.formulaScope H →
+                                N₀ ≤ N →
+                                  c₀ * ↑N ≤ ↑d₀ →
+                                    L.balanced →
+                                      2 ^ (C₃ * Reconstruction.VisitRuntime.arbitraryNodeScale N) ≤ ↑T ∧
+                                        (↑r ^ (2 * Q) ≤ ↑N ^ A →
+                                          C₆ * (↑N * Reconstruction.VisitRuntime.scheduledRate N) ≤ Real.log ↑T)
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:64:0: Reconstruction.LayoutMismatch.PublishedFiltration.equation_nine_actual_incidence_axes.{u_1, u_2, u_3, u_4, u_5}
+  {I : Type u_1} {V : Type u_2} {G : Type u_3} {Factor : Type u_4} [DecidableEq V] [DecidableEq I] [Fintype G]
+  [DecidableEq G] {Rows : I → G → Type u_5} [(t : I) → (g : G) → Fintype (Rows t g)] (V₀ : Finset V) (T : Finset I)
+  (j : ℕ) (node : I → ℚ) (a : I → V → G) (b : I → Factor → G) (chosen : { x // x ∈ V₀ } → Factor)
+  (C : (t : I) → (g : G) → Matrix (Rows t g) (Reconstruction.LayoutBudget.GroupFiber (a t) g) ℚ) (hT : T.Nonempty) :
+  let src := fun t v => a ↑t ↑v;
+  have tgt := fun t v => b (↑t) (chosen v);
+  have clipped := fun t g => Reconstruction.LayoutBudget.restrictGroupMatrix Subtype.val (a ↑t) g (C (↑t) g);
+  Module.finrank ℚ ↥(Reconstruction.LayoutMismatch.PublishedFiltration.H (fun t => node ↑t) j) -
+      Module.finrank ℚ
+        ↥(Reconstruction.LayoutMismatch.PublishedFiltration.FiltrationKernel (fun t => node ↑t) src tgt clipped j) ≤
+    2 ^ T.card / 2 * ∑ t, Reconstruction.LayoutBudget.measurementRank Subtype.val (a ↑t) (C ↑t)
+info: ../../../node-dependent-reconstruction/supplements/P2CloseoutAudit.lean:65:0: Reconstruction.LayoutMismatch.PublishedFiltration.mismatch_rank_via_filtration.{u_1, u_2, u_3, u_4, u_5} {V : Type u_1}
+  {I : Type u_2} {G : Type u_3} {Factor : Type u_4} [DecidableEq V] [Fintype G] [DecidableEq G] {M : I → G → Type u_5}
+  [(t : I) → (g : G) → Fintype (M t g)] (V₀ : Finset V) (T : Finset I) (node : I → ℚ) (R : ℕ) (a : I → V → G)
+  (b : I → Factor → G) (scope : Factor → V → Prop) (chosen : { x // x ∈ V₀ } → Factor)
+  (hchosen : ∀ (v : { x // x ∈ V₀ }), scope (chosen v) ↑v) (P : Factor → V → V → Polynomial ℚ)
+  (C : (t : I) → (g : G) → Matrix (M t g) (Reconstruction.LayoutBudget.GroupFiber (a t) g) ℚ)
+  (hnodes : Set.InjOn node ↑T) (hnonzero : ∀ t ∈ T, node t ≠ 0) (hR : R < T.card)
+  (hzero : ∀ (f : Factor) (v : V), scope f v → ∀ (w : V), Polynomial.eval 0 (P f v w) = if v = w then 1 else 0)
+  (hdegree : ∀ (f : Factor) (v : V), scope f v → ∀ (w : V), (P f v w).natDegree ≤ R)
+  (hforeign :
+    ∀ t ∈ T,
+      ∀ (f : Factor) (v : V),
+        scope f v →
+          ∀ (g : G),
+            b t f ≠ g → (fun w => Polynomial.eval (node t) (P f v ↑w)) ∈ Submodule.span ℚ (Set.range (C t g).row)) :
+  2 * ∑ v, Reconstruction.LayoutMismatch.phi R {t ∈ T | a t ↑v ≠ b t (chosen v)}.card ≤
+    ↑(∑ t, Reconstruction.LayoutBudget.measurementRank (fun v => ↑v) (a ↑t) (C ↑t))
+ℹ [3243/3243] Built P3BareissBitPaper (11s)
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:259:0: 'Paper3.BareissBit.buildInputOnce_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:260:0: 'Paper3.BareissBit.writeMatrixOnce_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:261:0: 'Paper3.BareissBit.navigation_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:262:0: 'Paper3.BareissBit.paidRow_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:263:0: 'Paper3.BareissBit.paidRow_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:264:0: 'Paper3.BareissBit.selectedSolutions_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:265:0: 'Paper3.BareissBit.runGaussian_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:266:0: 'Paper3.BareissBit.bitWidth_le' depends on axioms: [propext, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:267:0: 'Paper3.BareissBit.runGaussian_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ../../../ternary-local-recovery/supplements/P3BareissBitPaper.lean:268:0: 'Paper3.BareissBit.original_gaussian_counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3243 jobs).

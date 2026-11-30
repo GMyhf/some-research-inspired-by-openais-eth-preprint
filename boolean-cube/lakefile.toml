@@ -1,6 +1,7 @@
 name = "boolean_cube"
 version = "0.1.0"
-defaultTargets = ["BooleanCube"]
+defaultTargets = ["BooleanCube", "Paper1Supplements"]
+moreLeanArgs = ["-DwarningAsError=true"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +10,23 @@ rev = "8f9d9cff6bd728b17a24e163c9402775d9e6a365"
 
 [[lean_lib]]
 name = "BooleanCube"
+globs = ["BooleanCube.*"]
+
+[[lean_lib]]
+name = "Paper1Supplements"
+srcDir = "supplements"
+roots = [
+  "Paper1Eq18",
+  "Paper1EvalKernel",
+  "Paper1EvalSlab",
+  "Paper1GammaTen",
+  "Paper1InputTestSpace",
+  "Paper1LiteralAssembly",
+  "Paper1LiteralBudget",
+  "Paper1LiteralCut",
+  "Paper1LiteralEq9",
+  "Paper1LiteralPeriod",
+  "Paper1LiteralPeriodCost",
+  "Paper1ModelCorrespondence",
+  "Paper1VirtualGaps",
+]

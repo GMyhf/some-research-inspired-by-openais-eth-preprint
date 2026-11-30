@@ -1,6 +1,7 @@
 name = "reconstruction_rank_and_codes"
 version = "0.2.0"
-defaultTargets = ["ReconstructionStudies"]
+defaultTargets = ["ReconstructionStudies", "NodeDependentSupplement", "TernaryRecoverySupplement"]
+leanOptions = { warningAsError = true }
 
 [[require]]
 name = "mathlib"
@@ -116,4 +117,34 @@ roots = [
   "VisitRuntimeNumerical",
   "VisitRuntimeRank",
   "VisitSigned",
+]
+
+[[lean_lib]]
+name = "NodeDependentSupplement"
+srcDir = "../../../node-dependent-reconstruction/supplements"
+roots = [
+  "P2CloseoutA2Actual",
+  "P2CloseoutAudit",
+  "P2CloseoutLiteralLists",
+  "P2PublishedFiltrationBasis",
+  "P2PublishedFiltrationConclude",
+  "P2PublishedFiltrationEq9",
+  "P2PublishedFiltrationIncrement",
+  "P2PublishedFiltrationOrigin",
+  "P2PublishedFiltrationSource",
+  "P2PublishedFiltrationSpaces",
+  "P2PublishedFiltrationTest",
+]
+
+[[lean_lib]]
+name = "TernaryRecoverySupplement"
+srcDir = "../../../ternary-local-recovery/supplements"
+roots = [
+  "P3BareissBitBackward",
+  "P3BareissBitCells",
+  "P3BareissBitForward",
+  "P3BareissBitPaper",
+  "P3BareissBitRun",
+  "P3WalshAssembly",
+  "P3WalshGeometry",
 ]

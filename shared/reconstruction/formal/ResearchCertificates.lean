@@ -31,6 +31,7 @@ def Locality (C : M → V → ℚ) (P : V → V → ℚ[X])
 theorem contract_eval (P : V → V → ℚ[X]) (h g : V → ℚ[X]) (x : ℚ) :
     (contract P h g).eval x =
       ∑ u, (g u).eval x * (∑ v, (P u v).eval x * (h v).eval x) := by
+  have _decidableVertices : DecidableEq V := inferInstance
   classical
   simp only [contract, Polynomial.eval_finset_sum, Polynomial.eval_mul,
     Finset.mul_sum, mul_assoc]
@@ -50,6 +51,8 @@ theorem contract_vanishes
     (hsupp : ∀ i v, ¬slice i v → (h v).eval (t i) = 0)
     (gsupp : ∀ i v, ¬slice i v → (g v).eval (t i) = 0) :
     ∀ i, (contract P h g).eval (t i) = 0 := by
+  have _finiteSites : Fintype I := inferInstance
+  have _finiteMeasurements : Fintype M := inferInstance
   classical
   intro i
   rw [contract_eval]
@@ -71,6 +74,7 @@ theorem contract_degree (P : V → V → ℚ[X]) (h g : V → ℚ[X])
     (hh : ∀ v, (h v).natDegree ≤ j)
     (hg : ∀ v, (g v).natDegree ≤ l) :
     (contract P h g).natDegree ≤ d + j + l := by
+  have _decidableVertices : DecidableEq V := inferInstance
   classical
   unfold contract
   apply Polynomial.natDegree_sum_le_of_forall_le

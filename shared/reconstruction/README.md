@@ -11,16 +11,17 @@ The first paper assumes visits to all Boolean-reachable measurement tuples, the 
 
 ## Read and reproduce the proofs
 
-The [theorem index](THEOREMS.md) maps manuscript statements to source declarations. The two-paper project uses Lean 4.24.0 and a [pinned Mathlib revision](formal/lake-manifest.json). Run from this directory with Elan, Git and Python 3 installed:
+The [theorem index](THEOREMS.md) maps manuscript statements to source declarations. Install Elan, Git and Python 3. From this directory, run:
 
 ```sh
-cd formal
-lake exe cache get
-cd ..
 python verify.py --logs ./replay
 ```
 
-The verifier builds every local Lean module, enumerates the public theorem declarations in those modules, and runs `#print axioms` for each one. Enumeration includes Lean-generated public equations. The [recorded run](verification/result.txt) links the [build](verification/build.txt), [axiom output](verification/axioms.txt), and [source hashes](verification/source-sha256.txt) to the released files.
+From either paper directory, use `python ../shared/reconstruction/verify.py --logs ./replay` instead. The log path is relative to the calling directory. If `--logs` is omitted, the default is `./replay`.
+
+The verifier uses Lean 4.24.0 and the [pinned dependency revisions](formal/lake-manifest.json). On first use Lake fetches the dependencies and the verifier requests the Mathlib cache if it is absent. Lake builds the 106 shared modules, 11 Paper 2 supplements and 7 Paper 3 supplements from their published source directories. It resolves imports between them in the same workspace, treats warnings as errors and can reuse up-to-date build outputs on subsequent runs.
+
+The verifier enumerates the public theorem declarations in all 124 modules, including Lean-generated public equations, and runs `#print axioms` for each declaration. It also checks all local declarations for new or unexpected transitive axioms. The allowed set is `propext`, `Classical.choice` and `Quot.sound`. The replay directory contains the build log, declaration list, axiom output, source hashes and result. [Full replay and statement comparison](verification/full-replay/README.md). The [historical verification record](verification/result.txt) covers the original shared project.
 
 The [exact finite checks](tests) reproduce the examples in the papers. Install the Python dependency in [requirements.txt](tests/requirements.txt) before running the scripts. The additional finite-field checker evaluates the binary-valued encoder against the original recovery equations in characteristic two.
 

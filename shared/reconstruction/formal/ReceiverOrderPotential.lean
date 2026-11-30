@@ -146,7 +146,7 @@ theorem greedy_gain (s : T → ℕ) (t : T) (hx : 0 < s t) (m : ℕ)
     rw [hc, rate]
     have h1 : (1 : ℚ) ≤ s t := by exact_mod_cast hx
     have hne : (s t : ℚ) * 2 - 1 ≠ 0 := by linarith
-    field_simp [hne] <;> ring
+    field_simp [hne]
   simp only
   rw [← hg]
   exact ⟨potential_drop s t hx m, fun h => potential_drop_eq s t hx h m⟩
@@ -154,6 +154,7 @@ theorem greedy_gain (s : T → ℕ) (t : T) (hx : 0 < s t) (m : ℕ)
 theorem potential_sum (s : T → ℕ) (m : ℕ) :
     orderPotential s m = ∑ j ∈ Finset.range m,
       rate (j+1) * (clippedVolume s (j+1) - clippedVolume s j) := by
+  have _decidableTypes : DecidableEq T := inferInstance
   induction m with
   | zero => simp [orderPotential]
   | succ m ih => rw [Finset.sum_range_succ, orderPotential, ih]

@@ -45,7 +45,7 @@ private theorem quotient_eval_other (a : Fin q → F) {s t : Fin q} (h : s ≠ t
 private theorem quotient_degree (a : Fin q → F) (t : Fin q) :
     (nodeQuotient a t).natDegree = q-1 := by
   rw [nodeQuotient, natDegree_prod_of_monic _ _ (fun _ _ => monic_X_sub_C _)]
-  simp [natDegree_X_sub_C, Finset.card_erase_of_mem (Finset.mem_univ t)]
+  simp [Finset.card_erase_of_mem (Finset.mem_univ t)]
 
 private theorem quotient_coeff (a : Fin q → F) (t : Fin q) :
     (nodeQuotient a t).coeff (q-1) = 1 := by
@@ -104,7 +104,7 @@ theorem scaled_at_zero (a z : Fin q → F) (hi : Function.Injective a) :
     simp
   rw [he]
   have hden := denominator_ne_zero a hi t
-  field_simp [hden] <;> ring
+  field_simp [hden]
 
 theorem scaled_at_node (a z : Fin q → F) (hi : Function.Injective a) (t : Fin q) :
     (scaledInterpolate a z).eval (a t) =
@@ -126,7 +126,7 @@ private theorem scaled_moment (a z : Fin q → F) (hi : Function.Injective a) (j
   apply Finset.sum_congr rfl
   intro t _
   rw [eval_mul, eval_X_pow, scaled_at_node a z hi, derivative_at_node, pow_succ]
-  field_simp [denominator_ne_zero a hi t] <;> ring
+  field_simp [denominator_ne_zero a hi t]
 
 /-- The q-2 vanishing moments of Lemma 4 are equivalent to the interpolated
 polynomial being affine. This includes the empty moment list at q=2. -/

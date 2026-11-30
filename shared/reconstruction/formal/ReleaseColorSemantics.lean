@@ -28,6 +28,7 @@ theorem arbitraryDecoder_iff_kernel (C : Matrix I V F) (S : Finset V) (r : V →
     (∃ D : ((I → F) × (S → F)) → F, ∀ z, D (observations C S z) = rowForm r z) ↔
     ∀ z : V → F, (∀ i, rowForm (C i) z = 0) → (∀ v ∈ S, z v = 0) →
       rowForm r z = 0 := by
+  have _finiteRows : Fintype I := inferInstance
   classical
   constructor
   · rintro ⟨D,hD⟩ z hz hs

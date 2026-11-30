@@ -56,6 +56,7 @@ theorem feasibleZero_recovers {a : T → F} {C : Matrix I (Word A) F}
 
 theorem feasibleZero_exists_iff (a : T → F) (C : Matrix I (Word A) F) :
     (∃ P, FeasibleZero a C P) ↔ Recovers C := by
+  have _finiteRows : Fintype I := inferInstance
   classical
   refine ⟨fun ⟨P, hP⟩ => feasibleZero_recovers hP, fun h => ?_⟩
   refine ⟨fun u v => Polynomial.C (if u = v then 1 else 0), ?_, ?_, ?_⟩

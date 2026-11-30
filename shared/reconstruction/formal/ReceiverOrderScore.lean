@@ -21,6 +21,8 @@ def Available (S : Remaining A) (v : Word A) : Prop :=
 
 private theorem available_remove (S : Remaining A) (x : Receiver A) (v : Word A) :
     Available (removeLetter S x) v ↔ Available S v ∧ ¬ Holds x v ∧ ¬ Demands x v := by
+  have _finiteTypes : Fintype T := inferInstance
+  have _finiteLetters : ∀ t : T, Fintype (A t) := fun t => (inferInstance : Fintype (A t))
   constructor
   · intro hv
     have ht := hv x.1
@@ -47,11 +49,13 @@ def selectedNow (S : Remaining A) (x : Receiver A) : Finset (Word A) := by
 
 @[simp] theorem mem_selectedWithin (S : Remaining A) (xs : List (Receiver A)) (v : Word A) :
     v ∈ selectedWithin S xs ↔ Available S v ∧ SelectedBy xs v := by
+  have _decidableLetters : ∀ t : T, DecidableEq (A t) := fun t => (inferInstance : DecidableEq (A t))
   classical
   simp [selectedWithin]
 
 @[simp] theorem mem_selectedNow (S : Remaining A) (x : Receiver A) (v : Word A) :
     v ∈ selectedNow S x ↔ Available S v ∧ ¬ Holds x v ∧ Demands x v := by
+  have _decidableLetters : ∀ t : T, DecidableEq (A t) := fun t => (inferInstance : DecidableEq (A t))
   classical
   simp [selectedNow]
 
@@ -86,6 +90,8 @@ private def stepPairs (S : Remaining A) (x : Receiver A) (t : T) : Finset (A t �
 
 private theorem stepPairs_iff (S : Remaining A) (x : Receiver A) (v : Word A) :
     (∀ t, v t ∈ stepPairs S x t) ↔ Available S v ∧ ¬ Holds x v ∧ Demands x v := by
+  have _finiteTypes : Fintype T := inferInstance
+  have _finiteLetters : ∀ t : T, Fintype (A t) := fun t => (inferInstance : Fintype (A t))
   constructor
   · intro hv
     have hx := hv x.1

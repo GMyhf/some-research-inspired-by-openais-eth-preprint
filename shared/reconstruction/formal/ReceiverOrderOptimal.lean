@@ -15,7 +15,9 @@ private def remainingReceivers (S : Remaining A) : Finset (Receiver A) :=
   Finset.univ.filter fun x => x.2 ∈ S x.1
 
 @[simp] private theorem mem_remaining (S : Remaining A) (x : Receiver A) :
-    x ∈ remainingReceivers S ↔ x.2 ∈ S x.1 := by simp [remainingReceivers]
+    x ∈ remainingReceivers S ↔ x.2 ∈ S x.1 := by
+  have _decidableTypes : DecidableEq T := inferInstance
+  simp [remainingReceivers]
 
 private theorem receivers_remove (S : Remaining A) (x : Receiver A) :
     remainingReceivers (removeLetter S x) = (remainingReceivers S).erase x := by
@@ -25,7 +27,7 @@ private theorem receivers_remove (S : Remaining A) (x : Receiver A) :
   by_cases h : u = t
   · subst u
     simp [removeLetter]
-  · simp [removeLetter, Function.update_of_ne h, h]
+  · simp [removeLetter, h]
 
 private def Exhausts (S : Remaining A) (xs : List (Receiver A)) : Prop :=
   xs.Nodup ∧ ∀ x : Receiver A, x ∈ xs ↔ x ∈ remainingReceivers S
@@ -47,7 +49,7 @@ private theorem exhausts_cons (S : Remaining A) (x : Receiver A) (xs : List (Rec
     · subst y; simp [hx]
     · simp [e]
   · rintro ⟨hx, htail⟩
-    have hnx : x ∉ xs := by simpa [htail.2 x, receivers_remove]
+    have hnx : x ∉ xs := by simp [htail.2 x, receivers_remove]
     refine ⟨List.nodup_cons.mpr ⟨hnx, htail.1⟩, fun y => ?_⟩
     rw [List.mem_cons, htail.2 y, receivers_remove, Finset.mem_erase]
     by_cases hy : y = x
@@ -57,6 +59,8 @@ private theorem exhausts_cons (S : Remaining A) (x : Receiver A) (xs : List (Rec
 private theorem counts_remove (S : Remaining A) (x : Receiver A) (hx : x.2 ∈ S x.1) :
     (fun t => (removeLetter S x t).card) =
       Function.update (fun t => (S t).card) x.1 ((S x.1).card - 1) := by
+  have _finiteTypes : Fintype T := inferInstance
+  have _finiteLetters : ∀ t : T, Fintype (A t) := fun t => (inferInstance : Fintype (A t))
   funext t
   by_cases h : t = x.1
   · subst t; simp [removeLetter, Finset.card_erase_of_mem hx]

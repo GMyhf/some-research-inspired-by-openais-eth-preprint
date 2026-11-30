@@ -64,10 +64,12 @@ def totalAt (a : I → ℚ) (S : Finset I) : ℚ[X] := ∑ i ∈ S, siteFactor a
 
 private theorem totalAt_zero (a : I → ℚ) (S : Finset I) :
     (totalAt a S).eval 0 = (S.card : ℚ) := by
+  have _decidableSites : DecidableEq I := inferInstance
   simp [totalAt, siteFactor, eval_finset_sum]
 
 private theorem totalAt_degree (a : I → ℚ) (S : Finset I) :
     (totalAt a S).natDegree ≤ 1 := by
+  have _decidableSites : DecidableEq I := inferInstance
   apply natDegree_sum_le_of_forall_le
   intro i _
   unfold siteFactor
@@ -89,10 +91,10 @@ private def toggleEquiv (t : I) : Finset I ≃ Finset I :=
 
 private theorem totalAt_toggle_node (a : I → ℚ) (t : I) (h : a t ≠ 0) (S : Finset I) :
     (totalAt a (toggle t S)).eval (a t) = (totalAt a S).eval (a t) := by
-  have ht : (siteFactor a t).eval (a t) = 0 := by simp [siteFactor, h, inv_mul_cancel₀ h]
+  have ht : (siteFactor a t).eval (a t) = 0 := by simp [siteFactor, h]
   by_cases hS : t ∈ S
   · have he := congrArg (eval (a t)) (Finset.sum_erase_add S (siteFactor a) hS)
-    simpa [toggle, hS, totalAt, ht] using he
+    simp [toggle, hS, totalAt, ht] at he ⊢
   · simp [toggle, hS, totalAt, Finset.sum_insert, ht]
 
 private theorem toggle_weight_sign (t : I) (S : Finset I) :
@@ -147,6 +149,7 @@ def character (S : Finset I) (u : I → Bool) : ℚ := ∏ i ∈ S, phase (u i)
 
 private theorem character_toggle (t : I) (S : Finset I) (u : I → Bool) :
     character (toggle t S) u = phase (u t) * character S u := by
+  have _finiteSites : Fintype I := inferInstance
   by_cases h : t ∈ S
   · have he := Finset.mul_prod_erase S (fun i => phase (u i)) h
     rw [toggle, if_pos h, character, character, ← he, ← mul_assoc, phase_sq, one_mul]
@@ -261,6 +264,8 @@ theorem diagonalGate_properties (a : I → ℚ) (active : Finset I)
     (diagonalGate a active).natDegree ≤ active.card ∧
       (diagonalGate a active).eval 0 = 1 ∧
       ∀ t ∈ active, (diagonalGate a active).eval (a t) = 0 := by
+  have _decidableSites : DecidableEq I := inferInstance
+  have _finiteSites : Fintype I := inferInstance
   refine ⟨?_, ?_, ?_⟩
   · apply (natDegree_prod_le ..).trans
     calc

@@ -174,12 +174,12 @@ theorem localExpr_nodes (u v : Word q) (i : Fin q) :
   have h := pairExpr_nodes u v
   cases hu : scan u v with
   | zero => simp [localExpr, hu, Expr.nodes]
-  | one t => by_cases he : i = t <;> simp [localExpr, hu, he, Expr.nodes, Expr.sub] <;> omega
+  | one t => by_cases he : i = t <;> simp [localExpr, hu, he, Expr.nodes, Expr.sub]; omega
   | two s t =>
     simp only [localExpr,hu]
     split
     · simp [Expr.nodes, Expr.sub]; omega
-    · split <;> simp [Expr.nodes, Expr.sub] <;> omega
+    · split <;> simp [Expr.nodes, Expr.sub]; omega
 
 theorem coefficientExpr_nodes (u v : Word q) (k : Fin q) :
     (coefficientExpr u v k).nodes ≤ 1024*(q+1)*2^q := by

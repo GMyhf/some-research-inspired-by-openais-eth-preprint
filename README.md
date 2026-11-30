@@ -13,8 +13,8 @@ Additional machine-checked results: [Paper 5 outer-center fibers](rank-budget-ba
 | Paper (PDF) | Directory | Lean verification |
 | --- | --- | --- |
 | [Optimal Degrees for Local Polynomial Reconstruction on the Boolean Cube](boolean-cube/paper/paper.pdf) | [Paper 1](boolean-cube/README.md) | [Theorem index](boolean-cube/FORMALIZATION_SCOPE.md) · [Verification record](boolean-cube/VERIFICATION.md) |
-| [Rank lower bounds for node-dependent polynomial reconstruction in SAT counting](node-dependent-reconstruction/paper/paper_polynomial_recovery.pdf) | [Paper 2](node-dependent-reconstruction/README.md) | [Theorem index](shared/reconstruction/THEOREMS.md#rank-lower-bounds-for-node-dependent-polynomial-reconstruction) · [Verification record](shared/reconstruction/verification/result.txt) |
-| [Ternary Measurements for Paired Local Recovery](ternary-local-recovery/paper/paper_ternary_codes.pdf) | [Paper 3](ternary-local-recovery/README.md) | [Theorem index](shared/reconstruction/THEOREMS.md#ternary-measurements-for-paired-local-recovery) · [Verification record](shared/reconstruction/verification/result.txt) |
+| [Rank lower bounds for node-dependent polynomial reconstruction in SAT counting](node-dependent-reconstruction/paper/paper_polynomial_recovery.pdf) | [Paper 2](node-dependent-reconstruction/README.md) | [Theorem index](shared/reconstruction/THEOREMS.md#rank-lower-bounds-for-node-dependent-polynomial-reconstruction) · [Verification record](shared/reconstruction/verification/full-replay/result.txt) |
+| [Ternary Measurements for Paired Local Recovery](ternary-local-recovery/paper/paper_ternary_codes.pdf) | [Paper 3](ternary-local-recovery/README.md) | [Theorem index](shared/reconstruction/THEOREMS.md#ternary-measurements-for-paired-local-recovery) · [Verification record](shared/reconstruction/verification/full-replay/result.txt) |
 | [A Root-Separation Barrier for Tensor-Interpolation SAT Algorithms](root-separation/paper/root_separation.pdf) | [Paper 4](root-separation/README.md) | [Theorem index](root-separation/THEOREMS.md) · [Verification record](root-separation/verification/result.txt) |
 | [Rank-Budget Barriers for Interpolation Algorithms](rank-budget-barriers/paper/rank_budget_barriers.pdf) | [Paper 5](rank-budget-barriers/README.md) | [Theorem index](rank-budget-barriers/THEOREMS.md) · [Kernel audit](rank-budget-barriers/verification/joint-kernel.txt) |
 | [Native Information and Nonlinear Reconstruction in Interpolation Counting](checked-retained-execution/paper/Paper6.pdf) | [Paper 6](checked-retained-execution/README.md) | [Theorem index](checked-retained-execution/THEOREMS.md) · [Verification record](checked-retained-execution/VERIFICATION.md) |
@@ -42,14 +42,13 @@ For a cube of dimension $q$, the budget is $2^q/q^\gamma$ shared measurements. W
 
 The project pins Lean 4.28.0 and its Mathlib revision. From the repository root, run
 
-```sh
+```powershell
 cd boolean-cube
 lake exe cache get
-lake build
-lake env lean Audit.lean
+./verify.ps1 -LogDirectory ../boolean-cube-audit-runs
 ```
 
-The default build imports all proof modules. The last command prints the axioms used by the audited declarations. [Verification record](boolean-cube/VERIFICATION.md) · [AI disclosure](AI_DISCLOSURE.md)
+Run the verifier in PowerShell 7. It builds the baseline and supplements, then checks the axioms of the public theorems. For the build alone, run `lake build`. [Verification record](boolean-cube/VERIFICATION.md) · [AI disclosure](AI_DISCLOSURE.md)
 
 ## Rank lower bounds for node-dependent polynomial reconstruction in SAT counting
 

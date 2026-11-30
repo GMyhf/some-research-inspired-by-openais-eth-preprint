@@ -21,14 +21,11 @@ All declarations are in `LocalReconstruction.Paper1Coverage`.
 
 ## Replaying the Lean sources
 
-Build the [BooleanCube Lean project](../) with its pinned toolchain and
-Mathlib revision. For the section files listed here, follow the source
-replay procedure in the [shared verification guide](../../shared/closeout/README.md#replaying-the-lean-proof-sources).
-Use an empty object directory for these files, reuse only the matching
-pinned prerequisite objects, compile in import order with
-`-DwarningAsError=true`, and inspect reported axiom dependencies. The
-published declarations and the independent replay record are linked
-from the [paper's main page](../README.md).
+The default `lake build` in the [BooleanCube Lean project](../) builds these
+modules in dependency order with `-DwarningAsError=true`. For a clean replay
+and both the named and complete library theorem axiom checks, use the
+[paper's verification instructions](../README.md). The `Paper1Supplements`
+target uses this directory directly and preserves the original module names.
 
 ## Scope
 

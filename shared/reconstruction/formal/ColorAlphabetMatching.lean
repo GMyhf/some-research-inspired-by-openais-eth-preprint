@@ -122,7 +122,13 @@ theorem edgeRound_unique {n : ℕ} {even : Bool} {a b c : Letters n even}
 
 private def rotate {n : ℕ} {even : Bool} (c : Round n) (a : Letters n even) :
     Letters n even :=
-  ⟨a.val.map (· + c), by rcases a with ⟨a, ha⟩; cases a <;> simpa using ha⟩
+  ⟨a.val.map (· + c), by
+    rcases a with ⟨a, ha⟩
+    cases a with
+    | none =>
+      simp at ha ⊢
+      exact ha
+    | some _ => simp⟩
 
 private theorem rotate_inv {n : ℕ} {even : Bool} (c : Round n) (a : Letters n even) :
     rotate (-c) (rotate c a) = a := by
