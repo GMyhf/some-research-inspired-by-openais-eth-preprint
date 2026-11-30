@@ -9033,7 +9033,7 @@ a27eee629af92c9ebe4e75e1cd5c8ac36e14ac9cfd42c428761338dab037f671  ./formal/lakef
 d1208145605d20579ecc91977126e7647e0216a3f7b7d2b9a55d33d040bcd0b8  ./formal/mathlib-lake-manifest.json
 08cde7bb5c848306aec795a4c9b1954912ac6600649c644c2cdccd612cc219af  ./verification/31-46-write-model.tsv
 11cdfb3f9a5087af6e8e570027deed049e3c38f562d3e467b233c2b8901d1e1d  ./verification/O2-and-external-G3.md
-9b8f95db4f8c2dd8252c4c261723e5016da9ede98665f640f22d1d92b8ba2389  ./verification/SCOPE.md
+e0752ff36e60246ffa7cb95e030eadce306a583c167776065fa603a466fe19b8  ./verification/SCOPE.md
 63010669c7b2e24d98d5f6307ab82061ebd014f03b3aea85a88aa22537b16de7  ./verification/claims/25-56-1-traces/ActualCriticalPathClaims.tsv
 8977de080cbcb66f23dfd7aea9156262285fb20d537db483b52623eec089c16c  ./verification/claims/25-56-1-traces/CP131/ActualCriticalPath.lean
 b4f7b3d00092ee241e8dba5b38c1270b210154a892d6a8695fca40d4be044612  ./verification/claims/25-56-1-traces/CP131/AdaptiveCriticalPathExample.lean
