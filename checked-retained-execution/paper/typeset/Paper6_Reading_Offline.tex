@@ -162,7 +162,7 @@ little row information even for an arbitrary decoder. A sparse native
 MAIN/D cross-product has a work barrier under an explicit acquisition
 contract, with the published MAIN exponent for one D coordinate.
 Ordinary canonical slot lifts obey the requisite loss inequality. These
-are source-specific extensions of the v7 frontier.
+are source-specific extensions of the earlier rank-budget results.
 
 The operation boundary is equally explicit. Two legal raw clause entries
 give a Boolean variable and its complement; nonnegative two-rail gates
@@ -371,7 +371,7 @@ and adaptive query proof}
 \subsection{How the invariant becomes a
 barrier}\label{v8-how-the-invariant-becomes-a-barrier}
 
-On the v7 common matching restriction the final residue matrix has rank
+On the common-matching restriction the final residue matrix has rank
 \(2^m\). Fix the graph-only layout menu before selecting its single
 matching and orientation, under the simultaneous matching hypotheses. A
 block whose cut has imbalance \(\delta_b\), hazardous overlap
@@ -503,15 +503,15 @@ DAG. The pertinent condition on its lifted output is
 
 \[
  F(x,y)=\pi^{-L}P_y(u_1(x),\ldots,u_h(x)),\qquad
- P_y\in\mathcal O[U_1,\ldots,U_h],\quad L\in\mathbb N.                 \tag{V8-S1}
+ P_y\in\mathcal O[U_1,\ldots,U_h],\quad L\in\mathbb N.                 \tag{S.1}
 \]
 
-Equality modulo \(\pi^p\) in (V8-S1), meaning a difference in
+Equality modulo \(\pi^p\) in (S.1), meaning a difference in
 \(\pi^p\mathcal O\), suffices. Receiver coefficients may differ
 arbitrarily with \(y\). In particular, an addition or multiplication may
 join two registers that both depend on all \(h\) messages. The same
 symbol \(U_i\) replaces every reference to a shared sender value.
-Induction in topological order proves (V8-S1) for an integral polynomial
+Induction in topological order proves (S.1) for an integral polynomial
 suffix with a final fixed denominator \(\pi^L\). A fixed-scalar division
 by a unit is integral. For intermediate fixed denominators, one
 sufficient syntactic calculation assigns loss zero to integral inputs,
@@ -527,7 +527,7 @@ view. If every scalar argument and lifted polynomial coefficient is
 known modulo \(\pi^{L+p}\), integral polynomial evaluation preserves
 this congruence and division by \(\pi^L\) gives the required output
 precision. An implementation with heterogeneous precisions, intermediate
-rounding, or an increase in precision can instead prove (V8-S1) at its
+rounding, or an increase in precision can instead prove (S.1) at its
 actual interface. A joint zero test, address lookup, digit extraction,
 or canonical lift followed by extra arithmetic needs its own analysis.
 Decisions and canonical lifts made entirely within one private view may
@@ -562,10 +562,10 @@ where \(c_i\in\mathcal O\) and \(v_i\) are nonnegative integers. Set
 \[
  w_q(n)=\sum_{j\ge1}\left\lfloor n/q^j\right\rfloor,\qquad
  s(\boldsymbol n)=\sum_{i=1}^h\big(v_i n_i+w_q(n_i)\big),\qquad
- H=\#\{\boldsymbol n\in\mathbb N^h:s(\boldsymbol n)<L+p\}.          \tag{V8-S2}
+ H=\#\{\boldsymbol n\in\mathbb N^h:s(\boldsymbol n)<L+p\}.          \tag{S.2}
 \]
 
-\textbf{Theorem 1.} Every matrix satisfying (V8-S1) has a \(K\)-valued
+\textbf{Theorem 1.} Every matrix satisfying (S.1) has a \(K\)-valued
 representative \(\widetilde F\) of ordinary rank at most \(H\) such that
 \(F-\widetilde F\) has all entries in \(\pi^p\mathcal O\). This
 assertion even permits nonintegral \(F\). If \(F\) is pointwise
@@ -611,7 +611,7 @@ separate reductions are unnecessary. The same argument gives an often
 smaller bound if an independently known downward-closed set contains the
 monomial support of every \(P_y\). The triangular Newton change of basis
 only lowers coordinate exponents, so intersect that set with the region
-in (V8-S2).
+in (S.2).
 
 \textbf{Sharpness.} Use the finite lower set
 \(I=\{\boldsymbol n:s(\boldsymbol n)<L+p\}\) as both the set of row
@@ -623,15 +623,15 @@ take the polynomial function
  F_{\boldsymbol n}(u)
  =\pi^{(s(\boldsymbol n)-L)_+}\,
                 \Phi_{\boldsymbol n}(u)/\pi^{s(\boldsymbol n)}.
-                                                                    \tag{V8-S3}
+                                                                    \tag{S.3}
 \]
 
 Every numerator in \(\pi^L F_{\boldsymbol n}\) is an integral
-polynomial. Before multiplication by the leading power in (V8-S3), the
+polynomial. Before multiplication by the leading power in (S.3), the
 evaluation matrix is integral, vanishes unless \(j_i\ge n_i\) for every
 \(i\), and has a unit in each diagonal entry. Order the lower set by a
 linear extension of the componentwise order. Its normalized matrix is
-triangular and invertible over \(\mathcal O\). Thus the matrix of (V8-S3)
+triangular and invertible over \(\mathcal O\). Thus the matrix of (S.3)
 is integrally row-equivalent to the diagonal with entries
 \(\pi^{(s(\boldsymbol n)-L)_+}\), all nonzero in \(R_p\). Its
 \(R_p\)-image is a direct sum of \(|I|\) nonzero cyclic modules and
@@ -643,7 +643,7 @@ back to a free submodule of rank at most \(r\) over the DVR. The image
 of a width-\(r\) matrix factorization therefore needs at most \(r\)
 generators. This proves optimality over \(R_p\). The reduction of any
 integral lift of \(K\)-rank \(r\) has width at most \(r\), giving the
-claimed sharpness for lifts too. At \(p=1\) every diagonal entry in (V8-S3)
+claimed sharpness for lifts too. At \(p=1\) every diagonal entry in (S.3)
 is a unit. \(\square\)
 
 \textbf{Capacity on the actual message image.} Let
@@ -661,13 +661,13 @@ theorem. The attainable integral columns at loss \(L\), reduced modulo
 \[
  \big((\pi^{-L}\mathcal E_Z\cap\mathcal O^Z)+\pi^p\mathcal O^Z\big)/
                    \pi^p\mathcal O^Z
- \ \cong\ \bigoplus_i \mathcal O/\pi^{[p-(s_i-L)_+]_+}\mathcal O.       \tag{V8-S4}
+ \ \cong\ \bigoplus_i \mathcal O/\pi^{[p-(s_i-L)_+]_+}\mathcal O.       \tag{S.4}
 \]
 
 Terms of length zero are zero modules. Intersection, reduction and the
-choice of a realizing polynomial for each generator prove (V8-S4). Its
+choice of a realizing polynomial for each generator prove (S.4). Its
 exact maximum separation rank with arbitrarily many receiver columns is
-\(\#\{i:s_i<L+p\}\), by the same generator argument as in (V8-S3). In
+\(\#\{i:s_i<L+p\}\), by the same generator argument as in (S.3). In
 finite data this algebra can be generated without enumerating circuit
 paths. For each coordinate reduce polynomials by the monic product over
 its distinct attained scalar values, then compute the Smith data of the
@@ -676,17 +676,17 @@ certificate calculation. Repeated, correlated or identical messages can
 reduce the attainable rank. In particular \(u_2=u_1\) gives the
 evaluation algebra of a single message.
 
-For unrestricted scalars and \(p=1\) write \(H_q(h,L)\) for (V8-S2). Then
+For unrestricted scalars and \(p=1\) write \(H_q(h,L)\) for (S.2). Then
 
 \[
  H_q(h,0)=q^h,\qquad
- H_q(h,L)\le q^h {h+L\choose h}\le [q(L+1)]^h.                      \tag{V8-S5}
+ H_q(h,L)\le q^h {h+L\choose h}\le [q(L+1)]^h.                      \tag{S.5}
 \]
 
 Write \(n_i=q t_i+r_i\), \(0\le r_i<q\). Since \(w_q(n_i)\ge t_i\), only
 weak compositions with \(\sum_i t_i\le L\) can contribute. If \(L<q\),
 every such \(n_i<q^2\) and \(w_q(n_i)=t_i\), giving \textbf{equality in
-the first inequality of (V8-S5)}. For \(p>1\) use \(L+p-1\) in place of
+the first inequality of (S.5)}. For \(p>1\) use \(L+p-1\) in place of
 \(L\). For \(q=2,h=1\) a loss of seven gives exactly ten independent
 residue columns, indexed by \(0,\ldots,9\), while the scalar has 256
 possible residues modulo \(2^8\). The width can still be attained with a
@@ -695,7 +695,7 @@ suitable polynomial numerator and one common division.
 \subsection{Overlapping scopes and a common hard
 output}\label{v8-overlapping-scopes-and-a-common-hard-output}
 
-On the common v7 restriction, the \(m\) independent matched pairs carry
+On the common-matching restriction, the \(m\) independent matched pairs carry
 row bits \(A\) and column bits \(B\). After all other signs are set to
 one, the target is \(D_\lor^{\otimes m}\) with
 \(D_\lor=\left(\begin{smallmatrix}0&1\\1&1\end{smallmatrix}\right)\).
@@ -705,7 +705,7 @@ the target modulo \(\pi\), where each block uses a source cut
 \(O_Q\subseteq Q\), and the receiver may read \(Q\cup O_P\) with
 \(O_P\subseteq P\). After this private reading the receiver obtains only
 the sender's \(h\) distinct scalars as additional inputs and has a
-polynomial decoder (V8-S1). All other communication or routing used by the
+polynomial decoder (S.1). All other communication or routing used by the
 block must be included in its views, coefficient functions, or messages.
 Blocks may have different cuts, overlaps, losses and shared registers.
 
@@ -729,13 +729,13 @@ residue. This proves
 
 \[
              1\ \le\ \sum_{b}
-                  \min\{1,\ 2^{-\delta_b+\ell_b}H_q(h_b,L_b)\}.         \tag{V8-S6}
+                  \min\{1,\ 2^{-\delta_b+\ell_b}H_q(h_b,L_b)\}.         \tag{S.6}
 \]
 
 The cap by one is valid when a block's fraction-field lift has size
 \(2^m\) in each dimension. Even if the blocks have nonintegral outputs,
 their congruent low-rank representatives can be added first. If sender
-tuples are constrained to known congruence classes, use (V8-S2).
+tuples are constrained to known congruence classes, use (S.2).
 Conditioning works for correlated overlap data as long as the resulting
 fibers are rectangles with the specified private views; counting raw
 shared bits always gives the displayed estimate. For an adaptive route,
@@ -748,13 +748,13 @@ and geometry} ·
 overlaps}
 
 \textbf{Many possible cuts.} If there are \(t\ge1\) blocks, a common
-margin \(\delta_b\ge d\), and uniform caps \(\ell,h,L\), (V8-S5)--(V8-S6) give
+margin \(\delta_b\ge d\), and uniform caps \(\ell,h,L\), (S.5)--(S.6) give
 
 \[
- \log_2 t+\ell+h\log_2 q+\log_2{L+h\choose h}\ \ge\ d.               \tag{V8-S7}
+ \log_2 t+\ell+h\log_2 q+\log_2{L+h\choose h}\ \ge\ d.               \tag{S.7}
 \]
 
-Use the route-specific \(d_M,d_D\) in (V8-S6) when available. On the
+Use the route-specific \(d_M,d_D\) in (S.6) when available. On the
 certified D layouts at the published schedule
 \(d_D=\Omega(N/\sqrt{\log N})\). With \(\log q,\log(L+1)=O(\log N)\),
 keeping \(\ell+h\log_2(q(L+1))=o(d_D)\) forces \(t\ge2^{(1-o(1))d_D}\).
@@ -781,13 +781,13 @@ this cut. For \(h\) directed messages, zero overlap and correct residue,
 
 \[
              q^h {L+h\choose h}\ \ge\ 2^{cN}.
-                                                                    \tag{V8-S8}
+                                                                    \tag{S.8}
 \]
 
-If \(q,L+1\le N^{O(1)}\), (V8-S8) implies \(h=\Omega(N/\log N)\). With at
+If \(q,L+1\le N^{O(1)}\), (S.8) implies \(h=\Omega(N/\log N)\). With at
 most \(\ell\) hazardous overlap bits the right side can be divided by
 \(2^\ell\), by the same fiber argument. Each cut in this one-block
-statement gets its own matching. Equation (V8-S6) supplies the distinct
+statement gets its own matching. Equation (S.6) supplies the distinct
 argument needed for sums whose blocks choose different cuts.
 
 \textbf{Sharp width on the genuine family.} The source D residue field
@@ -817,7 +817,7 @@ The receiver evaluates all edge clauses using \(x+y-xy\) for Boolean OR
 and multiplies them. The source's final residue representative gives the
 exact count, zero or one. Thus \(\lceil |P|/e\rceil=O(N/\log N)\)
 messages suffice with \(L=0\) and polynomial bit work even for the
-complete output on this family. Together with (V8-S8) this gives
+complete output on this family. Together with (S.8) this gives
 \(\Theta(N/\log N)\) directed scalar width for each fixed balanced D cut
 in this redesign class. The packing functions are chosen freely at this
 interface. No equality with a specific printed child contraction is
@@ -838,7 +838,7 @@ consequently
 Here \(h_{\rm H}=\lceil3M/u\rceil\), \(M=O(s)\),
 \(L_{\rm grid}\le s^{1/1000}\), and \(a=O(\log s)\). Thus
 \(L_{\rm H}<q\) for all sufficiently large instances and the closed form
-in (V8-S5) applies to any interface with a denominator budget at most
+in (S.5) applies to any interface with a denominator budget at most
 \(L_{\rm H}\). Native samples have shell-dependent precisions. The
 source proves each individual term's error bound before summing; a
 common denominator exponent does not imply that every source sample was
@@ -861,7 +861,7 @@ One arbitrary lookup can defeat the denominator hierarchy. Encode an
 receiver permitted arbitrary equality testing against its \(m\)-bit
 integer has the identity matrix of rank \(2^m\) after one message, with
 \(O(m)\) bit work. For an integral polynomial receiver at loss zero and
-\(q=2\), (V8-S5) instead gives exact maximum residue rank two from one such
+\(q=2\), (S.5) instead gives exact maximum residue rank two from one such
 message. The first procedure inspects higher digits through a joint
 predicate. The finite-field trace construction above uses all
 \emph{residue} coordinates of a large field; it is an allowed polynomial
@@ -873,20 +873,20 @@ ordinary integer representative \(x=0,\ldots,2^m-1\). In this
 consecutive grid, the columns \(\prod_{i<j}(x-i)\) for \(0\le j<2^m\)
 generate the evaluation lattice because the degree-\(2^m\) product
 vanishes on it. Dividing each column by the \(2\)-part of \(j!\) gives
-an integral triangular matrix with unit diagonal. Thus (V8-S4) has
+an integral triangular matrix with unit diagonal. Thus (S.4) has
 exponents \(v_2(j!)\). To produce all columns of the identity modulo two
 requires every exponent \(\le L\), and this condition also suffices
 since the evaluation module then surjects onto the full residue space.
 The largest exponent is \(v_2((2^m-1)!)=2^m-1-m\) by the floor sum. More
 generally a single block of positive width \(h\) and hard rank \(2^d\)
-needs \(L+1\ge 2^{d/h}/q\) by (V8-S5). In a dense implementation that
+needs \(L+1\ge 2^{d/h}/q\) by (S.5). In a dense implementation that
 actually writes an entire numerator at precision \(L+1\) in the source
 coordinate representation, that write comprises \(e(L+1)\) bits. A
 factored algorithm, a sparse integer, or a different execution of a
 polynomial identity requires an independent cost analysis. The formal
 size of \(L\) alone supplies no per-run work lower bound.
 
-The actual-image test (V8-S4) can detect a loss even for a \emph{single
+The actual-image test (S.4) can detect a loss even for a \emph{single
 column}, whose matrix rank is only one. The exact minimum loss to
 extract the bit of weight \(2^j\) of a nonnegative integer \(x\), using
 this integer as the sole scalar message, is \(2^j-1\). On the grid
@@ -902,7 +902,7 @@ polynomial has precisely the permitted denominator. The proof depends on
 the specified scalar encoding; the trace packing gives a different,
 zero-loss encoding.
 
-The arithmetic factors in (V8-S2) are classical. Bhargava introduced
+The arithmetic factors in (S.2) are classical. Bhargava introduced
 \(P\)-orderings and generalized factorials for polynomial functions on
 subsets of Dedekind rings. Li and Sha prove a multivariate canonical
 representation in Theorem 3.2 and counting formulas over residue rings
@@ -951,7 +951,7 @@ scalar is
 
 \[
                   F(x,y)=\pi^{-L}[z^{k-1}]C_y(U(x)).
-                                                                    \tag{V8-J1}
+                                                                    \tag{J.1}
 \]
 
 The same result holds for any fixed scalar linear functional over
@@ -974,7 +974,7 @@ Put \(P=L+p\) and \(D=P+k-2\). For \(\alpha\in\mathbb N^h\),
                          \sum_{i,r} r b_{ir}=j}}
  \left(\sum_i b_{i0}
       +\sum_i v_\pi\!\binom{\alpha_i}{b_{i0},\ldots,b_{i,k-1}}\right).
-                                                                    \tag{V8-J2}
+                                                                    \tag{J.2}
 \]
 
 A minimum over the empty set is infinite. Integer multinomials are
@@ -984,14 +984,14 @@ applies in either characteristic. Set
 \[
               J_{q,\mathcal O}(h,k,L,p)
                 =q^h\#\{(\alpha,j):0\le j<k,\ \mu(\alpha,j)<P\}.
-                                                                    \tag{V8-J3}
+                                                                    \tag{J.3}
 \]
 
 The set is finite because \(\mu(\alpha,j)\ge(|\alpha|-j)_+\), hence any
 active \(\alpha\) has \(|\alpha|\le D\).
 
 \textbf{Theorem 2.} There is a \(K\)-valued representative congruent to
-(V8-J1) modulo \(\pi^p\) with ordinary matrix rank at most
+(J.1) modulo \(\pi^p\) with ordinary matrix rank at most
 \(J_{q,\mathcal O}\). For integral \(F\), the matrix over \(R_p\) has
 separation rank at most \(J_{q,\mathcal O}\). If \(q>D\), the bound is
 exact over all finite choices of sender inputs and receiver polynomials,
@@ -1015,11 +1015,11 @@ monomial \(\eta^\alpha\) and each jet index \(j\), put
 \(f_{\alpha j}=[z^j]\eta^\alpha\). In the \(X_{ir}\) its coefficient on
 monomial \(\prod X_{ir}^{b_{ir}}\) is exactly
 \(\pi^{\sum_i b_{i0}}\prod_i{\alpha_i\choose b_{i0},\ldots,b_{i,k-1}}\)
-for the constraints in (V8-J2). Distinct arrays yield distinct monomials.
+for the constraints in (J.2). Distinct arrays yield distinct monomials.
 Hence every coefficient of \(f_{\alpha j}\) is divisible by
 \(\pi^{\mu(\alpha,j)}\). After division by \(\pi^L\), terms with
 \(\mu\ge P\) contribute zero modulo \(\pi^p\). The surviving features on
-each fiber are indexed by (V8-J3). Each depends only on the sender; its
+each fiber are indexed by (J.3). Each depends only on the sender; its
 multiplier only on the receiver and the fixed fiber. Extend each feature
 by zero off that fiber. The sum over all fibers has the stated
 field-rank bound and the required congruence. For integral \(F\) use a
@@ -1058,13 +1058,13 @@ fiber, use
  [z^{k-1}]\,
  z^{k-1-j}E_{\boldsymbol a}(U)
               \prod_i(U_i-a_i)^{\alpha_i}.
-                                                                    \tag{V8-J4}
+                                                                    \tag{J.4}
 \]
 
-This is a decoder of the form (V8-J1), with an integral numerator after
-multiplication by \(\pi^L\). On the chosen fiber (V8-J4) agrees modulo
+This is a decoder of the form (J.1), with an integral numerator after
+multiplication by \(\pi^L\). On the chosen fiber (J.4) agrees modulo
 \(\pi^p\) with \(\pi^{(\mu(\alpha,j)-L)_+}g_{\alpha j}\); on every other
-fiber it is zero modulo \(\pi^p\). In particular (V8-J4) is everywhere
+fiber it is zero modulo \(\pi^p\). In particular (J.4) is everywhere
 integral. Assemble the square submatrices on the chosen rows of all
 fibers against these receiver columns. Over \(R_p\) the resulting matrix
 is a block-diagonal invertible multiplier times the diagonal with
@@ -1075,19 +1075,19 @@ over a chain ring. Reducing a factorization of any integral lift gives
 the matching lower bound on its \(K\)-rank. \(\square\)
 
 Unlike an arbitrary nonlinear function of a finite-ring element, the
-decoder in (V8-J1) can only produce the indicated coordinate polynomials
+decoder in (J.1) can only produce the indicated coordinate polynomials
 before division. A coarser bound that avoids computing multinomial
 valuations is
 
 \[
  q^h\!\left[1+\sum_{d=1}^{P+k-2}{h+d-1\choose d}
-                  \big(k-\max(0,d-P+1)\big)\right]\quad(h\ge1).       \tag{V8-J5}
+                  \big(k-\max(0,d-P+1)\big)\right]\quad(h\ge1).       \tag{J.5}
 \]
 
 Indeed there are \({h+d-1\choose d}\) choices of \(\alpha\) of degree
 \(d\) and \(j\ge\max(0,d-P+1)\) is necessary for survival. For
-\(\alpha=0\) only \(j=0\) occurs. At \(k=1\), (V8-J2) reads
-\(\mu(\alpha,0)=|\alpha|\); (V8-J3) becomes \(q^h{h+P-1\choose h}\),
+\(\alpha=0\) only \(j=0\) occurs. At \(k=1\), (J.2) reads
+\(\mu(\alpha,0)=|\alpha|\); (J.3) becomes \(q^h{h+P-1\choose h}\),
 exactly the scalar formula when \(P-1<q\). For a purely scalar interface
 with larger \(P\), the factorial theorem supplies the full answer.
 
@@ -1096,12 +1096,12 @@ precision}\label{v8-an-explicit-expression-at-residue-precision}
 
 Take \(L=0,p=1\). For \(k\le q\), denote
 \(g(\alpha)=p_0^{\min_{i:\alpha_i>0}v_{p_0}(\alpha_i)}\) for nonzero
-\(\alpha\). The exact maximal residue rank in (V8-J3) is
+\(\alpha\). The exact maximal residue rank in (J.3) is
 
 \[
  q^h\left[1+\sum_{\substack{0<|\alpha|<k}}
        \left(1+\left\lfloor\frac{k-1-|\alpha|}{g(\alpha)}\right\rfloor\right)
-                                                         \right].    \tag{V8-J6}
+                                                         \right].    \tag{J.6}
 \]
 
 After reduction, \(\eta_i=\sum_{r\ge1} X_{ir}z^r\). For \(\alpha\ne0\),
@@ -1114,7 +1114,7 @@ is prime to \(p_0\). In \(\eta^{\alpha/g(\alpha)}\), select a single
 \(X_{i,1+t}z^{1+t}\) and the lowest term in every remaining factor. This
 gives a distinct monomial with coefficient \(\alpha_i/g(\alpha)\ne0\) in
 the residue field; \(1+t<k\) follows from \(j<k\). Its Frobenius power
-realizes degree \(j\). This proves (V8-J6).
+realizes degree \(j\). This proves (J.6).
 
 For example, one jet over \(\mathbb F_4[z]/z^4\) gives rank exactly
 \(4(1+3+1+1)=24\) for a top readout, while an unrestricted decoder of
@@ -1175,7 +1175,7 @@ the required scalar output is congruent modulo \(\pi^p\mathcal O\) to
 
 \[
                  \pi^{-L}[z^{k-1}] C_y(U_1(x),\ldots,U_h(x)).
-                 \tag{V8-A1}
+                 \tag{A.1}
 \]
 
 Write \(P=L+p\), \(D=P+k-2\) and \(b=hk\). Fix representatives of the
@@ -1213,7 +1213,7 @@ feature in the \textbf{monic} Newton basis, \[
  f_{\alpha j}=\sum_{\nu\in I} C_{\nu,(\alpha,j)} B_\nu.
 \] The matrix for the theorem is \[
                  M_{\nu,(\alpha,j)}=\pi^{t_\nu} C_{\nu,(\alpha,j)}.
-                 \tag{V8-A2}
+                 \tag{A.2}
 \]
 
 Let \(d_1,\ldots,d_s\) be its finite DVR Smith exponents, with
@@ -1221,11 +1221,11 @@ multiplicity. Exponents at least \(P\) may be discarded. For
 \(R_p=\mathcal O/\pi^p\), separation rank means the least \(r\) such
 that the output matrix factors through \(R_p^r\).
 
-\textbf{Theorem.} For any finite sender and receiver input sets, (V8-A1)
+\textbf{Theorem.} For any finite sender and receiver input sets, (A.1)
 has a congruent \(K\)-valued matrix of ordinary rank at most
 
 \[
-                        q^h\,\#\{i:d_i<P\}.                       \tag{V8-A3}
+                        q^h\,\#\{i:d_i<P\}.                       \tag{A.3}
 \]
 
 The same number is the exact largest separation rank of an integral
@@ -1237,10 +1237,10 @@ isomorphic to
 \[
  \bigoplus_{\boldsymbol a\in\kappa^h}
  \ \bigoplus_{i:\,d_i<P}\mathcal O/\pi^{\,p-(d_i-L)_+}\mathcal O .
-                                                                    \tag{V8-A4}
+                                                                    \tag{A.4}
 \]
 
-For a prescribed proper sender image, the rank bound in (V8-A3) still
+For a prescribed proper sender image, the rank bound in (A.3) still
 holds. Its actual attainable module can depend on additional
 coincidences there.
 
@@ -1280,7 +1280,7 @@ coefficient vector in this normalized basis is divisible by \(\pi^m\).
 This holds over the whole fiber.
 
 The grid evaluation matrix of the active Taylor features equals \(VM\).
-Thus (V8-A2) gives their \textbf{evaluation} Smith exponents. This step
+Thus (A.2) gives their \textbf{evaluation} Smith exponents. This step
 also proves invariance of all exponents below \(P\) under changes of the
 digit representatives, since they describe the actual fiber evaluation
 module at precision \(P\).
@@ -1310,7 +1310,7 @@ numerators divisible by \(\pi^L\), after division and reduction modulo
 \(d_i\ge P\) disappears. Altering any raw numerator by \(\pi^P\) does
 not affect its divisibility by \(\pi^L\) or its divided value modulo
 \(\pi^p\). The grid divisibility equivalence and fiber selection
-therefore prove (V8-A4), including the case where integrality requires
+therefore prove (A.4), including the case where integrality requires
 cancellation between active Taylor features. This use of saturation is
 important when the normalized Taylor monomials are dependent as residue
 functions.
@@ -1320,14 +1320,14 @@ take each fiber's DVR Smith expression and discard its terms with
 \(d_i\ge P\) before division. Their evaluations, divided by \(\pi^L\),
 belong to \(\pi^p\mathcal O\) at every point. Extend each retained
 function by zero off its fiber. The resulting \(K\)-matrix has at most
-the number of separated terms in (V8-A3). Pointwise integrality of the
+the number of separated terms in (A.3). Pointwise integrality of the
 target makes the reconstructed sum integral on the given rows, even if
 individual terms have denominators. An integral matrix of \(K\)-rank
 \(r\) has a factorization through \(\mathcal O^r\) by DVR Smith form, so
 reduction gives width at most \(r\).
 
 For attainment choose all the grid rows on all residues and columns
-realizing generators of (V8-A4). Each displayed nonzero summand needs one
+realizing generators of (A.4). Each displayed nonzero summand needs one
 generator, as seen by quotienting the module by its own
 \(\pi\)-multiple. Over \(R_p\), every submodule of a module generated by
 \(r\) elements needs at most \(r\) elements. Indeed, pull the submodule
@@ -1368,7 +1368,7 @@ is the set of the exact constant coefficients of the attained \(U_i\),
 the monic polynomial \(\prod_{c\in S_i}(T_i-c)^k\) vanishes identically
 at coordinate \(i\) on \(Z\). Reduction in each variable therefore gives
 finitely many columns. Their DVR exponents \(s_i\) replace the
-collection of all per-fiber \(d_i\) in (V8-A3)--(V8-A4), omitting any free
+collection of all per-fiber \(d_i\) in (A.3)--(A.4), omitting any free
 ambient direction with zero raw image. This follows by intersecting the
 finite evaluation image after division with \(\mathcal O^Z\) and
 reducing. Unlike scalar evaluations at distinct points, these projected
@@ -1739,7 +1739,7 @@ corresponding bound with all requests is \(46+2/N\). Thus at the printed
 large sizes, while \(r_M\to\infty\). At each used coordinate, take a
 symbol of mass in \([1/4,3/4]\) if one exists, or accumulate smaller
 symbols until reaching \(1/4\). This supplies a quarter-balanced union.
-On cubic expander graphs the v7 simultaneous-cut proof, under its stated
+On cubic expander graphs the earlier simultaneous-cut proof, under its stated
 size and menu conditions, therefore applies directly to these
 \textbf{actual signed binary factors} and to the count in (F3). Its
 geometric matching is chosen using only \(G\) and the graph-only source
@@ -2082,15 +2082,15 @@ incidences and \(M_D=24N\) physical D wires. The D size parameter is
 disjoint triangles and the exterior edges form a perfect matching. Write
 \(U_M\) for the product of the internal edge ORs and \(U_D\) for the
 product of the exterior edge ORs, so the full count is \(C_G=U_MU_D\).
-The v7 graph-only coordinate ties put each triangle's three pins into
+The graph-only coordinate ties put each triangle's three pins into
 one MAIN group and each exterior pair's two pins into one D group. These
 placements satisfy the source certificates. The output of a prescribed
 independent-label tie-breaking algorithm can differ. The statements
 below distinguish actual register values, the cost of their printed
 evaluators, and restricted ways to compute those values.
-\PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{v7 construction
+\PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{Common-matching construction
 and placement quantifiers} ·
-\PaperSixEvidence{evidence/research_v7/source/cost_contracts.md}{v7 source contracts}
+\PaperSixEvidence{evidence/research_v7/source/cost_contracts.md}{Source contracts for the tied layout}
 
 \subsection{Actual arithmetic inputs and
 registers}\label{v8-actual-arithmetic-inputs-and-registers}
@@ -2210,7 +2210,7 @@ leaves under the source collision certificates. In MAIN,
 \] for every group at the published polylogarithmic \(Q,r_M\). Thus even
 one feasible individual \(\Sigma_g\) requires \(2^{(1-o(1))4N/r_M}\)
 visits if evaluated by the printed local scan. This uses the joint
-potential attained by the source or the v7 tied construction; a promise
+potential attained by the source or the earlier tied construction; a promise
 of an upper group-size bound alone would not give this conclusion.
 \href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex\#L2463}{MAIN
 joint potential, 2463--2510}
@@ -2288,14 +2288,12 @@ The assembled integral lift has this full fraction-field rank because
 its determinant is nonzero after reduction modulo two. Every D group now
 sees only row signs or only column signs, so every D product has rank at
 most one. The Hadamard product rank inequality and (N3) give (N4), with
-\(c=\gamma/68\). No claim that either factor itself equals the v7
-internal or exterior edge product is needed.
+\(c=\gamma/68\). No claim that either factor itself equals the corresponding internal or exterior edge product is needed.
 \PaperSixEvidence{evidence/research_v7/source/cost_contracts.md}{Common input, density
 and output lift} · \PaperSixEvidence{evidence/research_v7/theory/hybrid_budget.md}{The
-v7 residue transfer}
+rank-budget residue transfer}
 
-For a fixed finite list using \textbf{different} D coordinates, the v7
-common matching instead gives a matched target of rank \(2^m\) and every
+For a fixed finite list using \textbf{different} D coordinates, the common-matching construction instead gives a matched target of rank \(2^m\) and every
 full D product has rank at most \(2^{m-d_D}\), with
 \(d_D=\Omega(N/\sqrt{u})\). The same calculation replaces \(cN\) by
 \(d_D\) in (N4). At the source \(u=\Theta(\log N)\).
@@ -2322,7 +2320,7 @@ in place of individually charging all cross terms. For a gate whose
 input fiber is summed by other means, \(b_{hg}\le WT\) must be proved
 anew. (N4) remains a statement about the number of formal private points
 and does not imply that every arithmetic evaluation lists them.
-\PaperSixEvidence{evidence/research_v7/source/cost_contracts.md}{v7 execution contract}
+\PaperSixEvidence{evidence/research_v7/source/cost_contracts.md}{Tied-layout execution contract}
 
 \textbf{Canonical lifts of completed D slots.} For a native slot at
 \(t\), let \(\widehat Z\) be the canonical lift of its completed product
@@ -2410,7 +2408,7 @@ Kronecker power of \(k_g\) OR matrices. All other groups give a fixed
 jet multiplier that can be absorbed in the readout. Each private point
 has rank at most \(\kappa\) by (N1), as in (N3). The same estimate
 applies to any graph-only weighted list of native private points
-computing the register. At the designated v7 MAIN coordinate, all
+computing the register. At the designated triangle-tied MAIN coordinate, all
 triangles are tied and some \(k_g\ge N/(3r_M)\).
 
 At any other MAIN coordinate a single complete register with this
@@ -2463,7 +2461,7 @@ same group. Otherwise freeze all signs except the endpoints of a split
 pair to one. The product of the individual integral group residues in
 \(\mathbb F_{2^e}\) gives a matrix of rank at most one across these two
 endpoints, whereas their OR has rank two. This separability condition is
-met at the designated v7 tied D coordinate. At any coordinate at which
+met at the designated exterior-pair-tied D coordinate. At any coordinate at which
 such a product computes \(U_D\) modulo two, let \(k_g\) be the number of
 its group \(g\)'s whole exterior pairs. Freeze the other groups to ones.
 All \(3^{k_g}\) satisfying local words must occur in the list for \(g\).
@@ -2699,7 +2697,7 @@ side and the existing public OR table on the other. A constant parameter
 size that meets the tensor theorem's fixed constraints, or its finite
 direct-summation case, suffices. MAIN's constant-size direct Boolean sum
 gives the same value for the two unary factors and one fixed OR. Realize
-every edge this way and use the v7 group allocation. There are \(3N/2\)
+every edge this way and use the graph-only group allocation. There are \(3N/2\)
 calls of bounded bit cost apart from reading their original unary
 descriptors. Such calls compose the existing local predicates on new
 subinstances; none is automatically a descendant produced by the
@@ -2711,8 +2709,7 @@ direct polynomial interface, 1675--1704}
 
 The remaining native-register question is precise. On an immutable,
 certified full-input layout, do there exist nondegenerate MAIN fibers
-and D slots or charged combinations of them that equal the two v7
-factors (or yield the target through their cross product), and can their
+and D slots or charged combinations of them that equal the two common-matching factors (or yield the target through their cross product), and can their
 \emph{values} be computed in polynomial time by exploiting internal
 factorization or source-compatible arithmetic at the necessary
 precision? The printed acquisitions, graph-fixed sparse private
@@ -3251,16 +3248,13 @@ This is not one guard-free Lean theorem. The $N(10M+1)$ bound counts
 request occurrences, not the cost of executing each request. It is
 multiplied by 64 if all group receipts are acquired separately.
 The jointly compiled first-coefficient readout is another interface;
-the five-copy v8 witness and the guarded J2/J6 orientation remain separate.
-The source statement names and hypothesis scopes are retained. The v8
-scalar, large-residue jet and all-residue Newton equation tags carry an
-explicit V8 prefix; the v9 contradiction assumption and layer identity
-are labelled Q1 and J6-layer rather than the theorem names J1 and J2.
+the five-copy witness and the guarded J2/J6 orientation remain separate.
+The scalar, large-residue jet and all-residue Newton equations use dotted tags to distinguish them from the theorem identifiers. The contradiction assumption and layer identity are labelled Q1 and J6-layer rather than J1 and J2.
 
 \section{Overview and principal
 findings}\label{v9-overview-and-principal-findings}
 
-The principal result of this revision is an executable native escape on
+The principal result here is an executable native escape on
 the common pinned CNF family used in the preceding rank-budget work. It
 closes an acquisition gap in the earlier multiplication example. We
 construct a legal, deterministic Appendix D layout, independent of every
@@ -3293,7 +3287,7 @@ Appendix D deforms a bipartite Boolean tensor network using packetwise
 Cauchy matrices, evaluates in a finite-precision unramified extension
 ring, expands cross-group dependence into source moments and targeted
 mode coefficients, and multiplies child contractions. The main
-references in this revision are the archived files
+references here are the archived files
 \nolinkurl{main_full_version.tex},
 \nolinkurl{quantitative-reduction.tex} and
 \nolinkurl{quantitative-contraction.tex}. The public evidence catalogue
@@ -3487,9 +3481,8 @@ newly covered native interface.
 \subsection{Relationship to the preceding
 theory}\label{v9-relationship-to-the-preceding-theory}
 
-The v7/v8 results retain their stated matrix, observable-module,
-finite-precision, and representation hypotheses. This revision does not
-replace those theorems by a runtime conclusion. Instead it tests the
+The rank-budget and finite-precision results retain their stated matrix, observable-module,
+finite-precision, and representation hypotheses. The native acquisition analysis does not replace those theorems by a runtime conclusion. Instead it tests the
 information they expose against actual native value acquisition. The
 diagonal-support theorem gives an unconditional query obstruction
 without restricting the decoder to linear or positive computation. The
@@ -3502,7 +3495,7 @@ We preserve the distinction between exact counting and SAT decision. On
 the pinned family the count is zero or one, so a query theorem for that
 interface also distinguishes satisfiability there. The counting-hard
 register reductions do not turn into a SAT decision lower bound. Nothing
-in this revision proves \(\mathrm P\ne\mathrm{NP}\), invalidates the
+here proves \(\mathrm P\ne\mathrm{NP}\), invalidates the
 source's upper bound, or excludes arbitrary optimized signed hybrid
 computation.
 
@@ -3516,7 +3509,7 @@ layout is fixed before the tensor entries or pin signs vary. A layout
 supplied as part of a uniform evaluation problem is explicitly
 additional input.
 
-The v9 outcome includes an executable escape on the earlier common
+The native acquisition analysis gives an executable escape on the earlier common
 pinned family. The native-moment construction, proved separately, should
 therefore take precedence over an attempt to declare a universal hybrid
 lower bound. The guarded and diagonal obstructions remain valid on their
@@ -3549,7 +3542,7 @@ through a two-port equality. Its \(M=24N\) physical wires join old
 clause/clone vertices to subdivision equalities. Either side may be
 chosen as rows in the bipartite contraction theorem. This choice affects
 native values and is recorded in each result. These graphs were useful
-for simultaneous rank lower bounds in v7. The count on the full pin cube
+for the earlier simultaneous-rank lower bounds. The count on the full pin cube
 also has an elementary linear scan once the raw signs are available.
 None of our claims treats this family as an unrestricted hard SAT
 family. \PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{Original
@@ -3758,7 +3751,7 @@ distinctions between one completed mode, a child, and the sum of all
 modes. \hyperref[v9-section-acquisition-cost]{Acquisition proofs} ·
 \PaperSixEvidence{evidence/research_v9/formal/PhysicalAcquisition.lean}{Finite network Lean identity}
 
-This gives the operational conclusion of v9. A representation lower
+This gives the operational conclusion for the native acquisition model. A representation lower
 bound, an observation obstruction, and a difficult uniformly prescribed
 value are separate mathematical statements. The new native
 reconstruction shows that some previously plausible information barriers
@@ -3782,7 +3775,7 @@ polynomial postprocessing. Their required first-coefficient linear
 combinations can be evaluated jointly in polynomial time from the input.
 Separately materializing each completed slot at every nonzero probe is a
 different task. All original CNF tensors and all original ports stay in
-the input. Once the signs are recovered, either v7 factor, or their
+the input. Once the signs are recovered, either common-matching factor, or their
 product, follows by its edge list. Both results use the ordinary sparse
 clause conversion, with subdivision equalities as rows and old variable
 and clause vertices as columns.
@@ -3790,7 +3783,7 @@ and clause vertices as columns.
 sparse clause conversion} ·
 \href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex\#L487}{Genuine
 group and root register definitions} ·
-\PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{v7 family}
+\PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{Pinned common-matching family}
 
 \subsection{One graph-only certified
 layout}\label{v9-one-graph-only-certified-layout}
@@ -3800,7 +3793,7 @@ wires, \(a=2u\), \(L=2^a\) and \(\mathcal D=r^{2a}=L^{12}\). Each unary
 pin has just one physical wire, to a subdivision whose other wire ends
 at the trivalent equality column for that pin's private clone. Draw the
 symbol \(A_v\) of the old pin column uniformly, using one common symbol
-on the two pins of each exterior matching edge as prescribed in v7.
+on the two pins of each exterior matching edge as prescribed by the exterior-pair ties.
 Conditional on \(A_v\), give the pin subdivision row a symbol \(S_v\)
 uniform on the \(r-1\) other symbols. Give the private clone column
 symbol \(B_v\) with probability \(2/r\) of \(B_v=S_v\) and otherwise
@@ -4125,7 +4118,7 @@ information}\label{v9-section-precision-frontier}
 
 One additional bit above the old vanishing threshold can expose linearly
 many independent original clause signs on a fixed certified binary
-tensor network. On the v8 cubic counting family, choose new subdivision
+tensor network. On the cubic counting family of Part I, choose new subdivision
 equalities as columns. Given \textbf{any} certified vertex labels, one
 can deterministically pack the physical wires so that \textbf{every}
 completed mode at \textbf{every} retained node and probe is zero through
@@ -4280,7 +4273,7 @@ than \(p\) matter. At the root \(R_{t,b}\le6M/D_i\). Counting all
 exponents in (P4) is valid even if the supplied menu uses a subset or
 some modes vanish. For arbitrary public precisions, add (P4) over the
 actual retained nodes. This sum has \(D_i\) terms at valuation \(i\). At
-\(p\le\delta_i\) this reproduces the v8 zero-mode bound. At
+\(p\le\delta_i\) this reproduces the zero-mode bound in Part I. At
 \(p=\delta_i+1\) the extra slots cost at most \(R_{t,0}\) bits per node.
 All surviving positive exponents are single occurrences of \(b=0\). At
 this first digit, a particular slot is \(\bar\zeta\) times a single base
@@ -4371,7 +4364,7 @@ construction}\label{v9-the-outer-grid-for-every-instantiation-of-the-printed-pad
 Here a physical layout uses the printed common load: the maximum real
 ordered-cell load rounded up to a multiple of \(L\), as specified at
 source lines 149--167. Arbitrarily adding more empty packets is not
-included. For the v8 shortened physical CNF, \(M=30N+4\), \(s=25N/2+3\)
+included. For the shortened physical CNF of Part I, \(M=30N+4\), \(s=25N/2+3\)
 and \(P_0=5N+3\). If the subdivisions are columns, there are \(E=M/2\)
 independent binary column equalities. If the original vertices are
 columns, there are \(E=5N+2\) qualifying variable tensors (one trivalent
@@ -4392,7 +4385,7 @@ common padded load \(H_{\rm pad}\), with \(P=H_{\rm pad}D_{\rm arr}/L\).
 For fixed \(0<c<1/6\), every node with \(|t|\ge(5/6+c)L\) therefore has
 \(K(t)\ge(c-o(1))M\) in either orientation. If the subdivisions are
 columns, \(|t|\ge(1/2+c)L\) suffices. The decoder may receive the full
-root menu there through these linear precisions and the v8 precisions
+root menu there through these linear precisions and the earlier stated precisions
 elsewhere. Its total menu information is still \(o(N)\) on every
 certified physical layout. The exponentially diverse counts then force
 \(\Omega(N)\) additional bits for exact reconstruction.
@@ -4406,8 +4399,7 @@ family and counts}
 \subsubsection{All nodes on a permitted physical
 packing}\label{v9-all-nodes-on-a-permitted-physical-packing}
 
-\textbf{Guarded packing theorem.} Fix any of the v8 cubic counting
-graphs, take subdivisions as columns, and give the vertices \textbf{any}
+\textbf{Guarded packing theorem.} Fix any of the cubic counting graphs of Part I, take subdivisions as columns, and give the vertices \textbf{any}
 graph-only labels satisfying the printed collision certificate. There
 exists a deterministic polynomial-time packet ordering preserving those
 labels, the common padded load, and every packing condition, such that
@@ -4422,7 +4414,7 @@ labels, the common padded load, and every packing condition, such that
 The left side uses the absence of a real shifted port, independently of
 whether the node is retained. The proof works with arbitrary original
 row tables and binary subdivision columns. It preserves graph-only tie
-constraints on the labels, including the v7 exterior-pair ties.
+constraints on the labels, including the exterior-pair ties.
 
 \textbf{Endpoint capacities.} Write \(b_0=H_{\rm pad}/L\), an integer.
 For an unordered packet type with \(a'\) unequal coordinate pairs, the
@@ -4485,8 +4477,7 @@ the actual vanishing range.
 
 On the guarded cubic graph the entire public menu therefore has exactly
 one state whenever every requested precision is at most the guaranteed
-integer in (P9), of order \(s^{1-2\varepsilon}\). In the v8 caterpillar
-completion the exact count takes at least \(2^{(N-10)/12}\) distinct
+integer in (P9), of order \(s^{1-2\varepsilon}\). In the caterpillar completion of Part I the exact count takes at least \(2^{(N-10)/12}\) distinct
 values on the same fixed topology. Any successful joint decoder needs at
 least \((N-10)/12\) additional bits in the sense of a conditional
 side-information alphabet. Adaptive reads of this menu give the same
@@ -4627,7 +4618,7 @@ entire-coordinate menu has \(o(M)\) bits while the first new digit here
 has \(\Omega(M)\). The original undeformed contraction of this witness
 is one for every sign word, since the two pin intervals are disjoint. It
 proves a menu-information transition, with no exact-count decoding claim
-on the v8 cubic family and no acquisition-time lower bound. The question
+on the cubic family of Part I and no acquisition-time lower bound. The question
 whether \emph{every} certified cubic-CNF layout has small information at
 this first extra digit is open here.
 
@@ -4694,7 +4685,7 @@ At a 16-position block and \(i=1\), its entire eight-bit input cube
 gives 256 different menus from one quadratic-extension probe. It also
 extracts coefficients of literal complete slots with equality columns
 and one or two target occurrences, verifies (P5), and applies the
-conditional-expectation seating algorithm to a finite v8 shortened cubic
+conditional-expectation seating algorithm to a finite shortened cubic
 CNF. The examples use deliberately small grid and group parameters to
 test the identities. The asymptotic source parameter and collision
 assertions follow from the preceding proofs.
@@ -4707,16 +4698,15 @@ quantifiers}
 evaluators}\label{v9-section-joint-algorithms}
 
 We use the four-clone pinned triangle-replacement cubic expander of
-order \(N\) from v7. A unary pin chooses the common value of its four
+order \(N\) from the common-matching construction. A unary pin chooses the common value of its four
 private clones, so the count is \(C_G=U_MU_D\), where \(U_M\) multiplies
 the three positive ORs in every triangle and \(U_D\) multiplies the ORs
 on the exterior perfect matching. Our decoders only receive the
 input-dependent registers specified in each theorem. For a requested
 register its evaluator may compute the true value by any algorithm. We
 also treat a uniform evaluation problem on general fixed-density clause
-networks. \PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{v7
-common family and tied layouts} ·
-\PaperSixEvidence{evidence/research_v8/native/native_escape.md}{v8 native register
+networks. \PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{Common family and tied layouts} ·
+\PaperSixEvidence{evidence/research_v8/native/native_escape.md}{Native register
 definitions}
 
 \subsection{J1. Diagonal pins in every native MAIN
@@ -4761,7 +4751,7 @@ interval, lines 2796--2807}
 advance. Remove its vertices and their exterior mates, and choose a
 graph-only maximal independent set \(H\) of the remaining graph. Greedy
 choice gives \(|H|\ge (N-6)/4\); \(H\) contains at most one vertex in
-each triangle. Under the v7 triangle-tied MAIN distribution, the
+each triangle. Under the triangle-tied MAIN distribution, the
 pin-factor words on \(H\) are independent and uniform: even the shared
 primitive symbol in the designated coordinate is used by at most one
 such factor. Their distinct private variable words remain independent
@@ -4775,7 +4765,7 @@ dependent.
 
 For \(n=4N,M=12N,b=3,w=2\), let \(\Phi\) be the sum of squared
 deviations of ordered incidence loads and \(\Xi\) the sum of squared
-group-size deviations. In the v7 collision expansion an incidence has at
+group-size deviations. In the earlier collision expansion an incidence has at
 most four ordered partners including itself that share an endpoint. The
 pin ties introduce at most \(2N\) other dependent pairs. Thus
 \(\mathbb E\Phi\le4M+2N\) and \(\mathbb E\Xi\le Qn\). The nonnegative
@@ -4795,8 +4785,7 @@ primitive symbols, and the rational denominators have polynomial bit
 length. The fixed score is less than two. This gives the original joint
 source certificate and \(X_{tg}>\mu_0/2\) simultaneously. No particular
 copy-placement tie-break is needed once the certified words have been
-found. \PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{v7
-expectation and source certificate} ·
+found. \PaperSixEvidence{evidence/research_v7/reviews/hybrid_independent.md}{Conditional expectation and source certificate} ·
 \href{https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex\#L2747}{Printed
 exponents, lines 2747--2787}
 
@@ -4850,7 +4839,7 @@ the covered set the two outputs remain equiprobable, giving success at
 most \(1/2+T/2^{k_0+1}\). Worst-case error at most \(1/3\) thus requires
 \(T\ge 2^{k_0}/3\); for complete-only queries use \(k\).
 
-For the same physical CNF and v7 exterior-pair-tied D labels, take old
+For the same physical CNF and the exterior-pair-tied D labels, take old
 vertices as rows and subdivision equalities as columns. The
 guarded-order theorem in the companion precision analysis supplies a
 graph-only slot order for which every completed D root slot at every
@@ -4863,9 +4852,8 @@ same query bounds therefore hold for a single genuine mixed interface
 and the actual count. The published D precisions \(p_t\) are larger. Raw
 pin entries, per-input cache state, groups from D that have not been
 proved constant, and other layouts require separate analysis. In
-particular polynomially many genuine MAIN probes cannot produce the v7
-MAIN operand on these layouts. On this two-witness promise a raw read of
-either designated triangle pin reveals the target. On the full v7 cube a
+particular polynomially many genuine MAIN probes cannot produce the triangle-tied MAIN operand on these layouts. On this two-witness promise a raw read of
+either designated triangle pin reveals the target. On the full pin cube of the common-matching construction a
 raw edge scan computes the count in polynomial time. The obstruction
 concerns the native query interface. On another certified layout the
 high-precision D channel does recover the entire input, as J7--J8 prove.
@@ -4897,14 +4885,14 @@ sign-independent product. The singleton product rule gives \[
 \(L_0(w)=1-w\) it is \(-d/(1-\theta)\). Full column rank of the
 displayed graph-only matrix, stacking any admissible nodes and
 directions, recovers every sign by rational Gaussian elimination. Both
-v7 factors then follow by their edge definitions. At most \(O(nQ)\)
+common-matching factors then follow by their edge definitions. At most \(O(nQ)\)
 actual native completed addresses are used. Their \emph{values} have a
 polynomial bit algorithm: the all-one measurement certifies the only
 private point, so evaluate the source products there. Common row
 denominators, the bounded total degree and the source coefficient bounds
 give polynomial intermediate bit lengths. Fraction-free elimination
 costs polynomial bit work by the determinant size bound. We have no
-claim of existence of a suitable asymptotic v7 layout; a single diagonal
+claim of existence of a suitable asymptotic tied layout; a single diagonal
 pin defeats this admissibility test at every node.
 \PaperSixEvidence{evidence/research_v8/native/native_escape.md}{Singleton proof and
 coefficient sizes} ·
@@ -4969,9 +4957,7 @@ the source bounds: \(\Delta=O(s^{9/10})\),
 \(M/L\ge H/L\gg s^{9/10}\). No individual high-degree marginal is
 assumed cheap.
 
-\subsubsection{A polynomial-time, nonconstant genuine register on the v7
-full
-input}\label{v9-a-polynomial-time-nonconstant-genuine-register-on-the-v7-full-input}
+\subsubsection{A polynomial-time, nonconstant genuine register on the full pinned input}\label{v9-a-polynomial-time-nonconstant-genuine-register-on-the-v7-full-input}
 
 On the same four-clone family there is a legal graph-only packet order
 that gives polynomial-time exact evaluation of the complete zero-probe
@@ -5036,7 +5022,7 @@ nonempty graph-known set \(S_t\) by comparison with \(A_t(1-c_t)^j\),
 \(0\le j\le|S_t|\). It determines a designated sign on the restriction
 where the other \(S_t\) signs are fixed. This is a nonconstant exact
 native register with polynomial acquisition and decoding. This
-particular statistic does not give the v7 exterior OR product. A
+particular statistic does not give the exterior OR product. A
 different no-matched-pin order recovers every sign from native moments.
 \hyperref[v9-section-moment-escape]{J7--J8} At a prescribed probe set
 omitting zero it is the polynomially interpolable value discussed in J6;
@@ -5113,7 +5099,7 @@ number of such evaluations on a \emph{single literal physical CNF and a
 single immutable packing} suffices to recover \(\#3{\rm SAT}\) by
 deterministic polynomial-time Turing reduction. The construction uses a
 large fixed polynomial enlargement to reach the source mesh. Its role is
-a uniform hardness result for these actual registers. The v7 pinned
+a uniform hardness result for these actual registers. The earlier pinned
 inputs, and a particular mandatory packing tie-break, have different
 quantifiers.
 
@@ -5254,8 +5240,7 @@ would imply \({\rm FP}=\#{\rm P}\) in the usual sense for counting
 functions. This interpolation gives a polynomial-query hardness
 statement. A different construction encodes edge covers in one fixed
 mesh point of a certified physical layout. Neither result implies an
-unconditional time lower bound or hardness for the particular v7 pinned
-family. \hyperref[v9-section-acquisition-cost]{Single-node physical
+unconditional time lower bound or hardness for the particular earlier pinned family. \hyperref[v9-section-acquisition-cost]{Single-node physical
 construction A4} In this construction the original padded formula is
 typically very large. Its direct planted-layer identity makes its
 original count easy given a count for \(H\), but supplies no method for
@@ -5288,7 +5273,7 @@ root product at a nonzero \(\zeta\) retains all same-group entries of
 \(W\), so treating it as the same partial matching loses real terms.
 Using the superset transform for characteristic-zero high moments also
 loses the information in \(j^b\). A polynomial-time decision at the raw
-pin-entry interface still computes the v7 factors, but raw entries do
+pin-entry interface still computes the common-matching factors, but raw entries do
 not obey the support bound of J1. The gate lower bounds in earlier
 versions and the time of the printed source evaluator are separate from
 these query and uniform-hardness statements.
@@ -5596,7 +5581,7 @@ factors along a path and omit any artificial integral rounding of their
 logarithms. Genuine operation costs must independently justify the
 conditional bound.
 
-On the v8 cubic caterpillar host, \(\log_2 A\ge(N-10)/12\) and the low
+On the cubic caterpillar host of Part I, \(\log_2 A\ge(N-10)/12\) and the low
 completed menu has \(B=o(N)\). Acquiring at most \(w\) novel Boolean
 answers per charged operation, with all control determined as above,
 gives a worst-case cost at least \(((N-10)/12-B-b)/w\). This prices
@@ -5614,7 +5599,7 @@ operations, since the two integers have \(O(k)\) bits. The
 matching-order read bound is tight up to constants on this witness if
 arithmetic is free. It leaves the rest of the fixed host's availability
 cube and the cost of D-only acquisition open.
-\PaperSixEvidence{evidence/research_v8/applications/pooled_menu_barrier.md}{v8 counts
+\PaperSixEvidence{evidence/research_v8/applications/pooled_menu_barrier.md}{Caterpillar counts
 and promise} ·
 \PaperSixEvidence{evidence/research_v8/models/native_closure.md}{Physical switch table
 addresses}
@@ -5757,12 +5742,12 @@ and the three current source-correspondence appendices, with their
 original lettering M--O. The released verification edition separately
 retains its theorem-by-theorem coverage map, historical Appendices A--L
 and replay records. Historical records describe the scope of their
-original source snapshots; they are not current theorem hypotheses.
+corresponding historical proof archives; they are not current theorem hypotheses.
 
 \begin{itemize}
 \item \textbf{Exact capacities, C and F families:} Sections 2--11
   characterize the decoder and its observation modules. See the full
-  theorem index for the respective v8 coverage and the family-specific
+  theorem index for the respective Part I coverage and the family-specific
   assumptions.
 \item \textbf{Recovery and erasure:} Sections 14--16 and Appendix N give
   the J8--J9 recovery construction and its receiver precisions. Appendix
@@ -5787,11 +5772,10 @@ human peer review.
 
 \appendix
 \setcounter{section}{12}
-\section{Two consequences of the v9 source review}\label{r47-v9-review-consequences}
+\section{Two consequences of the independent source review}\label{r47-v9-review-consequences}
 This section records two consequences contained in the original
 \PaperSixEvidence{evidence/closeout/v9/independent_coverage_review.md}{independent
-v9 source review}. R47 covers finite uniform seed sets. The R119
-probability endpoints verify the argument below for arbitrary seed
+source review}. The earlier argument covers finite uniform seed sets. The checked probability endpoints verify the argument below for arbitrary seed
 probability laws, including the grouped and complete-only native
 oracles on one certified layout. The zero-probe result has
 separate statements for the cutoff at a given layout and for the
@@ -6025,7 +6009,7 @@ of the original order are a separate choice. Both routes retain the
 typed startup, the actual mounted preparation cap and the prescribed
 root-contraction certificates.
 
-The final independent R119 incremental replay passed for both routes.
+The final independent incremental replay passed for both routes.
 It verified 3,136 main-route modules and 36 endpoint axiom reports,
 and 1,483 binary-route modules and 35 endpoint axiom reports. Previously
 built dependencies were reused after verification. The main-route
