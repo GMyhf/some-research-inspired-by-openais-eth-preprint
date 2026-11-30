@@ -11,4 +11,4 @@ The clean build recompiled all 8,878 project modules from source. The all-declar
 
 **AI assistance.** Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing.
 
-The §30.14 Lean endpoint checks exact counting for the chronological literal numbering, via the actual child or complete probe and the Lucas decoder. Its same-run clock uses direct enumeration and includes a factor `2^E + 1`, where `E` is the query graph's edge count. It does not certify the original fast recursive clock for this exact query.
+The §30.14 chronological supplement writes the exact count from the signed CNF via the actual child or complete probe and the Lucas decoder. Its same-run Direct clock includes a factor `2^E + 1`, where `E` is the compact query graph’s edge count. The conditional original fast recursive clock has separate hypotheses on the query, the native return and its costs. See the [verification scope](verification/SCOPE.md).

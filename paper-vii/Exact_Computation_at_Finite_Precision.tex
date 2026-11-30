@@ -18121,9 +18121,11 @@ comparisons use Boolean register instructions. \path|BitWork.answers|
 and \path|count_eq| identify the output after removing the padding
 coordinate and dividing by its known scale. The original frequencies
 occur once each with their signed unnormalised coefficients.
-\path|FrequencyQuotient.recovered| row-reduces those keys and prints the
-minimal linear quotient's full table by triangular back-substitution.
-Its table has \(2^d\) entries when the minimum quotient has dimension \(d\). The sparse running-time bound below covers the spectrum and count only; printing the full quotient table is a separate operation with its own output cost.
+\path|FrequencyQuotient.recovered| identifies the minimum linear quotient
+from those keys by row reduction and triangular back-substitution.
+Its table has \(2^d\) entries for quotient dimension \(d\). The timed
+machine below writes the count and spectrum. Section 24.20b charges
+by rank to write the full table.
 
 For each fixed real \(\alpha>0\), \path|Work.fast_weighted| bounds the
 complete charged random-access word execution by
@@ -18156,10 +18158,9 @@ sign bit and \(w+1\) magnitude bits. This includes the all-rejecting
 circuit, which yields a zero count and an empty spectrum. The transition
 count \(T\) satisfies \(T\le K s^{1+\alpha}(w+S+10)^e\) for constants
 independent of \(C\) and \(s\). At every clock all tape heads stay
-between \(-T\) and \(T\). \path|PhysicalQuotient.original| applies the
-row basis and triangular section to this same output list. The resulting
-quotient has the period space as its kernel, attains the minimum rank,
-and its full truth table agrees with the original predicate at every
+between \(-T\) and \(T\). \path|PhysicalQuotient.original| certifies the mathematical quotient
+from this same returned list. Its kernel is the period space, its rank
+is minimal, and its table agrees with the original predicate at every
 input.
 \href{https://eccc.weizmann.ac.il/report/2015/076/download/}{Cheraghchi
 and Indyk, Theorem 1 and Proposition 23}.
