@@ -1,0 +1,4 @@
+'Paper7.CP131CarrierOrder.SectionQuantifier.core_ordinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131CarrierOrder.SectionQuantifier.prose_scope_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

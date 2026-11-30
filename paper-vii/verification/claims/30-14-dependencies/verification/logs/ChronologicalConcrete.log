@@ -1,0 +1,9 @@
+'Paper7.DiagonalCompose.ChronologicalConcrete.shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.root_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.copy_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.every_copy_used' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.output_dimensions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

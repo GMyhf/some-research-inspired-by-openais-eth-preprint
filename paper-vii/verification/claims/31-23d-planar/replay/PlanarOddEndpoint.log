@@ -1,0 +1,5 @@
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Query.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Query.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.complete' depends on axioms: [propext, Classical.choice, Quot.sound]

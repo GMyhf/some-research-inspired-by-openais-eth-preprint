@@ -1,0 +1,3 @@
+'CP131.PeakWriter.BitCopy.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PeakWriter.BitCopy.materializer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PeakWriter.BitCopy.dense_divisor_materializer' depends on axioms: [propext, Classical.choice, Quot.sound]

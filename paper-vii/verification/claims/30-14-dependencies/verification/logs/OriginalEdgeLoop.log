@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.GeometryRootABI.partial_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.GeometryRootABI.partial_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.GeometryRootABI.physical_loop' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,130 @@
+{
+  "phase": "strict_pass",
+  "compiled": 8878,
+  "audited_owned_modules": 8878,
+  "audited_module_declaration_rows": 188876,
+  "theorems": 113273,
+  "distinct_display_names": 188819,
+  "generated_cross_module_names": 56,
+  "dependencies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "owned_axioms": 0,
+  "audit_scope": "All declarations of every CP131 owned module, including private and generated constants; transitive used dependencies. No claim about unused external declarations or all-supplement passage.",
+  "reconciliation": "Seven Lean shards independently succeeded; the initial merge treated Lean-generated equation lemmas by bare printed name across importing modules, despite module-distinct audited roots. Correct aggregation preserves module and printed name; reported repetitions not erased; no rerun or relaxed axiom check.",
+  "baseline_manifest_sha256": "d24c6fd5cc199e1708502d61376778ca35fedc88321e004fc13c6b00e12670a8",
+  "compile_receipts_sha256": "5c8926f7cedcbc0a9aec1a8896d920f89ab2c3422afefa2af4fe2a1ed0118b32",
+  "audit_only_runner_sha256": "5253749a218a2a1e1391b2108ea595fbcdaf93219c63e3a5f2a9b136ebfbf9b7",
+  "all_declarations_sha256": "b32565dda8930ff00f06f247959eae4b95c5dc349e496e03141bcdee5e28479c",
+  "all_axioms_sha256": "383ab5765be062475f98c9edc26fa042622746f290a42f6f39abb7bc7b7396a0",
+  "generated_names_sha256": "1b82d30e58ec38196f9629e1076b07acda29a4b38f8ef57ce4e7baf354bad04d",
+  "shards": [
+    {
+      "shard": 1,
+      "modules": 1400,
+      "declarations": 40077,
+      "theorems": 24266,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_source_sha256": "614d5dd73e94ab8c6fd57f79c670a2383e6ea7cdbe8432cbc6485e665e7d8523",
+      "log_sha256": "c59da670a376b3ca68f4bdb7b4fe89f5f620b4086c0136c23e6eb6deca1b28a4",
+      "declarations_sha256": "4ce4cfa486289d6aec7ed792b90fa7960839c9802002e17022e6c6528ed39fad",
+      "axioms_sha256": "06fb652716a530e5e57372e7f99a8887e08576a854aad2f17fb0a457cc08de7c"
+    },
+    {
+      "shard": 2,
+      "modules": 1400,
+      "declarations": 28410,
+      "theorems": 17721,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_source_sha256": "0577e4905282e46d67d1b9500e329fe129862761c8391bd9ce1ad5d9c96c592f",
+      "log_sha256": "f6f76e820778b4a2e23fb218819c51eb7d6a41b1d9d9843019c2acaaf7051a72",
+      "declarations_sha256": "e37c6f8c5d50335867b8307360b90079a33e5e0744b14755f32a182409696a16",
+      "axioms_sha256": "694203ccdf61ec9857550ece594f93c3b500ff0d411f476948cf67df5deb3bfe"
+    },
+    {
+      "shard": 3,
+      "modules": 1400,
+      "declarations": 24691,
+      "theorems": 16117,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_source_sha256": "a0f3f1c7f6781adf5a39afcc1b5402ef04dade59d5ca929b3259962d9f59ca69",
+      "log_sha256": "f26747acf94cf4420bf173525954530f028daf2bf083dbffeb88b66393e7e2d5",
+      "declarations_sha256": "94758876903481676fe1cf6eafc43318e63a001b1eb36f5f48b1b1e44fceb1ca",
+      "axioms_sha256": "694203ccdf61ec9857550ece594f93c3b500ff0d411f476948cf67df5deb3bfe"
+    },
+    {
+      "shard": 4,
+      "modules": 1400,
+      "declarations": 26963,
+      "theorems": 16595,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_source_sha256": "14dd4ba3d098d24ac89c866ad29a7a6d92c6fc7c92a69a6e7bfbda04b106d8ff",
+      "log_sha256": "13e20e73aa2590cbec9fb3bd1d3575ea5e5a5773a37478ccdea4348e2f37d77a",
+      "declarations_sha256": "085191f1dce0d5948121cda568cbceb35ca6e248a4db4e9120f04e2af155725f",
+      "axioms_sha256": "6689bb35573ef5fbca165d03658b4783b2463c1c45d608f11dd811a43a1708d9"
+    },
+    {
+      "shard": 5,
+      "modules": 1400,
+      "declarations": 27856,
+      "theorems": 16246,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_source_sha256": "8a1d82bf00a650d0817e26ab9098ecfe1f51476dd401472b988610696d8294ed",
+      "log_sha256": "261937d0482383f679605c325eb45cbd342c17bda3e853280b4989b2388e6921",
+      "declarations_sha256": "f42563b2884ebe5184ca7268c3a4908998bb582377154c47fef6770d22381a82",
+      "axioms_sha256": "694203ccdf61ec9857550ece594f93c3b500ff0d411f476948cf67df5deb3bfe"
+    },
+    {
+      "shard": 6,
+      "modules": 1400,
+      "declarations": 31637,
+      "theorems": 16942,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_source_sha256": "884308faeeae9d5f127f8351938c9ccc70da97a013a2e3dbdaad35d724847b4b",
+      "log_sha256": "1ca64e243b67d703d5125ed656553eee4eeeaaa6554027541a9723ba0fee7aad",
+      "declarations_sha256": "fbba2967dc336e58b8f41c5adc528e7f7c3324f51f51bcbf32b947c4e0a2185a",
+      "axioms_sha256": "694203ccdf61ec9857550ece594f93c3b500ff0d411f476948cf67df5deb3bfe"
+    },
+    {
+      "shard": 7,
+      "modules": 478,
+      "declarations": 9242,
+      "theorems": 5386,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "audit_source_sha256": "1e13a749ea9d1cbc62e69238f2434a34989040c9476f650f171cbe78cc10753a",
+      "log_sha256": "0e0a9607a7fda453074ba64b4b9bcc886286af910103d30d16efb15a138dc986",
+      "declarations_sha256": "34466bc9c3cc41a98666600c6db8cdc3702bc4930e3bf39e9d46f25fd60b51a7",
+      "axioms_sha256": "6689bb35573ef5fbca165d03658b4783b2463c1c45d608f11dd811a43a1708d9"
+    }
+  ]
+}

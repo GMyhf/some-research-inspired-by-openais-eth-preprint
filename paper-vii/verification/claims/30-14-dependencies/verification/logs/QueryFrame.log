@@ -1,0 +1,3 @@
+'Paper7.DiagonalFrontend.QueryFrame.exact' depends on axioms: [propext]
+'Paper7.DiagonalFrontend.QueryFrame.length' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.QueryFrame.injected' depends on axioms: [propext]

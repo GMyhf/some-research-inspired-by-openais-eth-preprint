@@ -1,0 +1,3 @@
+'Paper7.DiagonalFrontend.CertifiedFiberTape.count_file' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedFiberTape.owner_file' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedFiberTape.first_match' depends on axioms: [propext, Classical.choice, Quot.sound]

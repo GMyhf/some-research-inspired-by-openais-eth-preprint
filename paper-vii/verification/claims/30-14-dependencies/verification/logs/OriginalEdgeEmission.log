@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.GeometryRootABI.edge_row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.GeometryRootABI.row_printer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.GeometryRootABI.five_parameter_joint' depends on axioms: [propext, Classical.choice, Quot.sound]

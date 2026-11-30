@@ -1,0 +1,4 @@
+'Paper7.DiagonalCompose.RawDispatcher.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.RawDispatcher.vertex_fit' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalCompose.RawDispatcher.vertex_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.RawDispatcher.actual_stars' depends on axioms: [propext, Classical.choice, Quot.sound]

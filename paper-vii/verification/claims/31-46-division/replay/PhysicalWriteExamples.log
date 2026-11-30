@@ -1,0 +1,5 @@
+'CP131.PhysicalWrites.Examples.eight_zero_digits_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.Examples.eight_data_digits_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.Examples.eight_actual_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.Examples.ready_buffer_is_not_a_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.Examples.implicit_zero_is_not_dense' depends on axioms: [propext, Classical.choice, Quot.sound]

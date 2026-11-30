@@ -1,0 +1,4 @@
+'Paper7.DiagonalFrontend.CertificateTapeLookup.physical_delimiter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalFrontend.CertificateTapeLookup.record_value' depends on axioms: [propext, Classical.choice, Quot.sound]

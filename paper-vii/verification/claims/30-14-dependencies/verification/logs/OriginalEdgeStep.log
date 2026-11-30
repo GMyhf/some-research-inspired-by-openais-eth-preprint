@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.GeometryRootABI.step_printer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.GeometryRootABI.state_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.GeometryRootABI.measured_row_run' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+task	manuscript	declaration	claim	premise
+03B	§31.46 physical write time	CP131.PhysicalWrites.changed_was_visited	changed cell was physically visited	original multitape run
+03B	§31.46 physical write time	CP131.PhysicalWrites.distinct_changes_cost	n distinct changed cells imply n steps	distinct addresses on one tape
+03B	§31.46 dense encoding	CP131.PhysicalWrites.original_dense_encoding_cost	dense original encoding requires width steps	initial presence track blank
+03B	§31.46 exponent to write time	CP131.PhysicalWrites.actual_division_write_cost	a+1 actual steps	positive output width and dense numerator
+03B	§31.46 same physical hit	CP131.ActualDivision.physical_write_bound	2^T <= stop <= total time, with stop the observation tick	PhysicalHit and explicit RealizesTrace
+03B	prepared-buffer counterexample	CP131.PhysicalWrites.Examples.ready_buffer_is_not_a_write	positive prepared length at time zero	no fresh write inferred
+03B	implicit-zero counterexample	CP131.PhysicalWrites.Examples.implicit_zero_is_not_dense	zero data does not imply occupancy	original two-track encoding

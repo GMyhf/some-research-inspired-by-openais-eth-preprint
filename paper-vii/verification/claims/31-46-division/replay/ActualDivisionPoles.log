@@ -1,0 +1,2 @@
+'CP131.ActualDivision.word_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.transfer_public_poles' depends on axioms: [propext, Classical.choice, Quot.sound]

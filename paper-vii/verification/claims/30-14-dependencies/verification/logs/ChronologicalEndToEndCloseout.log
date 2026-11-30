@@ -1,0 +1,44 @@
+'Paper7.DiagonalCompose.ChronologicalConcrete.actual_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.real_or_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.route_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.route_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.cycles_from_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.physical_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.actual_least_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.actual_fiber_cycles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.actual_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.old_at_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.cycle_at_concrete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.old_clause_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.concrete_selector_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.left_size_selector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.left_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.right_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.exact_entry_alignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.row_law_from_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.one_run_with_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.raw_signed_end_to_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

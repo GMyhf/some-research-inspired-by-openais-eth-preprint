@@ -1,0 +1,1 @@
+'Paper7.DiagonalFrontend.OrdinalPartition.actual_pieces' depends on axioms: [propext, Quot.sound]

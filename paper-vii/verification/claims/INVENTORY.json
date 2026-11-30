@@ -1,0 +1,31 @@
+{
+  "N12": {
+    "modules": 3,
+    "validation": "source and replay log hashes matched to successful Lean 4.24 receipts"
+  },
+  "31-46-division": {
+    "modules": 8,
+    "validation": "source and replay log hashes matched to successful Lean 4.24 receipts"
+  },
+  "25-56-budgets": {
+    "modules": 4,
+    "validation": "source and replay log hashes matched to successful Lean 4.24 receipts"
+  },
+  "31-23d-planar": {
+    "modules": 4,
+    "validation": "source and replay log hashes matched to successful Lean 4.24 receipts"
+  },
+  "31-46-writer": {
+    "modules": 6,
+    "validation": "exact source and archived strict evidence matched SHA-256 manifest",
+    "provider_modules": 4
+  },
+  "31-46-interface": {
+    "modules": 2,
+    "validation": "exact source and archived strict evidence matched SHA-256 manifest"
+  },
+  "25-56-1-traces": {
+    "modules": 4,
+    "validation": "source and replay log hashes matched to successful Lean 4.24 receipts"
+  }
+}

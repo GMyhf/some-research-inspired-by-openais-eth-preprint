@@ -1,0 +1,5 @@
+'Paper7.DiagonalCompose.ordered_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ask_left_is' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ask_right_is' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.dispatch_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.charged_ordered_value' depends on axioms: [propext, Classical.choice, Quot.sound]

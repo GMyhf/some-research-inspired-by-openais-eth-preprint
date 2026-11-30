@@ -1,0 +1,6 @@
+'Paper7.CP131.DiagonalRaw.frameReadback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131.DiagonalRaw.readbackValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131.DiagonalRaw.receiver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131.DiagonalRaw.chargedStages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131.DiagonalRaw.smallAndUnused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131.DiagonalRaw.malformed' depends on axioms: [propext, Classical.choice, Quot.sound]

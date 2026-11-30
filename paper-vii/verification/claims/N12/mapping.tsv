@@ -1,0 +1,11 @@
+source	obligation	declaration
+chapters/01_newton.md §1 N12	bounded typed finite arithmetic, shared registers, causal controls, parallel exact quotients	CP131.N12.Prog
+chapters/01_newton.md §1 N12	finite size including all branches	CP131.N12.Prog.nodes
+chapters/01_newton.md §1 N12	actual success iff executed operators are legal and produce the stated word	CP131.N12.Prog.run_spec
+chapters/01_newton.md §1 N12	unit inverse completeness and uniqueness	CP131.N12.wordInverse_unique; CP131.N12.wordInverse_legal
+chapters/01_newton.md §1 N12	derive a realizable selector from past visible observations	CP131.N12.Visible.mux; CP131.N12.Known.branch
+chapters/01_newton.md §1 N12	mask the locally legal inverse/quotient at its exact original width	CP131.N12.Op.certify; CP131.N12.Quot.certify
+chapters/01_newton.md §1 N12	actual program to identical native common cap history	CP131.N12.certified_run
+chapters/01_newton.md §1 N12	unchanged recurrence and integral-valued rational polynomial	CP131.N12.polynomial
+chapters/01_newton.md §1 N12	unchanged common-column matrix rank, uniform bound	CP131.N12.matrix; CP131.N12.log_bound
+01-N12-Guarded.md	interleaving, dead child, future guard rejection, distinct full-width payloads	CP131.N12.Tests.alternating_all; CP131.N12.Tests.forced_dead_branch_rejects; CP131.N12.Tests.future_does_not_authorize; CP131.N12.Tests.earlier_read_cannot_distinguish; CP131.N12.Tests.wide_output_varies

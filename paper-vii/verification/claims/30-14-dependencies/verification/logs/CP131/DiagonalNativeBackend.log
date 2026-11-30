@@ -1,0 +1,2 @@
+'Paper7.CP131.DiagonalRaw.NativeBackend.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131.DiagonalRaw.NativeBackend.evaluator' depends on axioms: [propext, Classical.choice, Quot.sound]

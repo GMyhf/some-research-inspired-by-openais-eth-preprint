@@ -1,0 +1,2 @@
+'CP131.PeakWriter.two_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PeakWriter.nonzero_power_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

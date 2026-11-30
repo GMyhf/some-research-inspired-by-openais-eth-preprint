@@ -1,0 +1,18 @@
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.dag' depends on axioms: [propext]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.width' does not depend on any axioms
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.pins' does not depend on any axioms
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.waitSteps' does not depend on any axioms
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.no_queries' does not depend on any axioms
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.work' depends on axioms: [propext, Quot.sound]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.program' depends on axioms: [propext]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.real_fee' depends on axioms: [propext, Quot.sound]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.privateCap' depends on axioms: [propext]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.scalarStage' depends on axioms: [propext]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.all_legal_stage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.local_heights' depends on axioms: [propext]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.only_root' depends on axioms: [propext]
+'Paper7.RegionHierarchy.StageInterfaceCounterexample.no_actual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

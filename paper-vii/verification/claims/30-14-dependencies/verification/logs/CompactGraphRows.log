@@ -1,0 +1,4 @@
+'Paper7.DiagonalFrontend.CompactGraphRows.count' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CompactGraphRows.geometry_length' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CompactGraphRows.source_unpack' depends on axioms: [propext]
+'Paper7.DiagonalFrontend.CompactGraphRows.source_length' depends on axioms: [propext, Quot.sound]

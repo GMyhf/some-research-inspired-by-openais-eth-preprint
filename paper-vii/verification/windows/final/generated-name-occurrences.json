@@ -1,0 +1,227 @@
+{
+  "Paper7.NormalBarrier.supportOf.eq_1": [
+    "Paper7.NormalBarrierSparseRecognition",
+    "Paper7.NormalBarrierBalancedWitnessMask"
+  ],
+  "Paper7.CircuitBlocks.Feedback.scope.eq_1": [
+    "Paper7.CircuitFeedbackFactors",
+    "Paper7.CircuitFeedbackMatrix"
+  ],
+  "Paper7.DegreeThreeHamiltonian.Base.clause.eq_1": [
+    "Paper7.DegreeThreeBaseSignals",
+    "Paper7.DegreeThreeRegularBase"
+  ],
+  "Paper7.NormalBarrier.SparseWalshCI.Condenser.selectedWord.eq_1": [
+    "Paper7.NormalBarrierSparseWalshCIWorkModulus",
+    "Paper7.NormalBarrierSparseWalshCITapeSeedNoncube"
+  ],
+  "Paper7.CircuitEncoding.Op.value.eq_1": [
+    "Paper7.QuadraticVerifierPhysicalGateQueries",
+    "Paper7.NativeBarrierHardPinTidy"
+  ],
+  "Paper7.BinaryPanel.arithmetic.eq_3": [
+    "Paper7.FinitePrecisionBitPolynomial",
+    "Paper7.FinitePrecisionUniversalOpcodes"
+  ],
+  "Paper7.BinaryPanel.arithmetic.eq_2": [
+    "Paper7.FinitePrecisionBitPolynomial",
+    "Paper7.FinitePrecisionUniversalOpcodes"
+  ],
+  "Paper7.BinaryPanel.arithmetic.eq_1": [
+    "Paper7.FinitePrecisionBitPolynomial",
+    "Paper7.FinitePrecisionUniversalOpcodes"
+  ],
+  "Paper7.MainVisits.nodeVisits.congr_simp": [
+    "Paper7.MainVisitRate",
+    "Paper7.MainExactParityScan"
+  ],
+  "Paper7.QuadraticVerifier.RankReduction.Tape.bit.eq_1": [
+    "Paper7.QuadraticVerifierRankTapeActions",
+    "Paper7.AlgebraPermissionModulusFactor"
+  ],
+  "Paper7.NativeNetwork.retainedRow.eq_1": [
+    "Paper7.OrdinaryMenuBoundaryPostedWords",
+    "Paper7.FourCloneMomentMapEntry"
+  ],
+  "Paper7.CircuitLanguages.Relativized.Counter.QueryList.visitFee.eq_1": [
+    "Paper7.OracleQueryBatch",
+    "Paper7.CircuitOracleThinCountMachine"
+  ],
+  "Paper7.PermissionExposedPublicPowers.site.eq_1": [
+    "Paper7.NativePhysicalMeasuredDimensions",
+    "Paper7.AlgebraPermissionExposedScheduleFields"
+  ],
+  "Paper7.DegreeThreeHamiltonian.PlaneDrawing.real.eq_1": [
+    "Paper7.DegreeThreePlaneMeshShift",
+    "Paper7.DegreeThreePlaneBands"
+  ],
+  "Paper7.PermissionBarePrefixMachine.wide.eq_1": [
+    "Paper7.NativeGraphScoreCounter",
+    "Paper7.QuantumGateDimensions"
+  ],
+  "Paper7.WordSimulation.MultiTape.CounterCode.Stmt.Emitter.empty.eq_1": [
+    "Paper7.WordMultiTapePublicTests",
+    "Paper7.NativePublicQueryGenerate"
+  ],
+  "Paper7.DNNF.OrdinaryTree.SparseOrder.SourceTape.BagSource.Raw.running.eq_1": [
+    "Paper7.DNNFOriginalPublicRawWrite",
+    "Paper7.DNNFOriginalPublicRawTransitions"
+  ],
+  "Paper7.FourCloneMoment.CNF.owner.congr_simp": [
+    "Paper7.FourCloneMomentUnused",
+    "Paper7.FourCloneMomentFullLaw"
+  ],
+  "Paper7.CircuitLanguages.Preparation.TrackPairs.media.eq_1": [
+    "Paper7.BackdoorPhysicalTrackChart",
+    "Paper7.WordMultiTapeUnaryPrinterHome"
+  ],
+  "Paper7.NativePhysicalSlots.physical.eq_1": [
+    "Paper7.NativePhysicalSlotRanks",
+    "Paper7.NativePhysicalStreamBytes"
+  ],
+  "Paper7.NativeNetwork.retainedCol.eq_1": [
+    "Paper7.OrdinaryMenuBoundaryPostedWords",
+    "Paper7.FourCloneMomentMapEntry"
+  ],
+  "Paper7.DegreeThreeHamiltonian.PlaneDrawing.stop.eq_1": [
+    "Paper7.DegreeThreePlaneOuterSuppression",
+    "Paper7.DegreeThreePlaneOuterRestriction"
+  ],
+  "Paper7.NativePrinted.levels.eq_1": [
+    "Paper7.NativeMersenneScaled",
+    "Paper7.NativeBarrierGeometry"
+  ],
+  "Paper7.Grid.source.eq_2": [
+    "Paper7.DenseGridCheckerboard",
+    "Paper7.ExternalSquareRawSize"
+  ],
+  "Paper7.PermissionModulusSchedule.log_.eq_1": [
+    "Paper7.AlgebraNativeOriginalScalar",
+    "Paper7.NativeDfsExtensionGeometry"
+  ],
+  "Paper7.PermissionModulusSchedule.degree.eq_1": [
+    "Paper7.AlgebraNativeOriginalScalar",
+    "Paper7.NativeDfsLeafBareCost"
+  ],
+  "Paper7.CircuitLanguages.Preparation.PrimeStream.layout.eq_1": [
+    "Paper7.CircuitLanguagePrimeCandidate",
+    "Paper7.CircuitLanguagePrimeQuantity"
+  ],
+  "Paper7.Grid.target.eq_1": [
+    "Paper7.DenseGridCheckerboard",
+    "Paper7.ExternalSquareRawSize"
+  ],
+  "Paper7.PermissionCompanionPolynomial.coeffs.eq_1": [
+    "Paper7.QuantumAmplitudePostFile",
+    "Paper7.NativeMersenneBareSeed"
+  ],
+  "Paper7.PermissionModulusSchedule.edges.eq_1": [
+    "Paper7.AlgebraNativeOriginalScalar",
+    "Paper7.NativeDfsExtensionGeometry"
+  ],
+  "Paper7.FeatureContexts.Gate.support.eq_2": [
+    "Paper7.FeatureProgram",
+    "Paper7.FinitePrecisionFeaturePass"
+  ],
+  "Paper7.NormalBarrier.OwnedLocals.entry.eq_1": [
+    "Paper7.NormalBarrierOwnedMap",
+    "Paper7.NormalBarrierBinaryPathSource"
+  ],
+  "Paper7.PermissionBridgeLeaf.passes.eq_1": [
+    "Paper7.AlgebraPermissionBridgeReindex",
+    "Paper7.AlgebraBridgeOrdinaryLeafTests"
+  ],
+  "Paper7.CircuitLanguages.Preparation.PrimeStream.params.eq_1": [
+    "Paper7.CircuitLanguagePrimeCandidate",
+    "Paper7.CircuitLanguagePrimeQuantity"
+  ],
+  "Paper7.NormalBarrier.OwnedLocals.entry.congr_simp": [
+    "Paper7.NormalBarrierOwnedMap",
+    "Paper7.NormalBarrierExtensionNetwork"
+  ],
+  "Paper7.NormalBarrier.OwnedLocals.contract.eq_1": [
+    "Paper7.NormalBarrierOwnedMap",
+    "Paper7.NormalBarrierOwnedGraphContraction"
+  ],
+  "Paper7.HamiltonianPolynomial.polynomial.eq_1": [
+    "Paper7.HamiltonianWeightsProjection",
+    "Paper7.AlgebraPermissionCycleMonomials",
+    "Paper7.EscapeSparseInteger"
+  ],
+  "Paper7.SelectedPacket.computed.congr_simp": [
+    "Paper7.FourCloneMomentCubePacket",
+    "Paper7.FinitePrecisionSelectedChild"
+  ],
+  "Paper7.QuantumNetwork.push.eq_1": [
+    "Paper7.QuantumTensorHeight",
+    "Paper7.QuantumMatrixHistory"
+  ],
+  "Paper7.CircuitLanguages.Preparation.PrimeStream.host.eq_1": [
+    "Paper7.CircuitLanguagePrimeCandidate",
+    "Paper7.CircuitLanguagePrimeQuantity"
+  ],
+  "Paper7.Grid.source.eq_1": [
+    "Paper7.DenseGridCheckerboard",
+    "Paper7.ExternalSquareRawSize"
+  ],
+  "Paper7.PermissionBridgeLocal.localCount.eq_1": [
+    "Paper7.AlgebraPermissionBridgeReindex",
+    "Paper7.AlgebraBridgeOrdinaryLeaf"
+  ],
+  "Paper7.EuclideanCuts.logDim.eq_1": [
+    "Paper7.AlgebraLargeGrid",
+    "Paper7.EuclideanGlobalSignals"
+  ],
+  "Paper7.PermissionBridgeLocal.complete.eq_1": [
+    "Paper7.AlgebraPermissionBridgeLayout",
+    "Paper7.AlgebraBridgeOrdinaryLeafTests"
+  ],
+  "Paper7.FeatureContexts.Gate.support.eq_3": [
+    "Paper7.FeatureProgram",
+    "Paper7.FinitePrecisionFeaturePass"
+  ],
+  "Paper7.FeatureContexts.Gate.support.eq_1": [
+    "Paper7.FeatureProgram",
+    "Paper7.FinitePrecisionFeaturePass"
+  ],
+  "Paper7.OrdinaryMenuPublic.LiteralFiles.Layout.byID.eq_1": [
+    "Paper7.OrdinaryMenuVertexCodes",
+    "Paper7.OrdinaryMenuBoundaryTables"
+  ],
+  "Paper7.NormalBarrier.Fingerprint.localBit.eq_1": [
+    "Paper7.NormalBarrierLocality",
+    "Paper7.NormalBarrierPin"
+  ],
+  "Paper7.Grid.target.eq_2": [
+    "Paper7.DenseGridCheckerboard",
+    "Paper7.ExternalSquareRawSize"
+  ],
+  "Paper7.FeatureContexts.Gate.support.eq_4": [
+    "Paper7.FeatureProgram",
+    "Paper7.FinitePrecisionFeaturePass"
+  ],
+  "Paper7.NativeOrder.twoBasis.congr_simp": [
+    "Paper7.OrdinaryMenuDiagonalScalarDigits",
+    "Paper7.NativePacketThresholdPaths"
+  ],
+  "Paper7.AtomicNecessity.mu.eq_1": [
+    "Paper7.NativeScheduleMembershipDependence",
+    "Paper7.AlgebraPermissionAtomicSharp"
+  ],
+  "Paper7.CircuitLanguages.Preparation.CountCompiler.ExactWidth.request.eq_1": [
+    "Paper7.CircuitReductionPaddingRequest",
+    "Paper7.WilliamsCertificateMedia"
+  ],
+  "Paper7.UniformStream.Raster.tables.eq_1": [
+    "Paper7.AL2IndexedOriginal",
+    "Paper7.MainUniformWorkTape"
+  ],
+  "Paper7.UniformStream.file.eq_1": [
+    "Paper7.AL2IndexedOriginal",
+    "Paper7.MainUniformWorkTape"
+  ],
+  "Paper7.OrdinaryPermissions.bits.eq_1": [
+    "Paper7.AlgebraPermissionFileTape",
+    "Paper7.OrdinaryMenuPermissionOriginalGraph"
+  ]
+}

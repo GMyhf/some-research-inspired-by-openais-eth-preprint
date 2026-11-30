@@ -1,0 +1,5 @@
+'Paper7.DiagonalCompose.exact_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.assemble_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.from_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.from_joint_frontend' depends on axioms: [propext, Classical.choice, Quot.sound]

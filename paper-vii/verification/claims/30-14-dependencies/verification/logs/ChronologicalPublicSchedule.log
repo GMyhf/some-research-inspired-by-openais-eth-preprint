@@ -1,0 +1,9 @@
+'Paper7.DiagonalCompose.ChronologicalConcrete.actual_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.same_public_header' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.real_chronological_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+'Paper7.DiagonalCompose.direct_with_space' depends on axioms: [propext, Classical.choice, Quot.sound]

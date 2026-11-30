@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.ScaleWord.computed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ScaleWord.scale_literals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ScaleWord.ordered_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Paper7.DiagonalCompose.direct_scalar_answer' depends on axioms: [propext, Classical.choice, Quot.sound]

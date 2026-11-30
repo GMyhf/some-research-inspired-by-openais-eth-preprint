@@ -1,0 +1,7 @@
+'CP131.PhysicalWrites.changed_was_visited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.distinct_changes_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.dense_word_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.source_presence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.original_dense_encoding_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.actual_division_write_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PhysicalWrites.exponential_write_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Paper7.DiagonalFrontend.CertificateCurrentTape.exact_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.CertificateCurrentTape.lower_file' depends on axioms: [propext, Classical.choice, Quot.sound]

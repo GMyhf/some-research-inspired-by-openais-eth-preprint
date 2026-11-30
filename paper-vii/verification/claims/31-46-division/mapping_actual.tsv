@@ -1,0 +1,9 @@
+source	obligation	declaration
+31.46 (printed peak)	actual operand, exponent, result register and checked source execution	CP131.ActualDivision.Division.event; CP131.ActualDivision.DAG.trace; CP131.ActualDivision.DAG.run_of_safe
+31.46 (printed peak)	positive unfiltered ledger maxima occur; positive-width re-certified maxima occur	CP131.ActualDivision.DAG.ledger_attains; CP131.ActualDivision.DAG.attains; CP131.ActualDivision.DAG.trace_legal
+31.46 (full-box receiver)	identical output and precision, identical number of phases, new stage caps no larger	CP131.ActualDivision.DAG.same_phases; CP131.ActualDivision.DAG.lowers; CP131.ActualDivision.DAG.recertify
+31.45–31.46 (true public representatives)	full integer representative and numerical model generated from receiver	CP131.ActualDivision.Receiver.represents; CP131.ActualDivision.Receiver.profile
+31.45 (pole precision)	integer lift difference under the original pole normalizations and unchanged word precision	CP131.ActualDivision.word_error; CP131.ActualDivision.transfer_public_poles; CP131.ActualDivision.Recoverable.reconstruct
+31.46 (printed physical lower bound)	original constants, actual populated receiver slot, all complete physical inputs, same legalized event	CP131.ActualDivision.physical; CP131.ActualDivision.from_large; CP131.ActualDivision.Receiver.actual_hit
+31.46 (physical writing)	same occurrence index, unsigned numerator digits, initially blank occupied slots, observation time on the same multitape run	CP131.ActualDivision.DenseEvent.cost; CP131.ActualDivision.Receiver.hit_cost; CP131.ActualDivision.physical_write_bound
+03-Peak-Actual-Division.md	unused cap, width-zero event, empty output record, free sender-observation counterexample	CP131.ActualDivision.Tests.unused_cap; CP131.ActualDivision.Tests.discard_only_trivial_output; CP131.ActualDivision.Tests.empty_has_no_peak; CP131.ActualDivision.Tests.free_sender_read_not_recertifiable

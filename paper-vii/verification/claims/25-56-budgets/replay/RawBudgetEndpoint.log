@@ -1,0 +1,12 @@
+'Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.listSuffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.listedNormalizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.normalizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.searchFile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

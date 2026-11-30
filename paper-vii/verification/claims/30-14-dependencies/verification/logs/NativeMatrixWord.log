@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.MatrixWord.power_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.MatrixWord.read_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.MatrixWord.matrix_literals' depends on axioms: [propext, Classical.choice, Quot.sound]

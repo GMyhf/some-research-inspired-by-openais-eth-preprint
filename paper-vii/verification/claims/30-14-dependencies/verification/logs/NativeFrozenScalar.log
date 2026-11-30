@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.nominal_power_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.collapse_without_rank_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.physical_scalar_from_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

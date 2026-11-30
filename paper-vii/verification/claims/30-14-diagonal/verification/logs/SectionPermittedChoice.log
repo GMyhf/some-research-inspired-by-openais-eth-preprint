@@ -1,0 +1,7 @@
+'Paper7.CP131CarrierOrder.SectionQuantifier.chosen_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131CarrierOrder.SectionQuantifier.count_child_on_chosen_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.CP131CarrierOrder.SectionQuantifier.count_full_on_chosen_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

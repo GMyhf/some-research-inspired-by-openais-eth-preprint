@@ -1,0 +1,11 @@
+'Paper7.DiagonalFrontend.FrozenFiberOrder.exact_cycle_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.FrozenFiberOrder.exact_cycle_literals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalFrontend.FrozenFiberOrder.reference_fiber_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalFrontend.FrozenFiberOrder.reference_fiber_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DiagonalFrontend.FrozenFiberOrder.reference_next' depends on axioms: [propext, Classical.choice, Quot.sound]

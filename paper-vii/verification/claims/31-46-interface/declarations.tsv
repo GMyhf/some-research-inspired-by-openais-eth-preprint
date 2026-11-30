@@ -1,0 +1,9 @@
+module	declaration	kind
+WriterInterfaceSeparation	CP131.PeakWriter.nonzero_power_separation	theorem
+WriterInterfaceSeparation	CP131.PeakWriter.two_interfaces	theorem
+WriterInterfaceSeparation	CP131.PeakWriter.nonzero_power_separation._proof_1_2	theorem
+WriterInterfaceSeparation	CP131.PeakWriter.already_halted	theorem
+WriterInterfaceSeparation	CP131.PeakWriter.prepared	definition
+WriterInterfaceSeparation	CP131.PeakWriter.nonzero_power_separation._proof_1_1	theorem
+WriterInterfaceSeparation	CP131.PeakWriter.prepared.eq_1	theorem
+WriterInterfaceSeparation	CP131.PeakWriter.immediate	definition

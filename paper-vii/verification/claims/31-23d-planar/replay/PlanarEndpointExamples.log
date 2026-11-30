@@ -1,0 +1,38 @@
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.enumerated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.enumerated_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unsatisfiable' depends on axioms: [propext]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unique' depends on axioms: [propext]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three' does not depend on any axioms
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unsatisfiable_live' depends on axioms: [propext]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unique_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three_live' depends on axioms: [propext]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.zero_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.one_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three_paths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three_planar_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.constant_sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.constant_replies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.zero_reply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.one_reply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

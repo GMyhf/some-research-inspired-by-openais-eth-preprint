@@ -1,0 +1,5 @@
+'Paper7.DiagonalFrontend.CertifiedCycleRows.cycle_literals' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedCycleRows.drop_scan' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedCycleRows.root_head' depends on axioms: [propext]
+'Paper7.DiagonalFrontend.CertifiedCycleRows.copy_to_copy' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedCycleRows.copy_wrap' depends on axioms: [propext, Quot.sound]

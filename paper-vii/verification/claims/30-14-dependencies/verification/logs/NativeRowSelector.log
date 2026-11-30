@@ -1,0 +1,7 @@
+'Paper7.DiagonalCompose.RowSelector.copies_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.RowSelector.measured_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.RowSelector.from_named_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.RowSelector.signs_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.RowSelector.variable_tag' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalCompose.RowSelector.isolated_tag' depends on axioms: [propext]
+'Paper7.DiagonalCompose.RowSelector.ordered_matrix_tag' depends on axioms: [propext, Quot.sound]

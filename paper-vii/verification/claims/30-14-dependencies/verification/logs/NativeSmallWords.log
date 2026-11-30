@@ -1,0 +1,1 @@
+'Paper7.DiagonalCompose.LocalBranches.two_low_bits' depends on axioms: [propext, Classical.choice, Quot.sound]

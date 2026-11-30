@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.OrderedSemantics.equality_by_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.OrderedSemantics.clause_by_ports' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalCompose.OrderedSemantics.canonical_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

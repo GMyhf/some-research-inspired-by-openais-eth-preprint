@@ -1,0 +1,265 @@
+{
+  "lean_version": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "mathlib_manifest_sha256": "d1208145605d20579ecc91977126e7647e0216a3f7b7d2b9a55d33d040bcd0b8",
+  "fresh_task_modules": 4,
+  "frozen_dependencies": "compiled inputs",
+  "records": [
+    {
+      "module": "CP131.ForcedClosingArc",
+      "source_sha256": "f4537c6a1fb8eb7cab82a608e5d078d9e2b4c6a97afcd8d7df80f76d69964595",
+      "object_sha256": "a39d48726b41cebd5760e61a9ba4d77112528e53c13bf4428fd8cd48d07680cb",
+      "log_sha256": "d2e781ed71a257faebfc24fc05ab269315c16527431c206ea4a33310681265cb",
+      "imports": {},
+      "audited": {
+        "CP131.ForcedClosingArc.used": [
+          "Quot.sound"
+        ],
+        "CP131.ForcedClosingArc.equiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_seconds": null,
+      "from_prior_stage": true,
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/implementation/task06",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task06/independent/lib/CP131/ForcedClosingArc.olean",
+        "/workspace/scratch/a11ea640889f/implementation/task06/CP131/ForcedClosingArc.lean"
+      ]
+    },
+    {
+      "module": "CP131.PlanarHamiltonianEndpoints",
+      "source_sha256": "2ae98e34f7dff831b86705036243d4afcacfdb3c3b91850889c2d6967f475008",
+      "object_sha256": "e52967843d898044a226c5cf7b28f4afa517377b32f2689a2d0953dc3b2f1c7e",
+      "log_sha256": "7cf322533b0b83dea6686d401f69ac53694914a0cfad54b8489cc3dd97d55cfa",
+      "imports": {
+        "CP131.ForcedClosingArc": "a39d48726b41cebd5760e61a9ba4d77112528e53c13bf4428fd8cd48d07680cb",
+        "Paper7.DegreeThreeRegularComplete": "5952161505e3b9079e62f06dda64204e56a5f67d5c30143b980ab6320659e0cf"
+      },
+      "audited": {
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.query": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.distinct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.incoming": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.physical": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.raw_length": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.enabled_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Paths": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.endpointCount": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.cyclesPaths": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Shape": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.table": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.table_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.parsimonious": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_seconds": null,
+      "from_prior_stage": true,
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/implementation/task06",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task06/independent/lib/CP131/PlanarHamiltonianEndpoints.olean",
+        "/workspace/scratch/a11ea640889f/implementation/task06/CP131/PlanarHamiltonianEndpoints.lean"
+      ]
+    },
+    {
+      "module": "CP131.PlanarOddEndpoint",
+      "source_sha256": "12ba15e3be68ce0952f8d817e0249801d19105cce0ad0796c0f07d4d5b4242b9",
+      "object_sha256": "435df177e69d68db97bbae15a1efd7ade41dab4fa0b39e6833884e348d064e97",
+      "log_sha256": "367508c8d1228363cd2c3b5b989bdcf117e88130fddea5342e58e05454df2ed1",
+      "imports": {
+        "CP131.PlanarHamiltonianEndpoints": "e52967843d898044a226c5cf7b28f4afa517377b32f2689a2d0953dc3b2f1c7e",
+        "Paper7.DegreeThreeOddComplete": "30167d4633a92e44079b7a60d8422d1a4b9b5b00855b74e643c8a456f5061f97",
+        "Paper7.NativeDfsPrintedCharge": "3e039224ae1547416faa631547847debc33b95e2fb7273950ea4a143bb275716"
+      },
+      "audited": {
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Query": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Query.raw": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Query.value": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.original": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.complete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_seconds": null,
+      "from_prior_stage": true,
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/implementation/task06",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task06/independent/lib/CP131/PlanarOddEndpoint.olean",
+        "/workspace/scratch/a11ea640889f/implementation/task06/CP131/PlanarOddEndpoint.lean"
+      ]
+    },
+    {
+      "module": "CP131.PlanarEndpointExamples",
+      "source_sha256": "e09a5e9837b1131674d8a085913d0d36bb3bd33cfe32162d15ec13cb23b2f249",
+      "object_sha256": "5047f199156e9adec4c5e9478de058425db209d8d62979b62b2905c5022ecfde",
+      "log_sha256": "635181a93ac4716f27520cca18253ba2394535cb54ed8ba37a5443c9fcdd2779",
+      "imports": {
+        "CP131.PlanarOddEndpoint": "435df177e69d68db97bbae15a1efd7ade41dab4fa0b39e6833884e348d064e97"
+      },
+      "audited": {
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.enumerated": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.enumerated_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unsatisfiable": [
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unique": [
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three": [],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unsatisfiable_live": [
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.unique_live": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three_live": [
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.zero_paths": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.one_path": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three_paths": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.three_planar_regular": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.constant_sharp": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.constant_replies": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.zero_reply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Examples.one_reply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 451.821,
+      "from_prior_stage": false,
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/implementation/task06",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task06/independent/lib/CP131/PlanarEndpointExamples.olean",
+        "/workspace/scratch/a11ea640889f/implementation/task06/CP131/PlanarEndpointExamples.lean"
+      ]
+    }
+  ],
+  "checkpoint_sha256": "e4929cb11cf342a51b823137c287eca41c346b20893d0a1b6bc91b45b759e4dd"
+}

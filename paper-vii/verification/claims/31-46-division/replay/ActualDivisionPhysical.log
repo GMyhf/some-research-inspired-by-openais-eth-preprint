@@ -1,0 +1,6 @@
+'CP131.ActualDivision.Receiver.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Receiver.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Receiver.actual_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Recoverable.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.from_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.physical' depends on axioms: [propext, Classical.choice, Quot.sound]

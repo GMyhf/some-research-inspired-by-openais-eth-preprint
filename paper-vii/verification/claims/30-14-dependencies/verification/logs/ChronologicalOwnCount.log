@@ -1,0 +1,4 @@
+'Paper7.DiagonalCompose.ChronologicalCount.own_reader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalCount.counted_own_machine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

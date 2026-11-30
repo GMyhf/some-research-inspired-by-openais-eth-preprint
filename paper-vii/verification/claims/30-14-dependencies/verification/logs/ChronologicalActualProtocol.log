@@ -1,0 +1,4 @@
+'Paper7.DiagonalCompose.ChronologicalConcrete.frozen_header' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.header_eq_own' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.actual_handoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.one_actual_run' depends on axioms: [propext, Classical.choice, Quot.sound]

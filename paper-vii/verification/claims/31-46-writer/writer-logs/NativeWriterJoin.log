@@ -1,0 +1,2 @@
+'CP131.PeakWriter.Materialized.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.PeakWriter.retained_native_peak' depends on axioms: [propext, Classical.choice, Quot.sound]

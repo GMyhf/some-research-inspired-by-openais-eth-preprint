@@ -1,0 +1,7 @@
+'Paper7.CP131CarrierOrder.SectionQuantifier.signed_no_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.CP131CarrierOrder.SectionQuantifier.chosen_residue_iff_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.CP131CarrierOrder.SectionQuantifier.chosen_physical_word_iff_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

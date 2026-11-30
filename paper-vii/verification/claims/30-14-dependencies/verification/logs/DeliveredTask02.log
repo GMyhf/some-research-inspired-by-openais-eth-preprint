@@ -1,0 +1,4 @@
+'Paper7.DiagonalCompose.package_reply_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.package_reader_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.package_count_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.returns_of_at' depends on axioms: [propext, Classical.choice, Quot.sound]

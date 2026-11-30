@@ -1,0 +1,4 @@
+'Paper7.DiagonalFrontend.NativeOriginalPrefix.isolated_zero' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.NativeOriginalPrefix.original_prefix' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.NativeOriginalPrefix.even_index' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.NativeOriginalPrefix.odd_index' depends on axioms: [propext, Quot.sound]

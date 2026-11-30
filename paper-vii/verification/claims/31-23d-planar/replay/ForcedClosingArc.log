@@ -1,0 +1,2 @@
+'CP131.ForcedClosingArc.used' depends on axioms: [Quot.sound]
+'CP131.ForcedClosingArc.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

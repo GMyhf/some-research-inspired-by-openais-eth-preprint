@@ -1,0 +1,4 @@
+'Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.clippedMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.clipBind' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.raw_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.enabled_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.endpointCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.cyclesPaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.Shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.table_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.parsimonious' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

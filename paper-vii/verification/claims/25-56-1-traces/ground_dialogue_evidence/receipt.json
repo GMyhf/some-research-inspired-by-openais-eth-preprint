@@ -1,0 +1,41 @@
+{
+  "module": "CP131.GroundDialogueTrace",
+  "source": "implementation/task05/CP131/GroundDialogueTrace.lean",
+  "source_sha256": "3af16373ae4cbb743ee99bffc49df8cb0c7329b496f8d98f1d6b075a39ae98f3",
+  "dependencies": {
+    "Paper7.RegionDemandGroundPlayed": "6cb6efbe4c10ff508972b7533f6bbe0394a5d5a931dad6578a9bf66185a623d6"
+  },
+  "exit_code": 0,
+  "seconds": 109.38,
+  "passed": true,
+  "object_sha256": "0d8c958a133f21430ba2577715ad434efc0e4138e2173c8fbf3fffc1420f8e80",
+  "log_sha256": "6578923d2b3d7411791777b4c9018583b345df88d405956ec8a5017c86df841a",
+  "command": [
+    "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "--root=/workspace/scratch/a11ea640889f/implementation/task05",
+    "-o",
+    "/workspace/scratch/a11ea640889f/verification/dev/lib/CP131/GroundDialogueTrace.olean",
+    "/workspace/scratch/a11ea640889f/implementation/task05/CP131/GroundDialogueTrace.lean"
+  ],
+  "provenance": "compiled_in_this_task",
+  "lean_version": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "manifest_sha256": "d1208145605d20579ecc91977126e7647e0216a3f7b7d2b9a55d33d040bcd0b8",
+  "explicit_axiom_results": {
+    "CP131.GroundDialogueTrace.DirectCall": [],
+    "CP131.GroundDialogueTrace.immediate": [],
+    "CP131.GroundDialogueTrace.DirectCall.row": [],
+    "CP131.GroundDialogueTrace.rows_sublist": [],
+    "CP131.GroundDialogueTrace.expected": [
+      "propext"
+    ],
+    "CP131.GroundDialogueTrace.played": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "original_build_receipt_sha256": "90c89acaab4e7d8d974a3b1386baef484c61c8dde6aa692b9285a71b7104256e"
+}

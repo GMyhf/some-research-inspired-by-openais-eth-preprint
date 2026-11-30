@@ -1,0 +1,3 @@
+'Paper7.DiagonalCompose.MeasuredEdges.slotId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.MeasuredEdges.originalEvenCloneId' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.MeasuredEdges.measuredRow' depends on axioms: [propext, Classical.choice, Quot.sound]

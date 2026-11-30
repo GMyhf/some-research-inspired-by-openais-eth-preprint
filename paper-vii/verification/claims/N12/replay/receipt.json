@@ -1,0 +1,1528 @@
+{
+  "inputs": {
+    "zip_sha256": "9cb479f6e397ad1c69688d1d54b05edb022caf8691de7362a8e9fa3f5c509c0a",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "lean": "4.24.0"
+  },
+  "initial_project_objects": 0,
+  "compiled_frozen_modules": 65,
+  "compiled_new_modules": 3,
+  "main_target": [
+    "CP131.N12GuardedTests"
+  ],
+  "first_build": {
+    "compiled": 67,
+    "reused": 0
+  },
+  "audit_build": {
+    "compiled": 1,
+    "reused": 67
+  },
+  "records": [
+    {
+      "module": "Paper7.FinitePrecisionNewton",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionNewton.lean",
+      "source_sha256": "cbd773fc1921241c5e545ec032e0f4135d6afd035e78fd0a6435296976e76831",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 19.933,
+      "passed": true,
+      "object_sha256": "b79ce8d9e5f237d37bd8d9d0fbdf591b229318799ffac2c8af43d6bbf5c48e84",
+      "log_sha256": "e7239000bd39154676ebdc5aa15d35d5a84fb6b4e77c52ea0f2a8ea546299253",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionNewton.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionNewton.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "PrecisionAlgebra",
+      "source": "baseline/paper7/formal/Legacy/PrecisionAlgebra.lean",
+      "source_sha256": "31b1426923bd002bc164ae0e1c3e603989ebae0c22e4117f6cb3c72bb8235181",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 13.253,
+      "passed": true,
+      "object_sha256": "fc7c5d4c718d97c8e7f9892fe8cd4e092f26af81523ab6e96e72792f33cd48e1",
+      "log_sha256": "667bee5ccd92c1c90c64cb8616a12513893baa6461dab11013d2f57054f3fbe8",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/PrecisionAlgebra.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy/PrecisionAlgebra.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCells",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCells.lean",
+      "source_sha256": "6d419ceb46986d93098fb2e159cd290321d5cc5443bf900e3408eb1883924eca",
+      "dependencies": {
+        "Paper7.FinitePrecisionNewton": "b79ce8d9e5f237d37bd8d9d0fbdf591b229318799ffac2c8af43d6bbf5c48e84",
+        "PrecisionAlgebra": "fc7c5d4c718d97c8e7f9892fe8cd4e092f26af81523ab6e96e72792f33cd48e1"
+      },
+      "exit_code": 0,
+      "seconds": 24.702,
+      "passed": true,
+      "object_sha256": "6d959963d6c4c56b0721ea1e05d32dea8554239dffd761be8367478700e08030",
+      "log_sha256": "b09ca4af7fab0b5f4163c18c64e417d70c5d556a2f0ae37b1c00f57ab6a80487",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCells.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCells.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionWord",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionWord.lean",
+      "source_sha256": "fbb5fa33f5fc6aac0180751a9ceffe72fdc4d8be4a02e6cff4801a2144ff134e",
+      "dependencies": {
+        "Paper7.FinitePrecisionNewton": "b79ce8d9e5f237d37bd8d9d0fbdf591b229318799ffac2c8af43d6bbf5c48e84"
+      },
+      "exit_code": 0,
+      "seconds": 12.322,
+      "passed": true,
+      "object_sha256": "ed3bda27f90589bf19447a3d4750469a1bf36d27a6fe7c559591a732c030228f",
+      "log_sha256": "7b892facccc4c3e3ee2e7f414ff1518e8e1a0557b6a8fe33257be7f9dc212826",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionWord.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionWord.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPath",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPath.lean",
+      "source_sha256": "34382c888489fad1204aaf50c74cbe1e687fdc20648c136777ff22b15637bfd3",
+      "dependencies": {
+        "Paper7.FinitePrecisionCells": "6d959963d6c4c56b0721ea1e05d32dea8554239dffd761be8367478700e08030",
+        "Paper7.FinitePrecisionWord": "ed3bda27f90589bf19447a3d4750469a1bf36d27a6fe7c559591a732c030228f"
+      },
+      "exit_code": 0,
+      "seconds": 18.006,
+      "passed": true,
+      "object_sha256": "2c981f932ded2a0c33d01deb151eb99cb49efa0856ea6f102dc227da7a0a2c28",
+      "log_sha256": "ad92d93ef832a733f720a64261f9f7db5f4218e98c99f5032f16de4bbfbfb685",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPath.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPath.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionObservable",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionObservable.lean",
+      "source_sha256": "c2a993e8f7ec4fdb28184b69d96edd0d5504d4377f5a57c0241aabc3f5b9c483",
+      "dependencies": {
+        "Paper7.FinitePrecisionPath": "2c981f932ded2a0c33d01deb151eb99cb49efa0856ea6f102dc227da7a0a2c28"
+      },
+      "exit_code": 0,
+      "seconds": 26.073,
+      "passed": true,
+      "object_sha256": "1b38b3b777d9d1bbeaea0fa6162e33f32bd90faaf7931a87fc1d23b090be96f7",
+      "log_sha256": "a27cbd3934612a39454f5513b4a23c99d8229579135f55e25138f41b62dd4786",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionObservable.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionObservable.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionSparse",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionSparse.lean",
+      "source_sha256": "c24e06be176acee7f1d86c8fb823c988365822f7cd4dfd821f7af57a2f75b786",
+      "dependencies": {
+        "Paper7.FinitePrecisionObservable": "1b38b3b777d9d1bbeaea0fa6162e33f32bd90faaf7931a87fc1d23b090be96f7"
+      },
+      "exit_code": 0,
+      "seconds": 34.304,
+      "passed": true,
+      "object_sha256": "9ef4b3715f42a3c3fef1619e8adcca5511b177850ec26995d50a860d480138c9",
+      "log_sha256": "3ac55e51855d3ea20c53541dc79868f463fb54cbadafd7a7614779e1ab9adb96",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionSparse.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionSparse.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionSparseBounds",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionSparseBounds.lean",
+      "source_sha256": "992bb0df7996e160bdf1e420565c6cf6f5dfc070653cb064fdbe2a1c839723b3",
+      "dependencies": {
+        "Paper7.FinitePrecisionSparse": "9ef4b3715f42a3c3fef1619e8adcca5511b177850ec26995d50a860d480138c9"
+      },
+      "exit_code": 0,
+      "seconds": 25.879,
+      "passed": true,
+      "object_sha256": "ce269edd7c9e4de21489a03a64257be685bcdb6baaef57c0475e13bccd1fe844",
+      "log_sha256": "b27dc5426b154b6832def8f8d4b2edb791cd1392ff4dc3367e1922a3fd704631",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionSparseBounds.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionSparseBounds.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "TruncatedProbeMenu",
+      "source": "baseline/paper7/formal/Legacy/TruncatedProbeMenu.lean",
+      "source_sha256": "af41b9cf8f44d55c2264ef52dbd4ee77a7eadf7c6a15ced2be3de3ddd76342a6",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 18.908,
+      "passed": true,
+      "object_sha256": "3f3b9318a3b1ba2418a71a29b4bf9cc27cd4e123e1d62b5ae5416ef74e6b4416",
+      "log_sha256": "943f8d63552e9b50b940456a1e2e76d66a5d96073725d8f49bffb51e9ad6935c",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/TruncatedProbeMenu.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy/TruncatedProbeMenu.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionEffective",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionEffective.lean",
+      "source_sha256": "052f83922b75c41084d4018c54de180637942a1c01a68df58b26256fd216d273",
+      "dependencies": {
+        "Paper7.FinitePrecisionWord": "ed3bda27f90589bf19447a3d4750469a1bf36d27a6fe7c559591a732c030228f"
+      },
+      "exit_code": 0,
+      "seconds": 24.402,
+      "passed": true,
+      "object_sha256": "ae0b41c218d54ff7dbaea4c1fcff87c25a2b8101c3a0d2a149021bcdb0ac5b4d",
+      "log_sha256": "23269cd33e46a28a0a8365ca00b5006aaca8130a7fe263394e7f54340bafc15d",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionEffective.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionEffective.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPromiseBase",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPromiseBase.lean",
+      "source_sha256": "91c29171c123ee72af0ee5d16e4e49a1dfa5fab3cc37332a9aa6c22c40ef6772",
+      "dependencies": {
+        "TruncatedProbeMenu": "3f3b9318a3b1ba2418a71a29b4bf9cc27cd4e123e1d62b5ae5416ef74e6b4416",
+        "Paper7.FinitePrecisionEffective": "ae0b41c218d54ff7dbaea4c1fcff87c25a2b8101c3a0d2a149021bcdb0ac5b4d"
+      },
+      "exit_code": 0,
+      "seconds": 22.835,
+      "passed": true,
+      "object_sha256": "3763fe81c7e93b317f7f696778bd3ebec9d1d366c706004216e1f22b210d9820",
+      "log_sha256": "921deb6c7f55bc5c34105e6f8fc059254de485be2ea3ddf7a8d64d331271f36f",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPromiseBase.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPromiseBase.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPromiseStages",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPromiseStages.lean",
+      "source_sha256": "50bc266dc0350466f69dffca9507caba0d9ba2fdbfe24fdcf734386659ddf633",
+      "dependencies": {
+        "Paper7.FinitePrecisionPromiseBase": "3763fe81c7e93b317f7f696778bd3ebec9d1d366c706004216e1f22b210d9820"
+      },
+      "exit_code": 0,
+      "seconds": 20.191,
+      "passed": true,
+      "object_sha256": "d87d241fcd94da30918483847e14f617fe032cb44a7b428dedef1c3d00c47d70",
+      "log_sha256": "f74994261cc35d16802555c20a6737063cb18b09d90ed0e65172583a5d359a83",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPromiseStages.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPromiseStages.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPromiseTerminal",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPromiseTerminal.lean",
+      "source_sha256": "0997afc52dee9e6ff9defab755685e3141d8c78a3cbb79586cea011fa5433aba",
+      "dependencies": {
+        "Paper7.FinitePrecisionPromiseStages": "d87d241fcd94da30918483847e14f617fe032cb44a7b428dedef1c3d00c47d70"
+      },
+      "exit_code": 0,
+      "seconds": 22.595,
+      "passed": true,
+      "object_sha256": "6e440f885631c73643bfd31356cc00a77f35dd09645eba24dd5146142f0764c7",
+      "log_sha256": "03403301fb4c3d18d944430aeaa52638bebb68301a00f349a9f12833eb4afaf2",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPromiseTerminal.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPromiseTerminal.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPromiseConductor",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPromiseConductor.lean",
+      "source_sha256": "547335696011ecb6b1f25a7b7ee496a340d7dd88032f719d1c62c90a2454d412",
+      "dependencies": {
+        "Paper7.FinitePrecisionPromiseTerminal": "6e440f885631c73643bfd31356cc00a77f35dd09645eba24dd5146142f0764c7"
+      },
+      "exit_code": 0,
+      "seconds": 5.609,
+      "passed": true,
+      "object_sha256": "705fc30e910b4763ceca27540e32e36d1f912aa8c23401b3a0867edac76ced48",
+      "log_sha256": "1ea775f2ec56c40ee63064a63d3f7aa2501420e30c795acf0faee6285043710b",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPromiseConductor.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPromiseConductor.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPromisePID",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPromisePID.lean",
+      "source_sha256": "7ee626c1ff455e4547acb2652770cb51961afe5ec287f36193b7e73683f81842",
+      "dependencies": {
+        "Paper7.FinitePrecisionPromiseConductor": "705fc30e910b4763ceca27540e32e36d1f912aa8c23401b3a0867edac76ced48"
+      },
+      "exit_code": 0,
+      "seconds": 20.22,
+      "passed": true,
+      "object_sha256": "9904e27a5a4c9524ac658292d45be0f44b827f0196d3fb177754cf4f4602e526",
+      "log_sha256": "d0aca6d03196ca1e33b6aa9ba63e9e74720a279001c55f1659845d2a0e7d2247",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPromisePID.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPromisePID.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCorrelatedDegree",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedDegree.lean",
+      "source_sha256": "ca0f2ed743d8e50a90c66ec8392c9a4066aecb0829a638c2895b9acd79ffaeab",
+      "dependencies": {
+        "Paper7.FinitePrecisionSparseBounds": "ce269edd7c9e4de21489a03a64257be685bcdb6baaef57c0475e13bccd1fe844",
+        "Paper7.FinitePrecisionPromisePID": "9904e27a5a4c9524ac658292d45be0f44b827f0196d3fb177754cf4f4602e526"
+      },
+      "exit_code": 0,
+      "seconds": 15.573,
+      "passed": true,
+      "object_sha256": "d41df6d3f5ec7ec72e98ebdde3002e5720bc8c195fe56f29a4165681144de6ec",
+      "log_sha256": "dd64f1565a20dea6ac6c8f95ad2771e14345c2728d0dd2d95280d9da3bd4df1e",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCorrelatedDegree.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedDegree.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionNativeContent",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionNativeContent.lean",
+      "source_sha256": "2265980ec27ce7213145c9cd7ac9bc395f2ee6ef774186bfdd7a4b6e92d0c175",
+      "dependencies": {
+        "Paper7.FinitePrecisionWord": "ed3bda27f90589bf19447a3d4750469a1bf36d27a6fe7c559591a732c030228f"
+      },
+      "exit_code": 0,
+      "seconds": 9.046,
+      "passed": true,
+      "object_sha256": "4b3b733011e049509a6fc94b62b8db5972832e7833b989e0817f497f46dda304",
+      "log_sha256": "b7345fb42fa33b8796fbcea1a443c08c368198f64d376ed52ecf99b27859c057",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionNativeContent.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionNativeContent.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionNativeProbes",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionNativeProbes.lean",
+      "source_sha256": "5f00fea15fbb9857765bbb3f92a17ec6b3f22c791f1e1ec71a437f64d87a53f1",
+      "dependencies": {
+        "Paper7.FinitePrecisionWord": "ed3bda27f90589bf19447a3d4750469a1bf36d27a6fe7c559591a732c030228f"
+      },
+      "exit_code": 0,
+      "seconds": 7.526,
+      "passed": true,
+      "object_sha256": "4009e2db0a51bce9fbeeb3feda4b7bbf00a850063d00cd69ed34336cd0db5a04",
+      "log_sha256": "d19a4afe29e62c704ecda369608f1ded199fc1dc03fcc94d82e6cafc28f207d5",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionNativeProbes.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionNativeProbes.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionNativeKernel",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionNativeKernel.lean",
+      "source_sha256": "fb01c9a63ce17f0b11971002100dff4a4087972cbe4a6abddc5b70189971d3c5",
+      "dependencies": {
+        "Paper7.FinitePrecisionNativeContent": "4b3b733011e049509a6fc94b62b8db5972832e7833b989e0817f497f46dda304",
+        "Paper7.FinitePrecisionNativeProbes": "4009e2db0a51bce9fbeeb3feda4b7bbf00a850063d00cd69ed34336cd0db5a04",
+        "Paper7.FinitePrecisionPromiseBase": "3763fe81c7e93b317f7f696778bd3ebec9d1d366c706004216e1f22b210d9820"
+      },
+      "exit_code": 0,
+      "seconds": 6.079,
+      "passed": true,
+      "object_sha256": "cca29016dc2b3370b46301b46142f92c0413551bb2b23acd8db0f09f8617db8a",
+      "log_sha256": "ab96068bc152ac75b49d29932a39fcb674af1c452b95d0d4df1fda9fc4cdf5bd",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionNativeKernel.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionNativeKernel.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionNativeCrossing",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionNativeCrossing.lean",
+      "source_sha256": "2fe20cce7def40f1d9f81f772f88679a557e0d455e71dad7d77359ce23b0fd7c",
+      "dependencies": {
+        "Paper7.FinitePrecisionNativeKernel": "cca29016dc2b3370b46301b46142f92c0413551bb2b23acd8db0f09f8617db8a",
+        "Paper7.FinitePrecisionPromisePID": "9904e27a5a4c9524ac658292d45be0f44b827f0196d3fb177754cf4f4602e526"
+      },
+      "exit_code": 0,
+      "seconds": 13.343,
+      "passed": true,
+      "object_sha256": "ebbb9ed06bf7708d99bab2e06ee1211415dcf4cf5e9b1650c1f409c6d6b8f77f",
+      "log_sha256": "b3289dfff68456608ad9c78ba73447fc571b70adf9105f070b55de272a626880",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionNativeCrossing.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionNativeCrossing.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.CapacityPatterns",
+      "source": "baseline/paper7/formal/Paper7/CapacityPatterns.lean",
+      "source_sha256": "4dacd398a3f6ebf6bb1089505689c800b71591ed85a320e6e88e112052bf0b6c",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 17.726,
+      "passed": true,
+      "object_sha256": "822a096057b7338c5d0195ad1c20a92924804c1b322133d3927694ceefd680dc",
+      "log_sha256": "46c45759c2cc31f718cc5f3c0d1c14da6bfdcaa114c03d087d6899d93f26cee4",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/CapacityPatterns.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/CapacityPatterns.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCorrelatedLattice",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedLattice.lean",
+      "source_sha256": "029d626611a68de36ab0186a048fda7785c2d1128f66693b68e64b6ccfe33bb4",
+      "dependencies": {
+        "Paper7.FinitePrecisionNativeCrossing": "ebbb9ed06bf7708d99bab2e06ee1211415dcf4cf5e9b1650c1f409c6d6b8f77f",
+        "Paper7.CapacityPatterns": "822a096057b7338c5d0195ad1c20a92924804c1b322133d3927694ceefd680dc"
+      },
+      "exit_code": 0,
+      "seconds": 12.273,
+      "passed": true,
+      "object_sha256": "afe3be564b44e925e22032ff8a4f68c00b3d8867d700e91b3d01e7a602fc1add",
+      "log_sha256": "195e219c29eb428ce2f9581e656460bec750949fc716764d351c34d3a810a467",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCorrelatedLattice.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedLattice.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCorrelatedCompose",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedCompose.lean",
+      "source_sha256": "b499e97916b3904229c4989767ccfd143ee615615101b2bc41a190168f1a5405",
+      "dependencies": {
+        "Paper7.FinitePrecisionCorrelatedDegree": "d41df6d3f5ec7ec72e98ebdde3002e5720bc8c195fe56f29a4165681144de6ec",
+        "Paper7.FinitePrecisionCorrelatedLattice": "afe3be564b44e925e22032ff8a4f68c00b3d8867d700e91b3d01e7a602fc1add"
+      },
+      "exit_code": 0,
+      "seconds": 6.635,
+      "passed": true,
+      "object_sha256": "50e29dc60e9f9b0e06fa447ac97eb851dfd8105b28841e3f26366b5081daabe7",
+      "log_sha256": "399b84bd557044a0bf641c41fa8b689d623f99840b60648da7622057029dfcd9",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCorrelatedCompose.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedCompose.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCorrelatedPhases",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedPhases.lean",
+      "source_sha256": "a099ea15f2ac56946d473356d34fbe68e19354e72f7dff0afc7627b3e1db6a29",
+      "dependencies": {
+        "Paper7.FinitePrecisionCorrelatedCompose": "50e29dc60e9f9b0e06fa447ac97eb851dfd8105b28841e3f26366b5081daabe7"
+      },
+      "exit_code": 0,
+      "seconds": 8.596,
+      "passed": true,
+      "object_sha256": "784d709365fe7ab778eba9abbb60aa806d0150a060379f947bd0c753c17574e3",
+      "log_sha256": "9a08c5074c28173db884dea4310aec3cd2b90ffb99b8f8fceeac21d40d34bd69",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCorrelatedPhases.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedPhases.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCorrelatedSchedule",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedSchedule.lean",
+      "source_sha256": "3b72cdffb8b46434472bc9540ddac7a1de46d55605fad2ee04cc0a9b9eaf7555",
+      "dependencies": {
+        "Paper7.FinitePrecisionCorrelatedPhases": "784d709365fe7ab778eba9abbb60aa806d0150a060379f947bd0c753c17574e3"
+      },
+      "exit_code": 0,
+      "seconds": 32.757,
+      "passed": true,
+      "object_sha256": "350a9cc3f577300320cbe5a75578d4cc8f77e9977ee492f551003733267f59c1",
+      "log_sha256": "bab59b03f7c85182ab807f90db40276e290e25768ca5ab79741fe060dfc6eb95",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCorrelatedSchedule.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedSchedule.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "FermatQuotient",
+      "source": "baseline/paper7/formal/Legacy/FermatQuotient.lean",
+      "source_sha256": "9eeaa3165e5f39ca62ee6004e06a951db2a8784e0723f2abd9cbd2d1cacc4e48",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 11.886,
+      "passed": true,
+      "object_sha256": "6fe8cef1796c4257500124418e67815d088aadc9038a9bc875140b8f0fbdb0f5",
+      "log_sha256": "64bf87499a917898b972b11754258e25c26a05c154b2ee6d346e4f2559a3fe20",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/FermatQuotient.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy/FermatQuotient.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "HenselInverse",
+      "source": "baseline/paper7/formal/Legacy/HenselInverse.lean",
+      "source_sha256": "20ac0d55978a7323021f186b61d157f310d2532d8c07421c26d5946c5ae3949a",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 13.75,
+      "passed": true,
+      "object_sha256": "0b7da70f188e8a9fb0d59cb96bd6e102236b2dcf69afd2e9e7edd7ff9e1ab532",
+      "log_sha256": "65d60ee02c912546899c1a1e8bdafb8c70fd35304bc0ec48cefe4e1cd59a7598",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/HenselInverse.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy/HenselInverse.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionChart",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionChart.lean",
+      "source_sha256": "05ec5ce62bde4627232a42167f0a13ae5db36b7ae2c1190558183fef08c78a46",
+      "dependencies": {
+        "FermatQuotient": "6fe8cef1796c4257500124418e67815d088aadc9038a9bc875140b8f0fbdb0f5",
+        "HenselInverse": "0b7da70f188e8a9fb0d59cb96bd6e102236b2dcf69afd2e9e7edd7ff9e1ab532"
+      },
+      "exit_code": 0,
+      "seconds": 20.105,
+      "passed": true,
+      "object_sha256": "beb32e2e6066c78b90c2698af2d54b1e4b6409e352f70bc18e965ee37d25b643",
+      "log_sha256": "5dc3a9b03f91d16bcaad16c74b117ede4b2c771c5f8a8d0d6ee3f6a340915293",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionChart.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionChart.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionSchedule",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionSchedule.lean",
+      "source_sha256": "53e61245ce59a71475a75672d800a7894ad9e867f43dae8351ac892e79449ead",
+      "dependencies": {
+        "Paper7.FinitePrecisionChart": "beb32e2e6066c78b90c2698af2d54b1e4b6409e352f70bc18e965ee37d25b643",
+        "Paper7.FinitePrecisionPath": "2c981f932ded2a0c33d01deb151eb99cb49efa0856ea6f102dc227da7a0a2c28"
+      },
+      "exit_code": 0,
+      "seconds": 17.652,
+      "passed": true,
+      "object_sha256": "a45c9b06accf69ac1d5864c8d8f1185cc17d359bc3179fee8bc03fa180e35ed2",
+      "log_sha256": "0fbfc036acee273e5899dca3b1786024b8ebce9275615244e4a703c3542ee93e",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionSchedule.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionSchedule.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionDepth",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionDepth.lean",
+      "source_sha256": "328f93c2c92329700d687e7616108a7c71885dd3d2369240864be640781205f9",
+      "dependencies": {
+        "Paper7.FinitePrecisionSchedule": "a45c9b06accf69ac1d5864c8d8f1185cc17d359bc3179fee8bc03fa180e35ed2"
+      },
+      "exit_code": 0,
+      "seconds": 18.131,
+      "passed": true,
+      "object_sha256": "1989882f4dd329366a34bca733922f5fd13c3f6ec1009bfd246182d107020ac2",
+      "log_sha256": "bea97f1fb5afde6d127ef6b296faf4842e8d730491c17b044ed53bd8e994877b",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionDepth.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionDepth.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionTradeoff",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionTradeoff.lean",
+      "source_sha256": "c70385ccf65c6f16a34f7a419f5785e3df2eb302af82742fa072b247e0c19e2c",
+      "dependencies": {
+        "Paper7.FinitePrecisionDepth": "1989882f4dd329366a34bca733922f5fd13c3f6ec1009bfd246182d107020ac2"
+      },
+      "exit_code": 0,
+      "seconds": 11.233,
+      "passed": true,
+      "object_sha256": "b5a4bf0621416878562735fa1cc61177ca2d60fe577606ddb52fae9baba8bbd6",
+      "log_sha256": "c975199dfcf6ba218fbb2959cd8d4634b91529625871a9c0fad8f3499520e5d0",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionTradeoff.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionTradeoff.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPathPrices",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPathPrices.lean",
+      "source_sha256": "81f1282ffd8402b7332b20f63f7ce251c55af0e7e0bfd93bed886987e55617bd",
+      "dependencies": {
+        "Paper7.FinitePrecisionTradeoff": "b5a4bf0621416878562735fa1cc61177ca2d60fe577606ddb52fae9baba8bbd6"
+      },
+      "exit_code": 0,
+      "seconds": 9.522,
+      "passed": true,
+      "object_sha256": "16163b6f4574d4017f15e8b0653f3241475f4c692a75edf68ac6b080c3a18e7a",
+      "log_sha256": "26035a1ca2e2cd00a91a92ddaeaf0a35c9c971e7c5b89a6e6ac78f86df32d7fa",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPathPrices.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPathPrices.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionActiveWidths",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionActiveWidths.lean",
+      "source_sha256": "a81fd63104ecbfab290d693fa446bed79d12b86655e7a8441e007fe64886746b",
+      "dependencies": {
+        "Paper7.FinitePrecisionPathPrices": "16163b6f4574d4017f15e8b0653f3241475f4c692a75edf68ac6b080c3a18e7a",
+        "Paper7.FinitePrecisionEffective": "ae0b41c218d54ff7dbaea4c1fcff87c25a2b8101c3a0d2a149021bcdb0ac5b4d"
+      },
+      "exit_code": 0,
+      "seconds": 14.722,
+      "passed": true,
+      "object_sha256": "130a5ef89233b999264053e705efa35074fd53cef74255f9ac2ca57483822b95",
+      "log_sha256": "1cd82f8ae2cee34b201f8de2b6fa44a6f2e6641960796c19feda7747035a52c6",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionActiveWidths.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionActiveWidths.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionControlledCells",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionControlledCells.lean",
+      "source_sha256": "4a85b2bf66361b13bd0cafcdaeb28a29e9ba6bc8d20e8c02c6d8650bb8e4b847",
+      "dependencies": {
+        "Paper7.FinitePrecisionCorrelatedSchedule": "350a9cc3f577300320cbe5a75578d4cc8f77e9977ee492f551003733267f59c1",
+        "Paper7.FinitePrecisionActiveWidths": "130a5ef89233b999264053e705efa35074fd53cef74255f9ac2ca57483822b95"
+      },
+      "exit_code": 0,
+      "seconds": 59.391,
+      "passed": true,
+      "object_sha256": "6c6f05948bc5db7297c90d72ecc1e39729e1f5cc4d08c992010d709dbbc142d4",
+      "log_sha256": "5be3e7222e3fa567a34b58a7e2a368831b34525d48ca53de3e53fdbf4af08bba",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionControlledCells.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionControlledCells.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraOddLocal",
+      "source": "baseline/paper7/formal/Paper7/AlgebraOddLocal.lean",
+      "source_sha256": "d7ba33dac35d2a01ca0cb4f995fa83afcad7b16a0106aac4ddb64e6c4e404ab0",
+      "dependencies": {
+        "Paper7.FinitePrecisionNativeCrossing": "ebbb9ed06bf7708d99bab2e06ee1211415dcf4cf5e9b1650c1f409c6d6b8f77f"
+      },
+      "exit_code": 0,
+      "seconds": 87.366,
+      "passed": true,
+      "object_sha256": "ee96c31959a142e298f1a5c0ba9cac1fb07637fd15501801bed7af2f9e61b864",
+      "log_sha256": "cc0b7b973b3f65dc834348d1f6334505f0c0916c9c8a7c392b7a875515940762",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraOddLocal.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraOddLocal.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "HermiteJetTransport",
+      "source": "baseline/paper7/formal/Legacy/HermiteJetTransport.lean",
+      "source_sha256": "c4ecc3cfc8f0c1c328fb9cbf47d65a45720e02d7b92d5adf75858fdb66895357",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 97.735,
+      "passed": true,
+      "object_sha256": "3d78a5d89e6345b63f004930efb3aa1600cd5cb7183f2d9f77a133dc30733b17",
+      "log_sha256": "3b770404b253dd06c348335c155e904184b937a0db5fcc0ae1cbd309ddeb966e",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/HermiteJetTransport.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy/HermiteJetTransport.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.MainHermite",
+      "source": "baseline/paper7/formal/Paper7/MainHermite.lean",
+      "source_sha256": "ee52130be6b49a0495c77dce8587b04b729588ba4c40fb2f6707bbd88b5d5c4b",
+      "dependencies": {
+        "HermiteJetTransport": "3d78a5d89e6345b63f004930efb3aa1600cd5cb7183f2d9f77a133dc30733b17"
+      },
+      "exit_code": 0,
+      "seconds": 49.087,
+      "passed": true,
+      "object_sha256": "d5141ad410fed61658c11a74c4e5018cecc938acf4ecfed58e4365cc14402e1f",
+      "log_sha256": "83189cf5de9d34fb2fda41b15f94fc92855e54f757bdcbf2460dfd86f4d18cee",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/MainHermite.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/MainHermite.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.MainHermiteAlgebra",
+      "source": "baseline/paper7/formal/Paper7/MainHermiteAlgebra.lean",
+      "source_sha256": "5674387e26d16b2904de184e31f5d8a4cbf63a5094c28ee450cdb9db4e84e7fa",
+      "dependencies": {
+        "Paper7.MainHermite": "d5141ad410fed61658c11a74c4e5018cecc938acf4ecfed58e4365cc14402e1f"
+      },
+      "exit_code": 0,
+      "seconds": 53.076,
+      "passed": true,
+      "object_sha256": "3be528e31d187bff99d8135dcb347be76d4817aa1f48703cf31828b37225650e",
+      "log_sha256": "fb9d7911555cbf5397729e0d5c7faafd1f8b3d43670c80bc0b10c8279eb7ba02",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/MainHermiteAlgebra.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/MainHermiteAlgebra.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraTaperedOrigin",
+      "source": "baseline/paper7/formal/Paper7/AlgebraTaperedOrigin.lean",
+      "source_sha256": "5e306183c25db2d00c7125d1a33fc0b99ab2fcf83215c94ee9417c01b75e2d10",
+      "dependencies": {
+        "Paper7.MainHermiteAlgebra": "3be528e31d187bff99d8135dcb347be76d4817aa1f48703cf31828b37225650e",
+        "Paper7.FinitePrecisionNativeProbes": "4009e2db0a51bce9fbeeb3feda4b7bbf00a850063d00cd69ed34336cd0db5a04"
+      },
+      "exit_code": 0,
+      "seconds": 102.185,
+      "passed": true,
+      "object_sha256": "b652a27b7788c55e63d40a22afbe62f0c094e0c7ec65fae1f27a7355c2e055fc",
+      "log_sha256": "a2f799c5c72cc46c5f58382d930f3532f2f40a577e086cf4dd8d585663380f27",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraTaperedOrigin.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraTaperedOrigin.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraHermiteBasis",
+      "source": "baseline/paper7/formal/Paper7/AlgebraHermiteBasis.lean",
+      "source_sha256": "be0e113fff9da26312a85896b442b048e2483b25757c97ec094b2fff4b56621a",
+      "dependencies": {
+        "Paper7.AlgebraTaperedOrigin": "b652a27b7788c55e63d40a22afbe62f0c094e0c7ec65fae1f27a7355c2e055fc"
+      },
+      "exit_code": 0,
+      "seconds": 54.716,
+      "passed": true,
+      "object_sha256": "af68b805b26837196cb1e900e239cecad993446c2cb16ced4dc7392db905da05",
+      "log_sha256": "e1a4efa7663aaa1af0a5da72a7af95c1255c18af61b6ac2265401be489ccb54a",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraHermiteBasis.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraHermiteBasis.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraHermitePole",
+      "source": "baseline/paper7/formal/Paper7/AlgebraHermitePole.lean",
+      "source_sha256": "a916db9c3e4051b23235e6817748ff9ef271a5eaa837ca2b10b2795ae22344b4",
+      "dependencies": {
+        "Paper7.FinitePrecisionNativeKernel": "cca29016dc2b3370b46301b46142f92c0413551bb2b23acd8db0f09f8617db8a"
+      },
+      "exit_code": 0,
+      "seconds": 59.259,
+      "passed": true,
+      "object_sha256": "c2e7b10c083ee6033ef1038459deba26de96b98d13f5dda9ff321e9b8c8e802a",
+      "log_sha256": "27b8a0d0e6962059841fc05f3c35ca50d36ed3b315a3fe62076d1bfde3272329",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraHermitePole.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraHermitePole.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraDyadicHistogram",
+      "source": "baseline/paper7/formal/Paper7/AlgebraDyadicHistogram.lean",
+      "source_sha256": "b47d2cb52e13578431e01971c41b0d647330974032de554fd732f011b3910b2e",
+      "dependencies": {
+        "Paper7.AlgebraHermitePole": "c2e7b10c083ee6033ef1038459deba26de96b98d13f5dda9ff321e9b8c8e802a"
+      },
+      "exit_code": 0,
+      "seconds": 27.485,
+      "passed": true,
+      "object_sha256": "ec761696157fa35397c9f5f94e4994707241256b4ac582180c0c16fe51ca762d",
+      "log_sha256": "ca5065c08415d5df285255f2028d85f33bd37c42fb4ea1c4dad72b74ac1d92ed",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraDyadicHistogram.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraDyadicHistogram.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "NativeEscape",
+      "source": "baseline/paper7/formal/Legacy/NativeEscape.lean",
+      "source_sha256": "89ce4ee59dd35a6095d2eae05236fbb8fc8cc8aac7112c5bcca7047ed9b6d3e0",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 10.143,
+      "passed": true,
+      "object_sha256": "b946c9f52422556e9e14d0d5f61eb97fbb07c2b2bdc650d5958ceec857002a72",
+      "log_sha256": "f24ece36ee757f38e0f08988d9c2317ba9dee2455908c8c99f519a283f73e866",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/NativeEscape.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy/NativeEscape.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionNativePackets",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionNativePackets.lean",
+      "source_sha256": "1585a3082738bacccf7b367dc99e95dd30eefc39863378d923120b5e46f64c48",
+      "dependencies": {
+        "NativeEscape": "b946c9f52422556e9e14d0d5f61eb97fbb07c2b2bdc650d5958ceec857002a72",
+        "Paper7.FinitePrecisionNativeKernel": "cca29016dc2b3370b46301b46142f92c0413551bb2b23acd8db0f09f8617db8a"
+      },
+      "exit_code": 0,
+      "seconds": 23.346,
+      "passed": true,
+      "object_sha256": "7dd161133a4df5af5dce72e8d658a077d3b654ecb82f11e628e4a402df11570d",
+      "log_sha256": "92c5650611efbe0a5b7a86233a99110cb870c120f8c07cb6c2ae772d151d34f4",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionNativePackets.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionNativePackets.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraTaperedMesh",
+      "source": "baseline/paper7/formal/Paper7/AlgebraTaperedMesh.lean",
+      "source_sha256": "5277fb83a690c6c6485ecdc252081e916c1c0a5e4d718781425c4ac88b656135",
+      "dependencies": {
+        "Paper7.AlgebraHermitePole": "c2e7b10c083ee6033ef1038459deba26de96b98d13f5dda9ff321e9b8c8e802a",
+        "Paper7.FinitePrecisionNativePackets": "7dd161133a4df5af5dce72e8d658a077d3b654ecb82f11e628e4a402df11570d"
+      },
+      "exit_code": 0,
+      "seconds": 46.819,
+      "passed": true,
+      "object_sha256": "3035ba8ea970fe025c2ca90d1a16d6fd9bf1082526dd18d9b6db867f67e13a71",
+      "log_sha256": "2ab17bf2618a374482f3dc426ef4d64df62427919441fe8e4d14a747df5aff54",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraTaperedMesh.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraTaperedMesh.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraTaperedLoss",
+      "source": "baseline/paper7/formal/Paper7/AlgebraTaperedLoss.lean",
+      "source_sha256": "e4db92686b51aed69fef2bac574f5b3673f9a9847b3e7ad7439a18474d5b277b",
+      "dependencies": {
+        "Paper7.AlgebraDyadicHistogram": "ec761696157fa35397c9f5f94e4994707241256b4ac582180c0c16fe51ca762d",
+        "Paper7.AlgebraTaperedMesh": "3035ba8ea970fe025c2ca90d1a16d6fd9bf1082526dd18d9b6db867f67e13a71"
+      },
+      "exit_code": 0,
+      "seconds": 110.652,
+      "passed": true,
+      "object_sha256": "235b9adf00628567052f2619a82651b9dea1f7fa9c562e0e11dc9cce24e88593",
+      "log_sha256": "70bbbf1d2f45deb5f9f58ae0e4b8106adae8aa67701540cc55c3a8dcb7215198",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraTaperedLoss.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraTaperedLoss.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraIntegralChart",
+      "source": "baseline/paper7/formal/Paper7/AlgebraIntegralChart.lean",
+      "source_sha256": "9c1f85b2d4bf301f8a7e72b242875cd8b635f4828d36c9f5fc4375ca7afce3d8",
+      "dependencies": {
+        "Paper7.AlgebraHermiteBasis": "af68b805b26837196cb1e900e239cecad993446c2cb16ced4dc7392db905da05",
+        "Paper7.AlgebraTaperedLoss": "235b9adf00628567052f2619a82651b9dea1f7fa9c562e0e11dc9cce24e88593",
+        "Paper7.FinitePrecisionNativeCrossing": "ebbb9ed06bf7708d99bab2e06ee1211415dcf4cf5e9b1650c1f409c6d6b8f77f"
+      },
+      "exit_code": 0,
+      "seconds": 70.286,
+      "passed": true,
+      "object_sha256": "71d3a42ed121d4adf928a0f9db7a17debc63d267f1194aaf98a5f4c4d7f5d246",
+      "log_sha256": "e83d4aac4c42f97a9e3b9312391974c475a28a49a93cec4d1ab3fcd2f17d3e8a",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraIntegralChart.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraIntegralChart.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraPrecisionBudget",
+      "source": "baseline/paper7/formal/Paper7/AlgebraPrecisionBudget.lean",
+      "source_sha256": "c9410e59a981b7b861b6b7d57a2cdc2684464ee0b9676033bc4e849ab493b094",
+      "dependencies": {
+        "Paper7.AlgebraOddLocal": "ee96c31959a142e298f1a5c0ba9cac1fb07637fd15501801bed7af2f9e61b864",
+        "Paper7.AlgebraIntegralChart": "71d3a42ed121d4adf928a0f9db7a17debc63d267f1194aaf98a5f4c4d7f5d246"
+      },
+      "exit_code": 0,
+      "seconds": 39.205,
+      "passed": true,
+      "object_sha256": "fd0eec0d22bdd835796cb6ce7f67e194d6dcff0d40dcf293c04be8427ce7effa",
+      "log_sha256": "c2e1795190cb7711cae78482832b3a1c7c4a95abcbbd8026599a358f0711ab06",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraPrecisionBudget.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraPrecisionBudget.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraNativeRowPoles",
+      "source": "baseline/paper7/formal/Paper7/AlgebraNativeRowPoles.lean",
+      "source_sha256": "ecf9f3debbad481dea916bd9f3b01c7ab59ca809f1b00af450b918092a38e1c4",
+      "dependencies": {
+        "Paper7.AlgebraPrecisionBudget": "fd0eec0d22bdd835796cb6ce7f67e194d6dcff0d40dcf293c04be8427ce7effa"
+      },
+      "exit_code": 0,
+      "seconds": 25.595,
+      "passed": true,
+      "object_sha256": "578cbfa904090b6393ab4a5a0d487ba54c33a4f980fedb0f908e54b19da0f21f",
+      "log_sha256": "7b4291f46bd83b103322870c50bfa0bf766ac65d2242520e50ed2af385dbaaa0",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraNativeRowPoles.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraNativeRowPoles.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionRationalContinuity",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionRationalContinuity.lean",
+      "source_sha256": "d50da1bcd632cbef7895d42fc51a4412c7222f6c89730acca814c28712a11973",
+      "dependencies": {
+        "Paper7.FinitePrecisionCorrelatedDegree": "d41df6d3f5ec7ec72e98ebdde3002e5720bc8c195fe56f29a4165681144de6ec",
+        "Paper7.AlgebraNativeRowPoles": "578cbfa904090b6393ab4a5a0d487ba54c33a4f980fedb0f908e54b19da0f21f"
+      },
+      "exit_code": 0,
+      "seconds": 30.643,
+      "passed": true,
+      "object_sha256": "159c9b7c5464435abbe9a367bc16ed0d3b3c35fa3cdb4c63aab5cc12676eee5d",
+      "log_sha256": "07f203a037e84b7bb585f4616b5a8cc8ae09a3a72081984ebbf73ddb8016b3ff",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionRationalContinuity.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionRationalContinuity.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionBinomialPolynomial",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionBinomialPolynomial.lean",
+      "source_sha256": "63b637e0000a0132ecf43ee085471d8ffa7b01ad518e761cbffeef67b7132910",
+      "dependencies": {
+        "Paper7.FinitePrecisionCorrelatedCompose": "50e29dc60e9f9b0e06fa447ac97eb851dfd8105b28841e3f26366b5081daabe7"
+      },
+      "exit_code": 0,
+      "seconds": 38.813,
+      "passed": true,
+      "object_sha256": "9904973440e493f46479a5341f85d636e3f6df95a9885690515bd21515412d03",
+      "log_sha256": "5a9f2049c2b32b72b6d0a4e579a7eee6f68b4262186bf9b7b3d1a65eb682b577",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionBinomialPolynomial.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionBinomialPolynomial.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraPermissionModularPolynomial",
+      "source": "baseline/paper7/formal/Paper7/AlgebraPermissionModularPolynomial.lean",
+      "source_sha256": "44f00833bd6e1db049bc361bd230d68a46f4006bb9c83e1a0e9d81b74d0d2a9f",
+      "dependencies": {
+        "Paper7.CapacityPatterns": "822a096057b7338c5d0195ad1c20a92924804c1b322133d3927694ceefd680dc"
+      },
+      "exit_code": 0,
+      "seconds": 48.854,
+      "passed": true,
+      "object_sha256": "710d7925b659ae7fe45fbdf2c2e443a32f75816521abdcc2f3af03aac9459dcb",
+      "log_sha256": "885696798a51ea6ceef8b21c3353b5351f901c804a77c6067cc6d4ffb8e3ca04",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraPermissionModularPolynomial.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraPermissionModularPolynomial.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionDigit",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionDigit.lean",
+      "source_sha256": "52d3741eb9c6c8d5d0b895455c742fa068380bab46b2dac1f85048e1675e0ecc",
+      "dependencies": {
+        "Paper7.FinitePrecisionPath": "2c981f932ded2a0c33d01deb151eb99cb49efa0856ea6f102dc227da7a0a2c28"
+      },
+      "exit_code": 0,
+      "seconds": 88.794,
+      "passed": true,
+      "object_sha256": "13195c8b7dc0f0153c51464de61eacdd974fb9458091649b4de5659431fc6dbf",
+      "log_sha256": "a339fa07f556ab4c6907d3eda697c001920fc2d89d97423b583dfc15c08c6856",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionDigit.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionDigit.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCyclic",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCyclic.lean",
+      "source_sha256": "7860fa1130fdb3a5a832fa1aaa94332aa461c2461a39f2f319830035c26fbe8f",
+      "dependencies": {
+        "Paper7.FinitePrecisionDigit": "13195c8b7dc0f0153c51464de61eacdd974fb9458091649b4de5659431fc6dbf"
+      },
+      "exit_code": 0,
+      "seconds": 41.817,
+      "passed": true,
+      "object_sha256": "65c018272d65f0978d0b51ce7861c8bef53c1405a16aab7fd18c33ded0e3c185",
+      "log_sha256": "16015c725b9fcd6bd1df62d78c4d4622ccc2a3cfce725b40a49361f9362c6057",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCyclic.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCyclic.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionAugmentation",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionAugmentation.lean",
+      "source_sha256": "cb91756c011b61fbe900f30878ffd72d8541b38b70b2b3e7ded2c14d204e3471",
+      "dependencies": {
+        "Paper7.FinitePrecisionCyclic": "65c018272d65f0978d0b51ce7861c8bef53c1405a16aab7fd18c33ded0e3c185"
+      },
+      "exit_code": 0,
+      "seconds": 111.155,
+      "passed": true,
+      "object_sha256": "3636a86bfa962b3d9027811bb3fe6330471424e973f588173147b249ed15c9bf",
+      "log_sha256": "c42d2c5452f10a58b4b5023c76adf2148267ac25d64cced0af5c2e00e248b4ee",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionAugmentation.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionAugmentation.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.AlgebraPermissionModularWord",
+      "source": "baseline/paper7/formal/Paper7/AlgebraPermissionModularWord.lean",
+      "source_sha256": "631a0c07858f8b83f722f1cf5782a559c14c3f2a437100a70b9b1362f052b97c",
+      "dependencies": {
+        "Paper7.AlgebraPermissionModularPolynomial": "710d7925b659ae7fe45fbdf2c2e443a32f75816521abdcc2f3af03aac9459dcb",
+        "Paper7.FinitePrecisionAugmentation": "3636a86bfa962b3d9027811bb3fe6330471424e973f588173147b249ed15c9bf"
+      },
+      "exit_code": 0,
+      "seconds": 233.595,
+      "passed": true,
+      "object_sha256": "0be799e67e561309791524e9fba3d086f977c589c5e81b18d713f9f85c33dbc7",
+      "log_sha256": "5ff296de43401bf8fb59345f63290909da3fc2d1636d18ff94bbba72e3317d12",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/AlgebraPermissionModularWord.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/AlgebraPermissionModularWord.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionPeriodicPolynomial",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionPeriodicPolynomial.lean",
+      "source_sha256": "15aa11005307752a1bbe9d14167707109681035ea910e21bce0c2436a7fedafc",
+      "dependencies": {
+        "Paper7.FinitePrecisionRationalContinuity": "159c9b7c5464435abbe9a367bc16ed0d3b3c35fa3cdb4c63aab5cc12676eee5d",
+        "Paper7.FinitePrecisionBinomialPolynomial": "9904973440e493f46479a5341f85d636e3f6df95a9885690515bd21515412d03",
+        "Paper7.AlgebraPermissionModularWord": "0be799e67e561309791524e9fba3d086f977c589c5e81b18d713f9f85c33dbc7"
+      },
+      "exit_code": 0,
+      "seconds": 306.361,
+      "passed": true,
+      "object_sha256": "cd5a562a9e6c5a42db1416109698dfd9ff74139f4b2011ef2508b94ff5863433",
+      "log_sha256": "fe6ede67f89cd88e6501e15710a739d9669df1557ff19dab4aed7a42b12764a0",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionPeriodicPolynomial.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionPeriodicPolynomial.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionJointIndicator",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionJointIndicator.lean",
+      "source_sha256": "3716f04c26ad86a956802bf39691009ef3441caed7526ce5abed08510e329d5f",
+      "dependencies": {
+        "Paper7.FinitePrecisionPeriodicPolynomial": "cd5a562a9e6c5a42db1416109698dfd9ff74139f4b2011ef2508b94ff5863433"
+      },
+      "exit_code": 0,
+      "seconds": 233.578,
+      "passed": true,
+      "object_sha256": "a1bd7e53da61988e05c950b32596478aa17f53d871ff93c3b63bdf5cedbed8b6",
+      "log_sha256": "d31ccae8474eaa51063a59499835273ad724a59b11d51ad83dcb68618fa3b28f",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionJointIndicator.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionJointIndicator.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionControlledDegree",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionControlledDegree.lean",
+      "source_sha256": "022f1ea1b3d6ff8805dd88af27458462a7f81cf9a17ce4d7e079babfecaa36c6",
+      "dependencies": {
+        "Paper7.FinitePrecisionControlledCells": "6c6f05948bc5db7297c90d72ecc1e39729e1f5cc4d08c992010d709dbbc142d4",
+        "Paper7.FinitePrecisionJointIndicator": "a1bd7e53da61988e05c950b32596478aa17f53d871ff93c3b63bdf5cedbed8b6"
+      },
+      "exit_code": 0,
+      "seconds": 135.726,
+      "passed": true,
+      "object_sha256": "3eeb369abf3102df789c733ba6af39b49ca9f205c42936773352601a86b3149e",
+      "log_sha256": "8632a1abc6e8a19e1738543c1de7dc596346df989351b12033cb1e4c036f3a6d",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionControlledDegree.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionControlledDegree.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionControlledBasis",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionControlledBasis.lean",
+      "source_sha256": "4fe0882925abb609fbe8902509d6be0e210274234b5498c6c0414fe90997c773",
+      "dependencies": {
+        "Paper7.FinitePrecisionControlledDegree": "3eeb369abf3102df789c733ba6af39b49ca9f205c42936773352601a86b3149e"
+      },
+      "exit_code": 0,
+      "seconds": 111.406,
+      "passed": true,
+      "object_sha256": "e760b44502f938fe91e2af0882bd1ee8dfe351e25e3574c704280e2b26a5108c",
+      "log_sha256": "7d72c3a2a31e2b51c80d6aae66ae542524d30bea36260ead2afc7b1c2237436d",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionControlledBasis.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionControlledBasis.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionControlledProgram",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionControlledProgram.lean",
+      "source_sha256": "7ae3ddf3284897d78e6af84a88806996d7140b734827e2dc53745cbf81401225",
+      "dependencies": {
+        "Paper7.FinitePrecisionControlledBasis": "e760b44502f938fe91e2af0882bd1ee8dfe351e25e3574c704280e2b26a5108c"
+      },
+      "exit_code": 0,
+      "seconds": 124.314,
+      "passed": true,
+      "object_sha256": "e65e8914d372a9bf6eb668a4f06497af56879b65f98f62344d2ac04a2f41ff6f",
+      "log_sha256": "d0882c8dd9e1bbaf8cc929be6cfe77572f4bed3ed5ce896a5f880f01b30ca094",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionControlledProgram.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionControlledProgram.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionControlledGrowth",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionControlledGrowth.lean",
+      "source_sha256": "687e8c76582bb07929eac09242e3ad3817d6b0294a07b4ce45b4168e8b3b4c2b",
+      "dependencies": {
+        "Paper7.FinitePrecisionControlledProgram": "e65e8914d372a9bf6eb668a4f06497af56879b65f98f62344d2ac04a2f41ff6f"
+      },
+      "exit_code": 0,
+      "seconds": 268.566,
+      "passed": true,
+      "object_sha256": "cfc7a17082d71a63a96d4fe93b1c62280006c6a89c994ef501848cf5c441824d",
+      "log_sha256": "cd90afc67253aabe195a4ad632ede0d17a31b10b8dc166ddb9b3da5f189d99b3",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionControlledGrowth.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionControlledGrowth.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionCorrelatedMatrix",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedMatrix.lean",
+      "source_sha256": "ab6e7d500ac87eb64dbe991708144cdc737987e5daab25feacc5fc13e6ef5522",
+      "dependencies": {
+        "Paper7.FinitePrecisionCorrelatedSchedule": "350a9cc3f577300320cbe5a75578d4cc8f77e9977ee492f551003733267f59c1"
+      },
+      "exit_code": 0,
+      "seconds": 277.558,
+      "passed": true,
+      "object_sha256": "4d2834891ffcb376b6b1408c1acea6215f0411e70f0bf8f704cef461c09275a9",
+      "log_sha256": "ed089080bf5a4a28a3d235cd86b29ffaa4367afdcad2672d465ea31c0f2a5da9",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionCorrelatedMatrix.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionCorrelatedMatrix.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "IntegralOutputTransfer",
+      "source": "baseline/paper7/formal/Legacy/IntegralOutputTransfer.lean",
+      "source_sha256": "c461c69a0a6b3ba8d3b3e688351ee5a6dce56da43ae2ae72d839b7a29485c577",
+      "dependencies": {},
+      "exit_code": 0,
+      "seconds": 334.956,
+      "passed": true,
+      "object_sha256": "a60399bf001f79b9a47dd72083b7df1ea92e261e1b3ae8558bb6bbd1b7acac25",
+      "log_sha256": "a96b0d42bd20e3c1462e7a3a0d396c3538fae0dea573b6bb5a41fb2c4b2a165b",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/IntegralOutputTransfer.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Legacy/IntegralOutputTransfer.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "Paper7.FinitePrecisionControlledMatrix",
+      "source": "baseline/paper7/formal/Paper7/FinitePrecisionControlledMatrix.lean",
+      "source_sha256": "d4e76f7362d8576830dba6b51f06fabe90355b88a7eb766c48af06b1ef276b74",
+      "dependencies": {
+        "Paper7.FinitePrecisionControlledGrowth": "cfc7a17082d71a63a96d4fe93b1c62280006c6a89c994ef501848cf5c441824d",
+        "Paper7.FinitePrecisionCorrelatedMatrix": "4d2834891ffcb376b6b1408c1acea6215f0411e70f0bf8f704cef461c09275a9",
+        "IntegralOutputTransfer": "a60399bf001f79b9a47dd72083b7df1ea92e261e1b3ae8558bb6bbd1b7acac25"
+      },
+      "exit_code": 0,
+      "seconds": 142.185,
+      "passed": true,
+      "object_sha256": "1448aafb60cbad1e7cb4aeafe4d1a07b844a6cd08e3098823b1cc4ac5d02274d",
+      "log_sha256": "5c0ac1d62d46ce03c0623a24ec7aaa218e6abf6d5c0c273952ee646fc1f20d96",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/baseline/paper7/formal",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/Paper7/FinitePrecisionControlledMatrix.olean",
+        "/workspace/scratch/a11ea640889f/baseline/paper7/formal/Paper7/FinitePrecisionControlledMatrix.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "CP131.N12Guarded",
+      "source": "implementation/task01/CP131/N12Guarded.lean",
+      "source_sha256": "df92c53646c38b6997b0037dc1279ece93aa6294a70aa3e9ae3008567cb45234",
+      "dependencies": {
+        "Paper7.FinitePrecisionControlledMatrix": "1448aafb60cbad1e7cb4aeafe4d1a07b844a6cd08e3098823b1cc4ac5d02274d"
+      },
+      "exit_code": 0,
+      "seconds": 72.554,
+      "passed": true,
+      "object_sha256": "6b83d94f4dcac82d30debcc87c83c6a4dd856506ff170f4432109a301392d917",
+      "log_sha256": "66c3793bd187fc7bd61e7f41a3a629b325b1609854209ea9cc82550cd3a47ae0",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/implementation/task01",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/CP131/N12Guarded.olean",
+        "/workspace/scratch/a11ea640889f/implementation/task01/CP131/N12Guarded.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "CP131.N12GuardedTests",
+      "source": "implementation/task01/CP131/N12GuardedTests.lean",
+      "source_sha256": "d81278b19f9b56177455848f739f9a86564f462a0063fd878f12195eb1248d6c",
+      "dependencies": {
+        "CP131.N12Guarded": "6b83d94f4dcac82d30debcc87c83c6a4dd856506ff170f4432109a301392d917"
+      },
+      "exit_code": 0,
+      "seconds": 71.432,
+      "passed": true,
+      "object_sha256": "dd2f45a6d2bd73418f6d813278856d626961356dc6cafe949c9fdb3c6f49105f",
+      "log_sha256": "1846cb53972dfe555c3efa56989d23718501a81ec369a2f717fc1037cb41dd3a",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/implementation/task01",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/CP131/N12GuardedTests.olean",
+        "/workspace/scratch/a11ea640889f/implementation/task01/CP131/N12GuardedTests.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    },
+    {
+      "module": "CP131.N12Audit",
+      "source": "implementation/task01/CP131/N12Audit.lean",
+      "source_sha256": "7044afc3000512909c5bf57d1925dc2b1b00b01b3479f25fc2dae0de9183ec60",
+      "dependencies": {
+        "CP131.N12GuardedTests": "dd2f45a6d2bd73418f6d813278856d626961356dc6cafe949c9fdb3c6f49105f"
+      },
+      "exit_code": 0,
+      "seconds": 15.587,
+      "passed": true,
+      "object_sha256": "b4d88b80b59924d5228ad4313ebdc071c2ff30ad82bc43de72f4cefa3954af82",
+      "log_sha256": "6d9feefe997b416d42c07a466f456383e93c6ac31730ff7f9c33368defbcad22",
+      "command": [
+        "/workspace/scratch/cef6a52f8c8d/runtime/lean-4.24.0-linux/bin/lean",
+        "-DwarningAsError=true",
+        "--root=/workspace/scratch/a11ea640889f/implementation/task01",
+        "-o",
+        "/workspace/scratch/a11ea640889f/implementation/task01/.fullreplay/lib/CP131/N12Audit.olean",
+        "/workspace/scratch/a11ea640889f/implementation/task01/CP131/N12Audit.lean"
+      ],
+      "provenance": "compiled_in_this_task"
+    }
+  ]
+}

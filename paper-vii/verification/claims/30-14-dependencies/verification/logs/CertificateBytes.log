@@ -1,0 +1,2 @@
+'Paper7.DiagonalFrontend.CertificateBytes.numbers_roundtrip' depends on axioms: [propext]
+'Paper7.DiagonalFrontend.CertificateBytes.unpack' depends on axioms: [propext, Quot.sound]

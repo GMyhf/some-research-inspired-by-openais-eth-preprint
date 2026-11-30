@@ -1,0 +1,5 @@
+'CP131.PeakWriter.numerator_high_of_nonzero' does not depend on any axioms
+'CP131.PeakWriter.clock_of_canonical_numerator' depends on axioms: [propext, Quot.sound]
+'CP131.PeakWriter.zero_numerator_never_forces_width' depends on axioms: [propext]
+'CP131.PeakWriter.projected_divisor' depends on axioms: [propext]
+'CP131.PeakWriter.clock_of_blank_binary_write' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'CP131.ActualDivision.DenseEvent.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Receiver.selected_dense_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Receiver.hit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.physical_write_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

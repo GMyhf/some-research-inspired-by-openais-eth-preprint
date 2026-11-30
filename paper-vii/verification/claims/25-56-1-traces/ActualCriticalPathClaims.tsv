@@ -1,0 +1,8 @@
+正文或工单要求	Lean 声明	模型及边界
+同一输入地址上的实际请求路径	ActualCriticalPath.Visits，.time，.rate	原 Code，依实际回复选续算，按本次发生的请求列表取最大子费，维持原系数与指数
+完整地址、出现次数、方向、先后和没有免费访问	ActualCriticalPath.offset，.offset_strict，.locateAt，.OnRun，.Visits.onRun	原 Housing.Linked 的局部机器转移，每个序号有确切时间，子调用与返回均在同一根运行及同一父区间
+在同次普通机运行传递原时间、空间、停机和结果	ActualCriticalPath.housing	原 Housing 与原局部工作、调用次数、空间、终止等前提，不要求输入外部路径
+重复同址的完整费用	ActualCriticalPath.duplicate_fee	任意指定完整地址连续调用两次，两次控制进入、返回及两次子调用费用均计入
+全合法子费用向实访费用的逆推	StageInterfaceCounterexample.no_actual_bound	确证数值 Stage 前件不足，未断言冻结 Dynamic.d4a 强命题为假
+两节点的一带机区别实际早停与同址重复	AdaptiveCriticalPathExample.queries_true，.queries_false，.fees，.first_and_second，.early_stop	原 Code 物理 Housing 链接，输入地址位为真时调用一次，为假时调用同一完整地址两次
+

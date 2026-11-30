@@ -1,0 +1,5 @@
+'Paper7.DiagonalCompose.reader_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.reader_file_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.diagonal_from_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.counted_execution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.counted_joint_execution' depends on axioms: [propext, Classical.choice, Quot.sound]

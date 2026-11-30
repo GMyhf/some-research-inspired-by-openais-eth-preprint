@@ -1,0 +1,167 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib_commit": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "manifest_sha256": "d1208145605d20579ecc91977126e7647e0216a3f7b7d2b9a55d33d040bcd0b8",
+  "scope": "These three newly authored modules were compiled by Lean against existing frozen dependency objects. The logged checks are the explicit #print axioms declarations.",
+  "flags": [
+    "-DwarningAsError=true"
+  ],
+  "records": [
+    {
+      "module": "CP131.ActualCriticalPath",
+      "source_sha256": "8977de080cbcb66f23dfd7aea9156262285fb20d537db483b52623eec089c16c",
+      "object_sha256": "741a411d8aba3cd61cfbdb166355d94a65f77cc7fb520eadc6d486d12ca75f70",
+      "log_sha256": "c797cf9b3d5e923e2b1d7564ba6750c441dd28859d494552bc4fd1936b5703da",
+      "exit_code": 0,
+      "checked": {
+        "Paper7.RegionHierarchy.ActualCriticalPath.Visits": [],
+        "Paper7.RegionHierarchy.ActualCriticalPath.Visits.allowed": [],
+        "Paper7.RegionHierarchy.ActualCriticalPath.time": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.rate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.offset": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.offset_strict": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.duplicate_fee": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.locateAt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.OnRun": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.Visits.onRun": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.ActualCriticalPath.housing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CP131.StageInterfaceCounterexample",
+      "source_sha256": "351d41acf8a6592315f8b2c2711090a13243b0dc02fb5466b1cbb695e12963f6",
+      "object_sha256": "809faba30ddc1abfb599513c328179d781b6367bb142a491abbfea94cb057a1f",
+      "log_sha256": "16b31c4e86f0344c6b913b129fcc95a7505bb0ad522c4f9ef49500d2b44cae4e",
+      "exit_code": 0,
+      "checked": {
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.dag": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.width": [],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.pins": [],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.waitSteps": [],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.no_queries": [],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.work": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.program": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.real_fee": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.privateCap": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.scalarStage": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.all_legal_stage": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.local_heights": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.only_root": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.StageInterfaceCounterexample.no_actual_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CP131.AdaptiveCriticalPathExample",
+      "source_sha256": "b4f7b3d00092ee241e8dba5b38c1270b210154a892d6a8695fca40d4be044612",
+      "object_sha256": "0a4d89cd31cad11256666cee2076267642e17fca6b61cea22811635bb6718412",
+      "log_sha256": "0ac47888ae97fc20da10722deaa43283df645f82b2d55a3b28a46278d1577242",
+      "exit_code": 0,
+      "checked": {
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.adaptive": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.leaf_reply": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.leaf_fee": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.queries_true": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.queries_false": [
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.fees": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.machine": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.one_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.linked": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.first_and_second": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Paper7.RegionHierarchy.AdaptiveCriticalPathExample.early_stop": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  ]
+}

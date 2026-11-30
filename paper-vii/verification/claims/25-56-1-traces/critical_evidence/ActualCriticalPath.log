@@ -1,0 +1,11 @@
+'Paper7.RegionHierarchy.ActualCriticalPath.Visits' does not depend on any axioms
+'Paper7.RegionHierarchy.ActualCriticalPath.Visits.allowed' does not depend on any axioms
+'Paper7.RegionHierarchy.ActualCriticalPath.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.RegionHierarchy.ActualCriticalPath.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.RegionHierarchy.ActualCriticalPath.offset' depends on axioms: [propext]
+'Paper7.RegionHierarchy.ActualCriticalPath.offset_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.RegionHierarchy.ActualCriticalPath.duplicate_fee' depends on axioms: [propext, Quot.sound]
+'Paper7.RegionHierarchy.ActualCriticalPath.locateAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.RegionHierarchy.ActualCriticalPath.OnRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.RegionHierarchy.ActualCriticalPath.Visits.onRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.RegionHierarchy.ActualCriticalPath.housing' depends on axioms: [propext, Classical.choice, Quot.sound]

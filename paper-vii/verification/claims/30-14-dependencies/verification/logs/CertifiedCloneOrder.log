@@ -1,0 +1,5 @@
+'Paper7.DiagonalFrontend.CertifiedCloneOrder.checks' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedCloneOrder.fiber_legal' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedCloneOrder.same_fibers' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedCloneOrder.print_bit_identical' depends on axioms: [propext, Quot.sound]
+'Paper7.DiagonalFrontend.CertifiedCloneOrder.invalid_cannot_emit' depends on axioms: [propext, Quot.sound]

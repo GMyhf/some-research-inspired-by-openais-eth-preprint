@@ -1,0 +1,7 @@
+'CP131.ActualDivision.Tests.unused_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Tests.discard_only_trivial_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Tests.zero_output_recertified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Tests.empty_has_no_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CP131.ActualDivision.Tests.free_sender_read_not_recertifiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

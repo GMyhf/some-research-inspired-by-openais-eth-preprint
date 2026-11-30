@@ -1,0 +1,4 @@
+'Paper7.DiagonalCompose.MeasuredSchedule.unary_emitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.MeasuredSchedule.originalField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.MeasuredSchedule.width_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.MeasuredSchedule.fields' depends on axioms: [propext, Classical.choice, Quot.sound]

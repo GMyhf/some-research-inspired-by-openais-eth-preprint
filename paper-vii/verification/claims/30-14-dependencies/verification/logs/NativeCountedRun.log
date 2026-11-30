@@ -1,0 +1,1 @@
+'Paper7.DiagonalCompose.exact_direct_lucas' depends on axioms: [propext, Classical.choice, Quot.sound]

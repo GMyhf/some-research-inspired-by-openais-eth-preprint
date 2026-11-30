@@ -1,0 +1,17 @@
+manuscript_claim	declaration	module	scope
+§25.56 两个原始字段的可变宽度文件及费用	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.sourceFile	CP131.RawBudget	保留原 Code.write 前缀；字段 bit 长与 unary 定长说明都计入。
+§25.56 两个原始字段的可变宽度文件及费用	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.measuredCost	CP131.RawBudget	保留原 Code.write 前缀；字段 bit 长与 unary 定长说明都计入。
+§25.56 两个原始字段的可变宽度文件及费用	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.chargedLength	CP131.RawBudget	保留原 Code.write 前缀；字段 bit 长与 unary 定长说明都计入。
+§25.56 任意数值、前导零及零宽度读回	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.budgetRoundTrip	CP131.RawBudgetExamples	k<2^r、h<2^s；每个自然数都有足够的 r,s。
+§25.56 任意数值、前导零及零宽度读回	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.pairRoundTrip	CP131.RawBudgetExamples	k<2^r、h<2^s；每个自然数都有足够的 r,s。
+§25.56 原 fixed-width bare 文件的信息丢失	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.fixedWidthCollision	CP131.RawBudgetFrame	w=4,g=1,B=3 时两个数的三位编码相同。
+§25.56 相同原 bare 输入却有不同规范输出	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.originalCollision	CP131.RawBudgetExamples	同一真实常量门电路上 k=4 与 k=8 截断至4与5。
+§25.56 真实数字段比较与截断	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.clippedMatch	CP131.RawBudget	候选上限受 w+g 或 w 控制，比较扫描全部原宽度。
+§25.56 真实数字段比较与截断	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.clipBind	CP131.RawBudget	候选上限受 w+g 或 w 控制，比较扫描全部原宽度。
+§25.56 真实门文件和两预算串的物理读取	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.frameFromTape	CP131.RawBudgetFrame	从原门与输出指针开始；原始两字段完整，额外尾位有显式处理。
+§25.56 真实门文件和两预算串的物理读取	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.planRead	CP131.RawBudgetFrame	从原门与输出指针开始；原始两字段完整，额外尾位有显式处理。
+§25.56 规范化文件及同机复位	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.listSuffix	CP131.RawBudgetEndpoint	任意表示宽度的合法原输入至原规范 Raw.originalInput；输出头归零。
+§25.56 规范化文件及同机复位	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.listedNormalizer	CP131.RawBudgetEndpoint	任意表示宽度的合法原输入至原规范 Raw.originalInput；输出头归零。
+§25.56 规范化文件及同机复位	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.normalizer	CP131.RawBudgetEndpoint	任意表示宽度的合法原输入至原规范 Raw.originalInput；输出头归零。
+§25.56 完整搜索及全时段空间	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.searchFile	CP131.RawBudgetEndpoint	同机回传 answer；空间 K(N+1)^d，时钟≤(volume(w+g,k)+1)K(N+1)^d。
+§25.56 真实机回归及坏尾拒绝	Paper7.CircuitBlocks.Feedback.Search.Raw.Unbounded.physicalRegressions	CP131.RawBudgetExamples	4097/2049位、零预算、不截断、同有效预算和额外尾零。

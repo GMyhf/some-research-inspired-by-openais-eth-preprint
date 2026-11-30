@@ -1,0 +1,2 @@
+'Paper7.DiagonalFrontend.FiberMatchTape.flag_file' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.FiberMatchTape.find_first' depends on axioms: [propext, Classical.choice, Quot.sound]

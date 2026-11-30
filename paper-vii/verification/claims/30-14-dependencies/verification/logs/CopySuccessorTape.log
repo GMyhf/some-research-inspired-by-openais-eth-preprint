@@ -1,0 +1,2 @@
+'Paper7.DiagonalFrontend.CopySuccessorTape.root_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.CopySuccessorTape.copy_successor' depends on axioms: [propext, Classical.choice, Quot.sound]

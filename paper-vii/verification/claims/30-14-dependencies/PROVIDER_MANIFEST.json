@@ -1,0 +1,1689 @@
+{
+  "entry_module": "CanonicalPacketFullClock",
+  "entry_declaration": "Paper7.DiagonalCompose.ChronologicalConcrete.Packet.bare_packet_count_clock",
+  "provider_module_count": 108,
+  "direct_baseline_imports": 56,
+  "original_object_audit": {
+    "declarations": 1924,
+    "theorems": 1160,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "baseline_inputs": {
+    "Paper7.NativeDfsRootBaseRing": {
+      "obj_sha256": "f2dba0982c2dc22a027bedc11077f1997afcc1edc04aefb443a491d0817ada40"
+    },
+    "Paper7.AlgebraPermissionDiagonalProbeRead": {
+      "obj_sha256": "d5efa36de7be7efcd2842d395589b1d926551458339735262f11fc3a131ecabe"
+    },
+    "Paper7.NativeDfsRootDirectFile": {
+      "obj_sha256": "432a4789170111d334d4639e2de15cad972ccc3ae7d18b9dcf00e0bb47d2e6cf"
+    },
+    "Paper7.AlgebraSeatedWords": {
+      "obj_sha256": "20a9d5273f7443e27a84aa0dee59858875e8870ba0a61c09377a57cfdfca487a"
+    },
+    "Paper7.AlgebraPermissionLucasPort": {
+      "obj_sha256": "47a429c1590bf62950f2e485bf47ef7093ce9868ba0c5328a60a23ec6d493803"
+    },
+    "Paper7.NativeDfsFileCallback": {
+      "obj_sha256": "df717b14ed1bb828d1f4aed2fe5025a560eee4db54343153b490b52fa5fb0156"
+    },
+    "Paper7.AlgebraPermissionIndexedFile": {
+      "obj_sha256": "6962ed230fd16e8f2653c67a2a66c9cb34f560695ccceb503587638dfb0fec2c"
+    },
+    "Paper7.CircuitBlocksBoundaryPlainPlan": {
+      "obj_sha256": "bf56bdbe90d30f1590f29f771156c2eb9f8dbad00b9d522fabc468979e2a8f0f"
+    },
+    "Paper7.CircuitBlocksBoundaryRawHeaders": {
+      "obj_sha256": "be834a834065454ab3c6ec469b943088e453d52f34f109809e690029d0147a74"
+    },
+    "Paper7.NativeGraphRawFrame": {
+      "obj_sha256": "2190d184335fef8b4495cb853484a6b4e0a77bcb75d135ab914e47812751f079"
+    },
+    "Paper7.AlgebraPermissionDiagonalOrder": {
+      "obj_sha256": "9b8c8660c7b303ca694ecb054166cdf6fe1a53a622622c8d2e56a27ac2018b9a"
+    },
+    "Paper7.NativeDfsRawParameterFields": {
+      "obj_sha256": "b8ee3e8e05d9f9a5e8a8162e57b0d5a936a8dda7df94e5b47dda0af138eb0221"
+    },
+    "Paper7.NativeDfsFileTerms": {
+      "obj_sha256": "6860a7d9a065d482e8f745122706f9793d61e9dfe2506a3c81e4627fa0aa09ff"
+    },
+    "Paper7.NativeDfsParameterTuple": {
+      "obj_sha256": "1e6ab4f8af0646548e1dcb47738f1de7059d5950e52cc9705021c28a8ade48c2"
+    },
+    "Paper7.NativeDfsExtensionLeafProduct": {
+      "obj_sha256": "4b0cb88ccb0456cffb3659f41d55af38a3b4894f502121960ab856fbd49a8747"
+    },
+    "Paper7.NativeDfsNumberedField": {
+      "obj_sha256": "2acfc60a5019e006c007c333afd7258ffb028f7240e56c21dd6345428fd3dd17"
+    },
+    "Paper7.NativeDfsOriginalIncidences": {
+      "obj_sha256": "b7c731344d98ac145974c9cb0ae54126d3b77c0f6f27f45d6009003371aa6cf2"
+    },
+    "Paper7.NativeDfsMeasuredIteration": {
+      "obj_sha256": "c532aaaf10ce49fe1b2f8d6940a48857095a2bb337067b1e1688270b0b338018"
+    },
+    "Paper7.NativePublicNumberArithmetic": {
+      "obj_sha256": "564ecc4f129e1c21fe2b42681115651a60b4a2fb3fd99ac7f224dcb06fda0459"
+    },
+    "Paper7.GlobalLayoutCNFPorts": {
+      "obj_sha256": "f2f1dd2f0fd18bbec6eec7a78dff484a3084cff0bf34ec92763b1eb8e1af4fe2"
+    },
+    "Paper7.NativeValueTotalFile": {
+      "obj_sha256": "2597106a3657995b132f86a896a05cfef480b5f4ebf24585ea7b94bfa4d72d2c"
+    },
+    "Std": {
+      "obj_sha256": "4c2742fb32b6ae4d6f57e1c39b3d1eb47aa161dc265be6d1126630e8acfcec3f"
+    },
+    "Paper7.AlgebraPermissionDiagonalSlots": {
+      "obj_sha256": "e142c91ee46cbb177d3a7607667923ea0a68d4f7147e0c6ef03ed9e9e0e07ecb"
+    },
+    "Paper7.NativePhysicalGraphBytes": {
+      "obj_sha256": "760c5f4003cd277cc19f993bc2db98b8110f2465256fb0e81580a5f08909326f"
+    },
+    "Paper7.FinitePrecisionUniversalBits": {
+      "obj_sha256": "a2b914a82901f948d687023553a05107143b7f19a71e5eb2ce115a009011e74b"
+    },
+    "Paper7.NativeDfsRootFrame": {
+      "obj_sha256": "0474f4878030480312be03c7d52bd644195bfca3a5a37d461014de083849b590"
+    },
+    "Mathlib.Data.List.FinRange": {
+      "obj_sha256": "d1ee384833427acec0d0b8b8a7bfb3a0aa13582e03533eceb5ea33c0fd031302"
+    },
+    "Paper7.NativeValueMenuLoop": {
+      "obj_sha256": "9a175cf6f5b42caac1779edcd8e54930c688a86d99f13e32374644b3e3a0f1c0"
+    },
+    "Paper7.OrdinaryMenuFilterFiles": {
+      "obj_sha256": "22ee4759fd0dfac340f2352dfad0d0f740e9191565853893547c3a658352f356"
+    },
+    "Paper7.NativeDfsFileArguments": {
+      "obj_sha256": "2b382d16deae6f408ebe32576fabee9601a75511c701ec2c579c870de1131c0b"
+    },
+    "Paper7.WordClassPhysicalLists": {
+      "obj_sha256": "ee16324391b979526cd3bcfb4de12fb173e03ab85fd0da2438ac1762ac9c4f62"
+    },
+    "Paper7.NativeDfsLeafMaskFile": {
+      "obj_sha256": "1f8554a45103fcc1a73860bb2f790694772cef0a29646c66e32e1a9b3cbcad5b"
+    },
+    "Paper7.NativePhysicalSlotRanks": {
+      "obj_sha256": "f12616acdcfdcc165a25727af9cd29637ef336c4c32cc5ad1112c7e989ca2736"
+    },
+    "Paper7.NativeDfsComparedFields": {
+      "obj_sha256": "e1ed91695cc1902ba737a94ea7ad5d8fc8085160098244f896dabeb7a9c7afe2"
+    },
+    "Paper7.AlgebraPermissionLucasDiagonalFee": {
+      "obj_sha256": "66dc54247301408759164d98b71309bb0fe879af60abd6add89a425af5f1335d"
+    },
+    "Paper7.AlgebraPermissionDiagonalCensus": {
+      "obj_sha256": "82be495bf23b19bbeda85462e7096908b60d57daf96dd3d17ceb93c66037e364"
+    },
+    "Paper7.CircuitLanguageDecoderSession": {
+      "obj_sha256": "50e96a0527ecbe1e9827183e4ba2956d23dcc77534849592580c24a52d4efc3d"
+    },
+    "Paper7.NativePhysicalObservations": {
+      "obj_sha256": "043b916adbbc333d968a497d74bcae25456ae2124cb95e3b0f7d127ae08f0b91"
+    },
+    "Paper7.NativeGraphQueryPortion": {
+      "obj_sha256": "b8df920304de32a3afb66e43b90ce18dff63c6ff3c3e2ac82d1edc6fcfccf9e7"
+    },
+    "Paper7.NativeFamilyAddressBounds": {
+      "obj_sha256": "e5aa0597d002432e15495214142d8b292536f0b57d343e3bbee9f3cebfeb0a6e"
+    },
+    "Paper7.NativeDfsNamedBundle": {
+      "obj_sha256": "4b6804bac825ed1fb8e909547a6b2ba66d48cf4e8537c2e685de1e646c0834b3"
+    },
+    "Paper7.NativeValueCNFHeader": {
+      "obj_sha256": "fe8b52a265cd7ee2fbb17d9281a40b68a786b4cbd10f96d732005d13d4d16ad2"
+    },
+    "Paper7.OrdinaryMenuSpinPredicates": {
+      "obj_sha256": "6b957582fd7000c4e1d431e423a59653437e82ce3d53f74b49f07d1ec6e842e3"
+    },
+    "Paper7.NativeValueCNFRows": {
+      "obj_sha256": "bc966e97b41114d06ecd2853c090713352f63550ec9f68e054c0075fbcf190ed"
+    },
+    "Paper7.AlgebraPermissionLucasPower": {
+      "obj_sha256": "db241e595fcee3e56e741e916f30d1a9bef554995d4e6b903c02e179890007d4"
+    },
+    "Paper7.AlgebraPermissionExposedSliceFile": {
+      "obj_sha256": "e0429e64cc31861ef3e236618632fb5804aec687fe032c64031027986fa3a569"
+    },
+    "Paper7.AlgebraPermissionTransferWordPower": {
+      "obj_sha256": "cb130a4b1140d0ec68e44917c75c980f2f3dffd9f9e65cc5afc6a319dcc96ebf"
+    },
+    "Paper7.AlgebraPermissionTransferLiteral": {
+      "obj_sha256": "41ccf7f8b8589de1db0ee56b341f2349cb6087e8a37a1f7f71da7ff8660f3bca"
+    },
+    "Paper7.AlgebraPermissionTransferReturnedWord": {
+      "obj_sha256": "e364f0f5517857830d29bf0b505abaf34c6cf81c814fdfa11aa9a2a768f48bc4"
+    },
+    "Paper7.NativeBinaryMask": {
+      "obj_sha256": "f32507198da3c23294ad278e8436b2e8afd7fe3d9c9b1d367e3c6f2f6b0995b6"
+    },
+    "Paper7.NativeDfsOriginArity": {
+      "obj_sha256": "fce5fdf361de6491735d9763ba1885be71818c985a3cf9bd744ad03283d14e5e"
+    },
+    "Paper7.CircuitLanguageExactWidthSharpShiftCosts": {
+      "obj_sha256": "87ed7da6d0a04a27e463b45f5372b13ee91a6c354632897de9768ca0b847f942"
+    },
+    "Paper7.NewtonDenseRadix": {
+      "obj_sha256": "af7d2194288a8cf6455a29306f921f0d605d0ea0b7b4aac75641ee4e439e8cdf"
+    },
+    "Paper7.AlgebraPermissionExposedSourceOrdinal": {
+      "obj_sha256": "2f8769cdc5dfd458b0a7055fd46e05514a58359940f64b03a2dd775faa386b0c"
+    },
+    "Paper7.NativeDfsPortWords": {
+      "obj_sha256": "a5d9bbb011c01b323505135ac546c84b63ab453a2a1ec07a9e81a14330b14ab6"
+    },
+    "Paper7.OrdinaryMenuSlotSpins": {
+      "obj_sha256": "6b135092777a421f845edfebda332a90a8e353520646ed58dac8a2ff6c251754"
+    }
+  },
+  "modules": {
+    "ActualOldRowBits": {
+      "source_sha256": "87d432f54d977477e7aa4246e830c839e9b59676d8aec15e75d899f8b191edc8",
+      "object_sha256_in_prior_replay": "6f202fe10db6ee809743c9867eda00a9fd386690a5f4f8e3c97bd83f1f1e801c",
+      "imports": [
+        "ActualOldRowLocator"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ExactOriginalRows_Strict.zip",
+        "sha256": "764742038e734872ec2f8d08761663cdbebd0b43dc6472b97bb675705966f527",
+        "archive_source": "ActualOldRowBits.lean",
+        "archive_object": "ActualOldRowBits.olean"
+      }
+    },
+    "ActualOldRowLocator": {
+      "source_sha256": "a1c306661224efa62ccda53fc2fda8f538470d8dd69e08fc5d07d445134472ae",
+      "object_sha256_in_prior_replay": "fecb923a43a06a57865ee03be46cb2d0c7158b7f7786b5e3b18a218215b2b957",
+      "imports": [
+        "MeasuredInverseFile",
+        "MeasuredFrozenGeometry",
+        "FrozenOriginalClause"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ExactOriginalRows_Strict.zip",
+        "sha256": "764742038e734872ec2f8d08761663cdbebd0b43dc6472b97bb675705966f527",
+        "archive_source": "ActualOldRowLocator.lean",
+        "archive_object": "ActualOldRowLocator.olean"
+      }
+    },
+    "BackendScalar": {
+      "source_sha256": "e872d51bd7bd3305680a911ed89f33083cd6626e7b1721a6ed01c00f57f0105f",
+      "object_sha256_in_prior_replay": "08733b4fcba6a9763ea59de5e114d821d35843d28cc0632dd9490cb7adf1d4a1",
+      "imports": [
+        "Paper7.NativeDfsRootBaseRing"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "b8f05f7c7487cecb1b66a7805efe919b79635f2be5f3240d6c4324a3a9ff99f5"
+    },
+    "BareChronologyCertificate": {
+      "source_sha256": "9f90316b9839cae2b0dd116f8ddaae936e05fec00ef8bebefdc17d3911f5c1b6",
+      "object_sha256_in_prior_replay": "756d20dd5d6083e9bebef9e91880e498eb449c3a4eb13e88ef06fd3df9767711",
+      "imports": [
+        "ActualOldRowBits",
+        "CertificateBytes",
+        "Paper7.NativeValueMenuLoop",
+        "Paper7.NativeValueTotalFile"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_BareChronologicalCertificate_Strict.zip",
+        "sha256": "5fdaa2995a2dcb747f85d55901a3e32513f8188bea25375b0744f5694546322f",
+        "archive_source": "BareChronologyCertificate.lean",
+        "archive_object": "BareChronologyCertificate.olean"
+      }
+    },
+    "CP131.DiagonalNativeBackend": {
+      "source_sha256": "32fbfaab8cfc3c5bd673292f4d945eab6f08ebdbc0d5e084e4f946b4d824387d",
+      "object_sha256_in_prior_replay": "56de8826af5dc8753dbb4438064ab54764cf25f599478324e52774996ff78cb4",
+      "imports": [
+        "CP131.DiagonalReplyClock",
+        "Paper7.NativeDfsRootDirectFile"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status-through-backend.json"
+      },
+      "strict_log_sha256": "db28fc8db376d84bfaa005ea7be2cc7551e32b47b25708cfccb2696cd77857b8"
+    },
+    "CP131.DiagonalPhysicalHeaders": {
+      "source_sha256": "6099432ef36409e333871bc9320051c404f9aaea6431c68460b971ce954965df",
+      "object_sha256_in_prior_replay": "3d571bafd0361fa6286d1077ae4e71e8b0ff88364ef9249e87eb2a352daa811d",
+      "imports": [
+        "CP131.DiagonalRawHeaders",
+        "CP131.DiagonalPublicProgram",
+        "CP131.DiagonalSourceMeasures"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      }
+    },
+    "CP131.DiagonalProgramBounds": {
+      "source_sha256": "e6635e6fe4f8bb6149f9194809f7c13b86e32f4d443da1b198a11b965524a20c",
+      "object_sha256_in_prior_replay": "649c1406900397b7dcab32a26da1068cb29d37ea862865680055978cf9c8b6b3",
+      "imports": [
+        "CP131.DiagonalPublicProgram",
+        "Paper7.NativeFamilyAddressBounds"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      }
+    },
+    "CP131.DiagonalPublicProgram": {
+      "source_sha256": "e213ad78ccb345539c65c6fcfc521cd0468bb9a4b6d038ccaceec3c34b547ed5",
+      "object_sha256_in_prior_replay": "97090cd252434bded2d502e924797d04605a6978cccd54f7504afecccf6e1b08",
+      "imports": [
+        "Paper7.NativePhysicalObservations",
+        "Paper7.NativeGraphRawFrame",
+        "Paper7.NativeGraphQueryPortion"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      }
+    },
+    "CP131.DiagonalRawHeaders": {
+      "source_sha256": "98cd04df50fbf675224e66080738870cbc76b5e898b41f280d84caccf5739317",
+      "object_sha256_in_prior_replay": "4edd89766549dfb157cd22c3f5237b4afb6b51d59975da5d5f04d316bfe96b2a",
+      "imports": [
+        "Paper7.AlgebraPermissionLucasDiagonalFee",
+        "Paper7.AlgebraPermissionDiagonalCensus",
+        "Paper7.AlgebraPermissionIndexedFile",
+        "Paper7.CircuitLanguageDecoderSession"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      }
+    },
+    "CP131.DiagonalReplyClock": {
+      "source_sha256": "4838736f2e2d40ee30700cf68ce28270942faaa29b9ba9d2e67ecc47f940e966",
+      "object_sha256_in_prior_replay": "7b6bacb4c1a1f0f1e5d89ef9fac4815b720ec961a2cbffdc53a3665826ecd364",
+      "imports": [
+        "CP131.DiagonalRawHeaders"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_DiagonalClock_23_StrictNine.zip",
+        "sha256": "65a6b4848cb96804792e6b437a85f27e0db096e2ccf383ac8b42eefa527f801a",
+        "archive_source": "src/CP131/DiagonalReplyClock.lean",
+        "archive_object": "obj/CP131/DiagonalReplyClock.olean"
+      },
+      "strict_log_sha256": "bf6a13fda0fc8bcfc2ff25e25e0f3635515c39863aea102ff521efd8e3b6098e"
+    },
+    "CP131.DiagonalSourceMeasures": {
+      "source_sha256": "f75f0a9ed34729b948c50bb58748a39d1c97fc905ef9f29b45d8cfb633658660",
+      "object_sha256_in_prior_replay": "d6c92aa3b81f6aa99cf42cf133dd1a6b1f30e56ddac157b7da689bd6ded4274b",
+      "imports": [
+        "Paper7.AlgebraPermissionIndexedFile",
+        "Paper7.CircuitBlocksBoundaryPlainPlan",
+        "Paper7.CircuitBlocksBoundaryRawHeaders",
+        "Paper7.NativeGraphRawFrame",
+        "Paper7.AlgebraPermissionDiagonalOrder"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      }
+    },
+    "CP131.DiagonalUniformHeader": {
+      "source_sha256": "0218e28d2f041ef809ca40b8a12f7975bfb66f90aaf4638f7882cb590383946f",
+      "object_sha256_in_prior_replay": "46732484de6c8d290923201d3a0a4ebc182708ea1827c6b51a0420ae8b80b1e6",
+      "imports": [
+        "CP131.DiagonalPhysicalHeaders",
+        "CP131.DiagonalProgramBounds"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      }
+    },
+    "CanonicalPacketBound": {
+      "source_sha256": "2a5e017314c9468c848606a24aa08d9e6887e5c0c63d3ba58a10f873e3c91ecc",
+      "object_sha256_in_prior_replay": "5f547cdcf619da39c288b9236de62fce7d7dbddaa70642250fb6a34d96a14117",
+      "imports": [
+        "ChronologicalEndToEndCloseout",
+        "Paper7.AlgebraPermissionDiagonalProbeRead"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "CP131_CanonicalPacketBound_receipt.json"
+      },
+      "strict_log_sha256": "290a9cd9940751f30c50d7c1bba97b70f9f9cbe07ecf45ec0981dc8d0475f8f0"
+    },
+    "CanonicalPacketExactResidue": {
+      "source_sha256": "7b04754596b2e39d4154daf6f3da76514a867f918c2407e7bb54a7210c2911cc",
+      "object_sha256_in_prior_replay": "eed3ec0d977c3c11dbd1898bd92716618ea192dda7d9e61edf01af4c417bf9ce",
+      "imports": [
+        "CanonicalPacketReceiver",
+        "Paper7.NativeDfsFileCallback"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "CP131_CanonicalPacket_ExactResidue_Strict.json"
+      },
+      "strict_log_sha256": "2b18581d2442ae56a3d447dfe33b289eba3ea18af29f2ed9c4b4e8c690ed0610"
+    },
+    "CanonicalPacketFullClock": {
+      "source_sha256": "a136736fe44ea7267968c2cbbbf525705787ac341c15cd1a53c871737d5949da",
+      "object_sha256_in_prior_replay": "1ddbb1c09042a6d3f155819cb0828d590c34604ecdbc602ab1c0b998e7014bc6",
+      "imports": [
+        "CanonicalPacketExactResidue"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "CP131_CanonicalPacket_FullClock_Strict.json"
+      },
+      "strict_log_sha256": "910d2d5fa58213a149507c182d2832be5c9485699def0625367e9e4116b9201a"
+    },
+    "CanonicalPacketReceiver": {
+      "source_sha256": "c3172f300996995fc8bf2004eaaebf494f2f20394ef0250e656975d1f0824d70",
+      "object_sha256_in_prior_replay": "86e9dd8f13fb8ecdd4ebc816d69bc14b467c3c2cf2f3ab5988fff9a425ac5014",
+      "imports": [
+        "CanonicalPacketBound"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "CP131_CanonicalPacket_ExactResidue_Strict.json"
+      },
+      "strict_log_sha256": "1113e6ba20d55d2b891e7c12284c41882fc90f23e0fca3879700638f2186359a"
+    },
+    "CertificateBytes": {
+      "source_sha256": "0c916c57eb1266ebe3c42537502ca5cd58f65333a5c4e263375e57e064164c9d",
+      "object_sha256_in_prior_replay": "0b7b723cd45bf6afbd6b5af56f3154511195d5fac9b15a28ee2ef200714169c6",
+      "imports": [
+        "FullCloneCertificate"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "SHA256SUMS",
+        "hash_manifest_sha256": "7155378698713993bdf096c7e0fb7920dc6427f022cf778410925963bb35d682",
+        "strict_log_sha256": "f82685fb2924dbe44bdde66dd79a5eb12c8fec39f2e985f6f5dbeffd6cffe13a"
+      },
+      "strict_log_sha256": "f82685fb2924dbe44bdde66dd79a5eb12c8fec39f2e985f6f5dbeffd6cffe13a"
+    },
+    "CertificateCurrentTape": {
+      "source_sha256": "bb10ceaec1041e04f5fe101c27983425646d6abd556226fb7418a43e8c53c7fe",
+      "object_sha256_in_prior_replay": "85ca2803c362b455af4979b5654fbf0cdff58e2410d7389680c26b60faca2778",
+      "imports": [
+        "FiberSuccessorTape",
+        "Paper7.NativePhysicalSlotRanks"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "EXACT_SHA256SUMS",
+        "hash_manifest_sha256": "201a8648869a145c366c5db273aa7657b1713ffa67371fbf1cfccf012b26e20f",
+        "strict_log_sha256": "f1a29e2d762d2854ec789e8d5f454bb15698f28a29e27e4d6d83e573e3c17402"
+      },
+      "strict_log_sha256": "f1a29e2d762d2854ec789e8d5f454bb15698f28a29e27e4d6d83e573e3c17402"
+    },
+    "CertificateOffsets": {
+      "source_sha256": "c4a513536d76f7c8bf7193e53074c2b39644e594e20f2b6fcb6e4e2f008a7406",
+      "object_sha256_in_prior_replay": "4ad157667e19ff3b81319b129adceba4e9c40574ecf7ef071600ccdac6ea98d8",
+      "imports": [
+        "CertificateBytes"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "SHA256SUMS",
+        "hash_manifest_sha256": "7155378698713993bdf096c7e0fb7920dc6427f022cf778410925963bb35d682",
+        "strict_log_sha256": "cbfbe2eba9be9ad8fef5c2ddd23cdda6129d46c87379cacec8b13ef6063ebe60"
+      },
+      "strict_log_sha256": "cbfbe2eba9be9ad8fef5c2ddd23cdda6129d46c87379cacec8b13ef6063ebe60"
+    },
+    "CertificateTapeLookup": {
+      "source_sha256": "0044d12fcaa980b8e9b37079df9c06fc0736d81c4dd4c830e90b96ffd4de4f7c",
+      "object_sha256_in_prior_replay": "bfda845f01e0481c39d143f95373de870eb284178ca31b0d64f7a565b9157268",
+      "imports": [
+        "CertificateBytes",
+        "CertificateOffsets",
+        "Paper7.OrdinaryMenuFilterFiles",
+        "Paper7.NativeDfsFileArguments"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "SHA256SUMS",
+        "hash_manifest_sha256": "7155378698713993bdf096c7e0fb7920dc6427f022cf778410925963bb35d682",
+        "strict_log_sha256": "227643cac7714928179c48f516b080fef6eecc63a91fe01067200c4c449d0e71"
+      },
+      "strict_log_sha256": "227643cac7714928179c48f516b080fef6eecc63a91fe01067200c4c449d0e71"
+    },
+    "CertifiedCloneOrder": {
+      "source_sha256": "3da760c2b8f8af68158c657f146a00f50dfa3850d3fefa7172e4dd8f0d568870",
+      "object_sha256_in_prior_replay": "ac60f20d15b82fdfd6da21887658e1bf46719241ddab3ac599a2e9f9a27667c1",
+      "imports": [
+        "CompactQuery"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "fabd8fec2a9ea10ea282d0e9b75a4f693538671cb52bf7d900439a94ff7bd584"
+    },
+    "CertifiedCycleRows": {
+      "source_sha256": "1de04ed8008928fda171b2d8ab5b0c78873f5468ef6a6f8d49a45e2b611f2e05",
+      "object_sha256_in_prior_replay": "91b0fae3f682b9a11e2fb588031c0ded2d94bf60fdba515c58378a5bd22f1f8e",
+      "imports": [
+        "FullCloneCertificate"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "45a94e054a4d7cec658ed7388767d1b8f4d9c3d8e40d314c7244c8e841730b1d"
+    },
+    "CertifiedFiberExact": {
+      "source_sha256": "b54260b34640d14bfc57ca35e2b51aad37ab206a763efd94b8fc37035c5b0e6e",
+      "object_sha256_in_prior_replay": "282b22946b27216d410a35a0ad6018da909c5ac01b8876ab0a3fde618234538f",
+      "imports": [
+        "CertifiedFiberResult"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "EXACT_SHA256SUMS",
+        "hash_manifest_sha256": "201a8648869a145c366c5db273aa7657b1713ffa67371fbf1cfccf012b26e20f",
+        "strict_log_sha256": "c23d9c67d3828a52bec69ea72aaa73ea977a92db33e3ddb644123737a0ab4db3"
+      },
+      "strict_log_sha256": "c23d9c67d3828a52bec69ea72aaa73ea977a92db33e3ddb644123737a0ab4db3"
+    },
+    "CertifiedFiberResult": {
+      "source_sha256": "165873d7179505f8ff1c3c1cfc67efff27edc093fc5e0ffea328b0688271f0dc",
+      "object_sha256_in_prior_replay": "6ad10db09da5c4c6a0f34e17507d6e0af93d10c431b6ccf55f634061a639198f",
+      "imports": [
+        "CertifiedFiberTape"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "EXACT_SHA256SUMS",
+        "hash_manifest_sha256": "201a8648869a145c366c5db273aa7657b1713ffa67371fbf1cfccf012b26e20f",
+        "strict_log_sha256": "163cc0396a6db465e74504af063963ad3d7800253157b1b2876983d75db1642f"
+      },
+      "strict_log_sha256": "163cc0396a6db465e74504af063963ad3d7800253157b1b2876983d75db1642f"
+    },
+    "CertifiedFiberTape": {
+      "source_sha256": "799cb7e66e377c3308d8a734ffa24c4d5e0b754664bf818bd1b12fd5901534cd",
+      "object_sha256_in_prior_replay": "f590a1d17eaf35a84149e456eedb57c4b2fe8bbf87ffd323426cdd8cb50c632e",
+      "imports": [
+        "RawOwnerTape",
+        "FiberLeastTape"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "EXACT_SHA256SUMS",
+        "hash_manifest_sha256": "201a8648869a145c366c5db273aa7657b1713ffa67371fbf1cfccf012b26e20f",
+        "strict_log_sha256": "c94ca65351d91c98514cf6428c5a1bbfdfc751d59cbcdf784cfd0a4856d40143"
+      },
+      "strict_log_sha256": "c94ca65351d91c98514cf6428c5a1bbfdfc751d59cbcdf784cfd0a4856d40143"
+    },
+    "ChronologicalActualDispatch": {
+      "source_sha256": "68b32b266b2f2db0c5870f62293e411c8eacea7ede29076761c7c39d203780c2",
+      "object_sha256_in_prior_replay": "99aaec4f5717296bcdb9c6d01dafcbf3b8d2e7e53b8cacc4bc7c6ec2a5d38aba",
+      "imports": [
+        "ConcreteChronologicalGraph",
+        "NativeRawDispatcher"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalConsumer_31_StrictFourteen.zip",
+        "sha256": "332b88b19759e6c092ad08b0935c9fabc26425dcc01b531bc2ff483eb67eab95",
+        "archive_source": "ChronologicalActualDispatch.lean",
+        "archive_object": "ChronologicalActualDispatch.olean"
+      },
+      "strict_log_sha256": "6e842e6dd805cd78483f814ba17befaa383e1d4170754cd21d32aa39dc8d4c07"
+    },
+    "ChronologicalActualProtocol": {
+      "source_sha256": "effc2f2ad664ddfcf8f0f61775a968cf4c46359edbb19b39456d8be01b38c5d2",
+      "object_sha256_in_prior_replay": "38a127645b5a602c852932d127bf8e809bebfb3105fca135bf9d8fb6a9e075cc",
+      "imports": [
+        "ChronologicalActualDispatch",
+        "ChronologicalPublicSchedule",
+        "ChronologicalModelEquiv",
+        "ScheduleClock"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalConsumer_31_StrictFourteen.zip",
+        "sha256": "332b88b19759e6c092ad08b0935c9fabc26425dcc01b531bc2ff483eb67eab95",
+        "archive_source": "ChronologicalActualProtocol.lean",
+        "archive_object": "ChronologicalActualProtocol.olean"
+      },
+      "strict_log_sha256": "bb1db49ed7b2e4e8926cbc1a06e9f0237b54cf008b598e7cb2c1a2fe79eb7030"
+    },
+    "ChronologicalCanonicalGeometry": {
+      "source_sha256": "81834dc113a25fbe81026db749c9457c95ed3e10b3bcfbede47f0ccdb8a7df5d",
+      "object_sha256_in_prior_replay": "39aa971e306531de151a408baacb88cc4bcc7a629e8c52df849959f0a36f2ace",
+      "imports": [
+        "ChronologicalWire",
+        "Paper7.AlgebraPermissionExposedSourceOrdinal",
+        "ChronologicalPorts"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalCanonicalGeometry_Strict.zip",
+        "sha256": "aa96610a0a9a9d9f3964967e4c2fc148c777abb77225ee170138d8db99159af9",
+        "archive_source": "ChronologicalCanonicalGeometry.lean",
+        "archive_object": "ChronologicalCanonicalGeometry.olean"
+      }
+    },
+    "ChronologicalClone": {
+      "source_sha256": "a7e77948766c547aae20e530225be7f57fc3522e93359a47bed8aa6152d4fac7",
+      "object_sha256_in_prior_replay": "741ef9d65e9f4285f34034009f743f29108265c2d4311a8c0b3443f5319a23c1",
+      "imports": [
+        "NativeSeatCoordinates"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "e71a82c1a4e7a5f6057fa3a125239ca65c302cde75a7f343b8d5f6b8186dfc26"
+    },
+    "ChronologicalConcrete": {
+      "source_sha256": "2ff5f789a459a074a8de73fc2c82e3c67b744e2a0a6791ae7dc83b27328fb6a4",
+      "object_sha256_in_prior_replay": "d4d172cdb7ffc0ce5b28018f886005e0a10ef07c6085b4b53167691a8dad0805",
+      "imports": [
+        "ChronologicalOwnCount",
+        "ChronologySuccessorBound"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalConsumer_31_StrictFourteen.zip",
+        "sha256": "332b88b19759e6c092ad08b0935c9fabc26425dcc01b531bc2ff483eb67eab95",
+        "archive_source": "ChronologicalConcrete.lean",
+        "archive_object": "ChronologicalConcrete.olean"
+      },
+      "strict_log_sha256": "72bcdfd439f2b1a818040063785c453faf3ea28ca55a069a3ffd858d262f1b2b"
+    },
+    "ChronologicalEndToEndCloseout": {
+      "source_sha256": "a325e997a0268734f2be2006960410c037b171b07eab77ccfb62b86bd8183cfa",
+      "object_sha256_in_prior_replay": "c3317ffe9de17282d28a202160f4904cb027f5e8c304442501c3e28c14a7a3df",
+      "imports": [
+        "ChronologicalModelEquiv",
+        "CertifiedFiberExact",
+        "ChronologicalActualDispatch",
+        "ChronologicalPublicSchedule",
+        "NativeOrderedSemantics",
+        "ChronologicalActualProtocol",
+        "ChronologicalCanonicalGeometry"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_Chronological_32_Strict_EndToEnd.zip",
+        "sha256": "f7eafa6829ea145bf59c74a2d29d1c97568f67d302c98f0087ac54347f6880f2",
+        "archive_source": "ChronologicalEndToEndCloseout.lean",
+        "archive_object": "ChronologicalEndToEndCloseout.olean"
+      },
+      "strict_log_sha256": "abef71baf89e2c6e3e07c73709a59124ee22ee6b3418264babc79e67c04646f5"
+    },
+    "ChronologicalModelEquiv": {
+      "source_sha256": "335657792ad4ce4d2cb940685dd40edb7482f3c67b38b412ddc56525b3cd03fd",
+      "object_sha256_in_prior_replay": "189acacda27d9c75141df2f76d40ec8d93f78f2a112574003aea6dd257e83981",
+      "imports": [
+        "ChronologicalConcrete"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalConsumer_31_StrictFourteen.zip",
+        "sha256": "332b88b19759e6c092ad08b0935c9fabc26425dcc01b531bc2ff483eb67eab95",
+        "archive_source": "ChronologicalModelEquiv.lean",
+        "archive_object": "ChronologicalModelEquiv.olean"
+      },
+      "strict_log_sha256": "121d50c551202c3bb4ff4f59bbc6435fd02b7822fbf22bc51dc6124a5f373342"
+    },
+    "ChronologicalOwnCount": {
+      "source_sha256": "9721f3a906a36ed8837209a4e8d2a8870761d0385983d09987905fab951ab238",
+      "object_sha256_in_prior_replay": "bfe67f112678cc6807c93b4f2db30140f843a10197afc014f8f2c6b1ee39b434",
+      "imports": [
+        "CompactNativeRun",
+        "DiagonalReceiver"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalConsumer_31_StrictFourteen.zip",
+        "sha256": "332b88b19759e6c092ad08b0935c9fabc26425dcc01b531bc2ff483eb67eab95",
+        "archive_source": "ChronologicalOwnCount.lean",
+        "archive_object": "ChronologicalOwnCount.olean"
+      },
+      "strict_log_sha256": "6804a58cda3a923eb04819b71c9cddcbd66aed1ae2f6c3f2db02a019dcaddd5f"
+    },
+    "ChronologicalPorts": {
+      "source_sha256": "78263e963d5c2ce167e30305ad3a6f821d8ca1a51115fbd44aeab9761f736fed",
+      "object_sha256_in_prior_replay": "3cf95d1d9c5f598683de5972c9d18c0a61c8422b8ff7c4e8e80e02a74557366d",
+      "imports": [
+        "Paper7.NativeDfsPortWords",
+        "Paper7.NativeDfsRootFrame",
+        "Paper7.OrdinaryMenuSlotSpins"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalConsumer_31_StrictFourteen.zip",
+        "sha256": "332b88b19759e6c092ad08b0935c9fabc26425dcc01b531bc2ff483eb67eab95",
+        "archive_source": "ChronologicalPorts.lean",
+        "archive_object": "ChronologicalPorts.olean"
+      },
+      "strict_log_sha256": "25939573e7728776677b8c61667a0e844e03084490866825a04313d98fb0582b"
+    },
+    "ChronologicalPublicSchedule": {
+      "source_sha256": "73eb4c5836310af862937ea52af09ef98405e0c54067f428cda12fd8822a48cc",
+      "object_sha256_in_prior_replay": "7b045a6136e8113a36c00c3036838ac5a0178ce3743874e6a70f88bd2f2dae6e",
+      "imports": [
+        "ChronologicalConcrete",
+        "NativeMeasuredSchedule"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalConsumer_31_StrictFourteen.zip",
+        "sha256": "332b88b19759e6c092ad08b0935c9fabc26425dcc01b531bc2ff483eb67eab95",
+        "archive_source": "ChronologicalPublicSchedule.lean",
+        "archive_object": "ChronologicalPublicSchedule.olean"
+      },
+      "strict_log_sha256": "ebf0962064a2572d2e04eecc9933d38c44d2e11669697d03b85c913256993042"
+    },
+    "ChronologicalSerial": {
+      "source_sha256": "81338db0e6e530933d973e0d071fe302fff96e1b36851053fc42ac9b0f8cda75",
+      "object_sha256_in_prior_replay": "42f7bad67d41bd0207739fb675571cd572d25ebe999c816892ac958102c57199",
+      "imports": [
+        "NativeSeatCoordinates"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "f17c8f13435caff993fa680844ae1d6ef54c6dc65c2269dc1d63a1e3b6435f1c"
+    },
+    "ChronologicalWire": {
+      "source_sha256": "57ee17dfb29f72fce7863cb560582c3e154fe8348ccdd21747d7347c2ea80afc",
+      "object_sha256_in_prior_replay": "83d67aaed2e970a7941636056241bb5ee656ce8c6c18aac1c29c93035c71b314",
+      "imports": [
+        "ConcreteChronologicalGraph",
+        "ChronologicalConcrete",
+        "NativeOrderedSemantics"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ChronologicalCanonicalGeometry_Strict.zip",
+        "sha256": "aa96610a0a9a9d9f3964967e4c2fc148c777abb77225ee170138d8db99159af9",
+        "archive_source": "ChronologicalWire.lean",
+        "archive_object": "ChronologicalWire.olean"
+      }
+    },
+    "ChronologyAlignedRows": {
+      "source_sha256": "78fb79f1b832ca9baa63c8d407129dfebffb8789f30ecb23d419091a96e6a218",
+      "object_sha256_in_prior_replay": "c6eeec6420bb42ee390f797dd4da0b5b769feeecb0053f4443fbf964c1535367",
+      "imports": [
+        "ChronologyCycleFields"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_BareChronologicalAlignedRows_Strict.zip",
+        "sha256": "38315f20e773baa90c732b54f2a4bcf61c8844b1a5dc84b0ee2909e60f83e46d",
+        "archive_source": "ChronologyAlignedRows.lean",
+        "archive_object": "ChronologyAlignedRows.olean"
+      }
+    },
+    "ChronologyCycleFields": {
+      "source_sha256": "23b0b1b2c389cb3ae75ee1faa1dee3092c79f0a50702ef4832ec2a06e44dda5f",
+      "object_sha256_in_prior_replay": "7267970fb61b48eb077ba558a99562dedad4dc2ad4cdf0e1fd8c9e21b6f85129",
+      "imports": [
+        "ChronologyPhysical",
+        "ExactAllRows"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_BareChronologicalCycleFields_Strict.zip",
+        "sha256": "9ca864769fb702e87f7203e18121beb6a5150b12c1e62ca17252c8492763c9cd",
+        "archive_source": "ChronologyCycleFields.lean",
+        "archive_object": "ChronologyCycleFields.olean"
+      }
+    },
+    "ChronologyPhysical": {
+      "source_sha256": "412c08f5a1c975c8ed596a2a2eb953e6a7faa5059ec1789fa1c14aca2c7b70b4",
+      "object_sha256_in_prior_replay": "126e0f4db533fce2d8ae305d856a4404eb40d36c0dfbccf39984271023f0c5e8",
+      "imports": [
+        "BareChronologyCertificate",
+        "CopySuccessorTape",
+        "Paper7.NativeDfsComparedFields"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_BareChronologicalCycleFields_Strict.zip",
+        "sha256": "9ca864769fb702e87f7203e18121beb6a5150b12c1e62ca17252c8492763c9cd",
+        "archive_source": "ChronologyPhysical.lean",
+        "archive_object": "ChronologyPhysical.olean"
+      }
+    },
+    "ChronologySuccessorBound": {
+      "source_sha256": "37a1154b0e0dad7cfba41a099f313689fc8581e915ff59510fba1b2a59678dd9",
+      "object_sha256_in_prior_replay": "8d82ffe82ccb0f16820f0a5cedd9c1358d9cef7a3d2b7ae5793959d2357deb9f",
+      "imports": [
+        "ChronologyPhysical"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_BareChronologicalAlignedRows_Strict.zip",
+        "sha256": "38315f20e773baa90c732b54f2a4bcf61c8844b1a5dc84b0ee2909e60f83e46d",
+        "archive_source": "ChronologySuccessorBound.lean",
+        "archive_object": "ChronologySuccessorBound.olean"
+      }
+    },
+    "CollapsedNetwork": {
+      "source_sha256": "33dac601a2c029dd9f4d0fdec78410408f20da6b7c30c93328705fcc2ddfd804",
+      "object_sha256_in_prior_replay": "908f75ff1ea0087abdd6e01e04f9933214102f21259c91e0c9c0f44ee7570da0",
+      "imports": [
+        "Paper7.AlgebraPermissionDiagonalProbeRead"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "1ccb322d0f495e0ad24224d00c4945911b8e45b77c45721865260a647cd4d194"
+    },
+    "CompactGraphRows": {
+      "source_sha256": "0e6ca4398bb6ab8694367e80aaf7fddaa87d55a6a8d03f6d5dc3da20ba9fe40f",
+      "object_sha256_in_prior_replay": "470170a82cea1609b5ac4e8a01868284a63332249ad4b4402461bec6c9c16792",
+      "imports": [
+        "QueryFrame",
+        "VacantSeatSerialization"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "fa92690d2d5672228f9e7c48d5ba1548f4693a9e65d240976a59767a2bf4ddae"
+    },
+    "CompactNativeRun": {
+      "source_sha256": "b059e964ae13147c84e78f41ecfc5d215ea56f615e518c7b0ef3caa6b279e381",
+      "object_sha256_in_prior_replay": "582600ad747b55cd67dd9942eedfb40b9289c932d8c3152942a732f5cbe4a2ef",
+      "imports": [
+        "OrderedRowBridge",
+        "Paper7.AlgebraSeatedWords"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "964b97d9e19c7b556ed7843b9a5b18198816edc1e03c8ea3e8a2c02c00db713a"
+    },
+    "CompactQuery": {
+      "source_sha256": "97f2b21942293c133a2b1f226e880751f9d5f52587d0c39792f40aff0e023591",
+      "object_sha256_in_prior_replay": "fd767127d302ab70eceac97e8ede9a49f09a14d8a811dccc4862f6f7cec0c273",
+      "imports": [
+        "ChronologicalClone",
+        "CompactGraphRows"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "caa73a723513f16d071eba448c39c984507523118b3c9bc3d2fd26b69fc483c6"
+    },
+    "ConcreteChronologicalGraph": {
+      "source_sha256": "57783331bd5adcbd225ccca9047c3dacdf77e3ecfcdcc8b504d0df285e08aed4",
+      "object_sha256_in_prior_replay": "c0776a08d781ab390cdee4081b3e67b4e1931f0eb6afd4ba86c8ed17bb5bd20f",
+      "imports": [
+        "MeasuredDirectRows",
+        "ChronologySuccessorBound"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ConcreteChronologicalGraphSender_Strict.zip",
+        "sha256": "df804bf27fbbea9cede452c284066856f35554401069e8f4ee5ab25be9025765",
+        "archive_source": "ConcreteChronologicalGraph.lean",
+        "archive_object": "ConcreteChronologicalGraph.olean"
+      }
+    },
+    "CopySuccessorTape": {
+      "source_sha256": "2cc4fedafaccd46fd7a9d7b80c51d36c0b043843b7873f35006f0a56935ce769",
+      "object_sha256_in_prior_replay": "7584d8a7613e5cd7b9da47f525f02017eea864e57de7f23d551f9a6c33885fe8",
+      "imports": [
+        "CertifiedFiberResult",
+        "CertificateCurrentTape"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "NATIVE_SUCCESSOR_SHA256SUMS",
+        "hash_manifest_sha256": "2467b1e5677c8ab6d5cc1ccf1f3e468523caca71edc45d8f0d7c70441d1abe35",
+        "strict_log_sha256": "0a7e02552bb2cf8e7eecb1c974630d2be563c4a23afa605e9f22fdc2f7dee8d6"
+      },
+      "strict_log_sha256": "0a7e02552bb2cf8e7eecb1c974630d2be563c4a23afa605e9f22fdc2f7dee8d6"
+    },
+    "DeliveredTask02": {
+      "source_sha256": "046c5516c6edd5347d6936e9557d5bc3e92d9d215c5f960c65bed54aed34a3f6",
+      "object_sha256_in_prior_replay": "511a555b30589ed4969d0a669c56199f9fd779f2e3994237534ad5b21bdf993f",
+      "imports": [
+        "DiagonalCount",
+        "CP131.DiagonalReplyClock"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status-through-backend.json"
+      },
+      "strict_log_sha256": "7a4f194dd4adb28a86b553c1253ae0ed1bd6d2185e7a40a182a51d38521f0f34"
+    },
+    "DiagonalCount": {
+      "source_sha256": "348f1327453043d9a75197073790552dc205c0057515b1b72c94e7e494f3c31b",
+      "object_sha256_in_prior_replay": "40b95d3f1a21e6b4e47e7ebb7eac16e259929de75e33e7e2e957bc41d5c467d0",
+      "imports": [
+        "DiagonalReceiver",
+        "Paper7.AlgebraPermissionLucasDiagonalFee"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status-before-relay.json"
+      },
+      "strict_log_sha256": "4865b6de36b9b63044d7f94c5d938a258a3c85241c6071ed76c4322f65d984da"
+    },
+    "DiagonalReceiver": {
+      "source_sha256": "ca45820011b5d95cb91d744b62abc0a42a999a72b09140fb1b8bf4d13ce44edb",
+      "object_sha256_in_prior_replay": "caad7da17075df4b094506449316411e386b7df57abfd5c31a292655291fa924",
+      "imports": [
+        "Paper7.AlgebraPermissionLucasPort",
+        "Paper7.NativeDfsFileCallback"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status-first-Feb.json"
+      },
+      "strict_log_sha256": "4b9c4064d9c33eaca7ab3134e175b26f1ff95d31ca49b578493182d9de90f3bf"
+    },
+    "DirectoryRaw": {
+      "source_sha256": "def64faf1c440f37621897ea74f8952c0b0ac8c22abe5d0a58e146b4e3c53de7",
+      "object_sha256_in_prior_replay": "08984bd32d18d4543dbb3336af830c6445cb1f036de9fd6ed2d3137120a003db",
+      "imports": [
+        "NativeSeatCoordinates",
+        "Paper7.AlgebraPermissionIndexedFile"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "5233625f86f3786da66ed4023d0199309f4647e3eef3786f236ef5a4423dc1a0"
+    },
+    "ExactAllRows": {
+      "source_sha256": "14feacde680eb8cc8867739927ccc19eed655b170a3c90e7292e534caba556f6",
+      "object_sha256_in_prior_replay": "316b9a0adfdc37cc8d15ea38620db564a49b1dd25562fb00dc08fd32a8dce52c",
+      "imports": [
+        "WireDomainDispatch"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ExactAllRows_Strict.zip",
+        "sha256": "4148257dadae1ec2d38e31d081c7bf6e67de59ebd9627dbc87d0b59e83d3d9c7",
+        "archive_source": "ExactAllRows.lean",
+        "archive_object": "ExactAllRows.olean"
+      }
+    },
+    "FiberGrouping": {
+      "source_sha256": "094a3f30f6505f488eece3c1937e2e7b492ddc674bdf0c5f2de5fe62a013bca8",
+      "object_sha256_in_prior_replay": "a6accd7f24251ab143cd624d3e017727ae450756e0441c97a59fbc6c54c88a87",
+      "imports": [
+        "Std"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "50025fe158b15418f9f17c2af1c7041c60a9ad87c75a0f818339e7e8edad49a6"
+    },
+    "FiberIndexSuccessor": {
+      "source_sha256": "bf92112ad83f9c88a0cb47c5437edd053076dcac6592aa33d12f7017e995cba5",
+      "object_sha256_in_prior_replay": "058303cc8c12edce7c5a2d0fc2f9282c1f063c6b0d554bc5ac73f49bfac71148",
+      "imports": [
+        "CertifiedCycleRows"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "6e5440556f73840df91a0b0711c97d90592a64a1a3d2b9bc5c7db41fcc33b73e"
+    },
+    "FiberLeastTape": {
+      "source_sha256": "f96abc376b9cfbd0371495048447903b6d4b9e8fba19fddf92e3ea7f1130c41f",
+      "object_sha256_in_prior_replay": "62b165509909173e7c55bea1c305b294432c2a77f23fe8bc52e28b5e9787f6fe",
+      "imports": [
+        "FiberMatchTape",
+        "Paper7.NativePhysicalSlotRanks"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "CHECKED_SHA256SUMS",
+        "hash_manifest_sha256": "9ba25c1a2770e29cf98bb3f5fc60977d6541cdebe69151f8a2cc0937c3298519",
+        "strict_log_sha256": "0277d29fb8ee8bdb5ad6a7ec48891f778023d38bb2b87b312510a651fc342581"
+      },
+      "strict_log_sha256": "0277d29fb8ee8bdb5ad6a7ec48891f778023d38bb2b87b312510a651fc342581"
+    },
+    "FiberMatchTape": {
+      "source_sha256": "3934946beff8127d6c0a2e10ab4b7135930909a0aa4889db71f5c9f2556acbd4",
+      "object_sha256_in_prior_replay": "f312559dfabb0f21d420cbeb3e11d3296a8f41453a117728358968441b199390",
+      "imports": [
+        "FiberSuccessorTape",
+        "Paper7.NativeDfsLeafMaskFile"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "CHECKED_SHA256SUMS",
+        "hash_manifest_sha256": "9ba25c1a2770e29cf98bb3f5fc60977d6541cdebe69151f8a2cc0937c3298519",
+        "strict_log_sha256": "2f5fb20951da87892805e97fcc61e2a06bc3d78cd1956575cfa3a5c0fbc77b2f"
+      },
+      "strict_log_sha256": "2f5fb20951da87892805e97fcc61e2a06bc3d78cd1956575cfa3a5c0fbc77b2f"
+    },
+    "FiberSuccessorTape": {
+      "source_sha256": "0a0d610fa2a6dfa2cdf6dbf66211c6f8a9a2854393acb7a393f24cbf6c789f79",
+      "object_sha256_in_prior_replay": "380e02bd5ad939958185db619b85c75f21eacdb71e0c1e282d202e401674e615",
+      "imports": [
+        "CertificateTapeLookup",
+        "Paper7.WordClassPhysicalLists",
+        "Paper7.OrdinaryMenuFilterFiles"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "SHA256SUMS",
+        "hash_manifest_sha256": "7155378698713993bdf096c7e0fb7920dc6427f022cf778410925963bb35d682",
+        "strict_log_sha256": "181a5f83e798f99c3c5dc94e8103a69bbd774e1aae63cd8e2202e48aabb0bf89"
+      },
+      "strict_log_sha256": "181a5f83e798f99c3c5dc94e8103a69bbd774e1aae63cd8e2202e48aabb0bf89"
+    },
+    "FrozenCycleRows": {
+      "source_sha256": "8c63396599f8aee0c3aadeabba83d03a2a9fa44a5b81f657c56b405b0742b27d",
+      "object_sha256_in_prior_replay": "e6ba3e7bc3a7939e4f10a9bfa40e38e94511bbae232a0b6c8659a007fe32db2e",
+      "imports": [
+        "CertifiedCycleRows",
+        "FrozenReferenceOrder",
+        "FrozenSerial"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "7f074ce3dac71ed830955ffd675bc9eaf1099512feb54fe7a2fc9c53a6e853e8"
+    },
+    "FrozenFiberOrder": {
+      "source_sha256": "d26328b47c95a43c385306c897c8830e1869876d1fc38a93124afd4f91ca591e",
+      "object_sha256_in_prior_replay": "1bfe59161ed0c166b1a3e8006b07934ec12526e957318b317c7432c752c2c9a2",
+      "imports": [
+        "FrozenCycleRows",
+        "NativeOriginalPrefix",
+        "FiberGrouping",
+        "FiberIndexSuccessor",
+        "Mathlib.Data.List.FinRange"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "ead19976d66c7c1fc78a5a67445cefce0eb8377c8d99bcf9626a9faaf8fb98cb"
+    },
+    "FrozenIndexedWireFields": {
+      "source_sha256": "d1c7f8f07219096f912b53a0d29f1e5d52d962b8196e3f56fb2e42340228e4fa",
+      "object_sha256_in_prior_replay": "bb88a632ca9f5a1664e4c5045388b54f7208d377c2ef7b27deeb874a335ee7d1",
+      "imports": [
+        "MeasuredOriginalRows",
+        "FrozenReferenceGraph",
+        "NativeOriginalPrefix",
+        "FrozenOrdinalCoverage"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "VERIFIED_GEOMETRY_PROJECTIONS_7.json"
+      }
+    },
+    "FrozenOrdinalCoverage": {
+      "source_sha256": "e17488d919e038c9c89809c3acf20df64d1d379df00b5c2d9d62459750020cb2",
+      "object_sha256_in_prior_replay": "65fd93d3f05bff382e82d28a622d8c88d5f035297f839487fad4a75668322043",
+      "imports": [
+        "FrozenFiberOrder",
+        "OrdinalPartition"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "fdb9f27b3cbd8101568445043432ab2f577c775a2eeff89d825a8ea50d17b97f"
+    },
+    "FrozenOriginalClause": {
+      "source_sha256": "f74cad33aa8ac75df5b9af096ddfd75a8d6b5ea05ed60442ff697bd4f24b4800",
+      "object_sha256_in_prior_replay": "2d9b59dfc2cdcfc1f07128a8816a72ee43929471652f524675c32c452bd2ea19",
+      "imports": [
+        "NativeOriginalPrefix",
+        "FrozenReferenceOrder",
+        "FrozenSerial"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "128025fa9aa70252058e02add859a93b38296db7d8055cffa154e52f95bfe857"
+    },
+    "FrozenReferenceGraph": {
+      "source_sha256": "6f83f7de5a2445a26cbc17001983562432d619fb35a6b114741a0656ff28c6ac",
+      "object_sha256_in_prior_replay": "c359f47bcaa31bde73b878cef84a7d435798fbb551921476c04fc61806651d07",
+      "imports": [
+        "FrozenReferenceOrder",
+        "VacantFrozenAlignment",
+        "Paper7.NativeDfsRootFrame"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "9354416c645bb842e25a68d3cd724ced256a15fd3e2614fb68ebd049827118a5"
+    },
+    "FrozenReferenceOrder": {
+      "source_sha256": "3eddb8f71563bb90bae9264e9ee5f9cbf943d0a3bf3a33174557cc86ab593729",
+      "object_sha256_in_prior_replay": "11c818fe73ceb2868ddcc10ab0c8d1eb31006f2234cb742ebdd988728f0d632f",
+      "imports": [
+        "FullCloneCertificate",
+        "OrderedRowBytes",
+        "DirectoryRaw",
+        "Paper7.AlgebraPermissionDiagonalOrder"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "a46e9ab828353de28a5cdff09c30f235b5166e576c72abb834f3e75d9c93e0e0"
+    },
+    "FrozenSerial": {
+      "source_sha256": "a077f3d7456ec713f1a349a08dea982365e537b3623e036b5387889aef708de0",
+      "object_sha256_in_prior_replay": "4fc8fb624e38ded4c758dd5eb0142427a1a73110b25056e503fc489273b31935",
+      "imports": [
+        "ChronologicalSerial",
+        "FrozenReferenceOrder"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "a47cac0012a6fe33b831d8feb90c06961408f35ab9e2610fc09cd2da18900092"
+    },
+    "FullCloneCertificate": {
+      "source_sha256": "e60e32e02eed550f4c81ed032254f674855f148939497b63f3380341d356bd0b",
+      "object_sha256_in_prior_replay": "bdbd50ade8ed0b5fb64fb0e4d783d65ecc41ac2487637461dfef83f835195247",
+      "imports": [
+        "CertifiedCloneOrder"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "19aeda97cf0671c3411f80c4d4ffebf67d8d23792661fce46dc53e7d47acca5d"
+    },
+    "GeometryRootABI": {
+      "source_sha256": "4f55cacd62ca614d9cfbb84a7316fb8030f9c3964ebd5d2a06da6b8ea4ab335e",
+      "object_sha256_in_prior_replay": "08a69e867ef25f3a4ff8f1b81eacf761f4e32a9fd0fda8be3ac686d9e83976d6",
+      "imports": [
+        "Paper7.NativeDfsRootDirectFile",
+        "Paper7.NativeDfsParameterTuple",
+        "Paper7.NativeDfsExtensionLeafProduct",
+        "Paper7.AlgebraPermissionIndexedFile"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "1e20dfe7c1da279ab80fa3192c75d0bde7b9995fea9d6816d68bf378669babfc"
+    },
+    "MeasuredDirectGraphQuery": {
+      "source_sha256": "9ce293a18c17edfc9377d0836c933bc33470f6701ee2c74e85299b61bb2a7bb7",
+      "object_sha256_in_prior_replay": "a80d1d9e6ad4814c0a223b1e0a368118b78de9e9bfc428d3c4e3a00d420ddcf1",
+      "imports": [
+        "SevenFieldChronologyQuery",
+        "NativeMeasuredSchedule"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ConcreteChronologicalGraphSender_Strict.zip",
+        "sha256": "df804bf27fbbea9cede452c284066856f35554401069e8f4ee5ab25be9025765",
+        "archive_source": "MeasuredDirectGraphQuery.lean",
+        "archive_object": "MeasuredDirectGraphQuery.olean"
+      }
+    },
+    "MeasuredDirectRows": {
+      "source_sha256": "280f8bee8029ce44897eeb14ee4c393c0e30744b53e888d80405d249f5be0e05",
+      "object_sha256_in_prior_replay": "b6272729e05524f5aa7bf34754e99f8f59a723ce0366147383a833b9cf7b32ee",
+      "imports": [
+        "MeasuredDirectGraphQuery"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ConcreteChronologicalGraphSender_Strict.zip",
+        "sha256": "df804bf27fbbea9cede452c284066856f35554401069e8f4ee5ab25be9025765",
+        "archive_source": "MeasuredDirectRows.lean",
+        "archive_object": "MeasuredDirectRows.olean"
+      }
+    },
+    "MeasuredFrozenGeometry": {
+      "source_sha256": "db93ce210b856170f07506406033fc06f634a76a185e2181bd2eb860eb3359d0",
+      "object_sha256_in_prior_replay": "cafa004806205c4361a7704807bfdd4ece5ccf1d727df1e54fee31a1a8826bd4",
+      "imports": [
+        "FrozenIndexedWireFields"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "VERIFIED_GEOMETRY_PROJECTIONS_7.json"
+      },
+      "strict_log_sha256": "92db4659a64dc71c8f1223afd85a80aee576febda64df9a2fca12b0ad45e055b"
+    },
+    "MeasuredInverseClock": {
+      "source_sha256": "0545f0fa4955758023cb699d4ec1a3660386d693c01b1b913ad0742003158597",
+      "object_sha256_in_prior_replay": "20e9a6b6a30289b298729e40169cfeba4d57eb2e8c8c7b184f4a8a0db828228d",
+      "imports": [
+        "MeasuredInverseOrdinal"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "VERIFIED_INVERSE_3.json"
+      }
+    },
+    "MeasuredInverseFile": {
+      "source_sha256": "25117faead3d38ac7e77de8df413c5fa0161636aaff3ac646b76f4bceb279165",
+      "object_sha256_in_prior_replay": "3b24e7e99573116971c6db0dfe48a3a65b21f35b6b397bf2fc3f7cef8573fef4",
+      "imports": [
+        "MeasuredInverseClock",
+        "Paper7.NativeValueTotalFile"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "VERIFIED_INVERSE_3.json"
+      }
+    },
+    "MeasuredInverseOrdinal": {
+      "source_sha256": "ce37abfc4e4ad9e09129b5ad1c1d149a91176ec3c82a8b312b5b4bac5b7e3cdd",
+      "object_sha256_in_prior_replay": "5792c7ca0216637898b1f790f98d292215b650c8e1ff980df577ca49105ca100",
+      "imports": [
+        "MeasuredOldLiteral",
+        "Paper7.NativeDfsMeasuredIteration"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "VERIFIED_GEOMETRY_PROJECTIONS_7.json"
+      }
+    },
+    "MeasuredOldLiteral": {
+      "source_sha256": "dda989dab3979161bcaa436ecd18b2e2be269830a26e2908c3508dacaa2f3ebb",
+      "object_sha256_in_prior_replay": "f321e8d7a43bf6c73b1c395ef3025909d4424aa528465ba4c383b38ae07c5161",
+      "imports": [
+        "MeasuredOriginalRows",
+        "Paper7.GlobalLayoutCNFPorts"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "VERIFIED_GEOMETRY_PROJECTIONS_7.json"
+      }
+    },
+    "MeasuredOriginalRows": {
+      "source_sha256": "fac9f059a205343533f26e2d01148df5f4d313808fb8307f801cd53adb6c160b",
+      "object_sha256_in_prior_replay": "236f31c255ac210abda1ee8a5fa515a762b8b869fad88622045c6a37ddee2832",
+      "imports": [
+        "MeasuredRowInputs"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "PHYSICAL_FOUR_FIELD_RECEIPT.json"
+      },
+      "strict_log_sha256": "042d3bc2513bf777a3aae1d6cb169b216e4e2a110880eebbdd2dbcbc4293eeb3"
+    },
+    "MeasuredRowInputs": {
+      "source_sha256": "c27d46f360d161ff34d5fea0b944a08a224956111fe7f2bde83baf56b3db5697",
+      "object_sha256_in_prior_replay": "2a78916d151bc6f152ac190fc30ad4cb99a21082c1a54744d16d5ef26808fa0b",
+      "imports": [
+        "OriginalMeasuredEdgeCount",
+        "OriginalEdgeStep",
+        "Paper7.NativePublicNumberArithmetic"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "PHYSICAL_FOUR_FIELD_RECEIPT.json"
+      }
+    },
+    "NativeCoefficientWords": {
+      "source_sha256": "0443050d73d20d2b71e715c7ae018ea781e95ef8e27756b99f689ce68102a498",
+      "object_sha256_in_prior_replay": "3aa02186a3f6004081123684e6e0792a8a987e3a5fa6a88f4da225110151e50d",
+      "imports": [
+        "NativeMatrixWord",
+        "NativeScaleWord",
+        "NativeSmallWords",
+        "CollapsedNetwork"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "e9d5b2b2d8a24fc6fef56031b830797ef29fb61bef8ce7ccb4cc52e37284c154"
+    },
+    "NativeCountedRun": {
+      "source_sha256": "3d2b4c229594f98149af6acc94b8c1b62f934a879cafd3f01cce34a5be985104",
+      "object_sha256_in_prior_replay": "5e874199471de56c638c61a350593fc58c154bfde577b36326a7ccec76dc3a01",
+      "imports": [
+        "NativeDispatcher",
+        "NativeEvaluatorClock"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "55e63424b7fe1a4a1897024058adfce01a64e06862c601486c784acbdf1e33e0"
+    },
+    "NativeDescriptor": {
+      "source_sha256": "62ccb786929ac44c66b4234b8d7f04212f61597c1548a1e4dec698490a84031d",
+      "object_sha256_in_prior_replay": "5c082b9024a6193a7d9f8fdcd7a2458644a5deaab5e8f91d64dc83a98a72526b",
+      "imports": [
+        "Paper7.NativeDfsRootDirectFile"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "7eba23d531368eb895033fc68afffcce54e834bf6792bb20af377bf659baf307"
+    },
+    "NativeDispatcher": {
+      "source_sha256": "67a95893459671da6224c7e907ce4ee1399f5aeb3a02ae6d77f4ee8bf5e877c2",
+      "object_sha256_in_prior_replay": "094b706eb238488205bddcc830a556ae215964e434b72b5c621a7a572e46f662",
+      "imports": [
+        "NativeCoefficientWords",
+        "NativeDescriptor",
+        "Paper7.NativeDfsFileCallback",
+        "Paper7.NativeDfsOriginArity",
+        "Paper7.CircuitLanguageExactWidthSharpShiftCosts"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "d6371f2f1125d8021988ca52ab07940ec84bf6fdb87ea6df3d8cd9145954bd99"
+    },
+    "NativeEvaluatorClock": {
+      "source_sha256": "60fb48a03684dfe9fb512407e419d767b639a7744985e39448d035b3da929ac5",
+      "object_sha256_in_prior_replay": "5d687addf8456790b4ccd8ba9d5a620e4569566f9ba3fcff92d4de7fee98c33e",
+      "imports": [
+        "DeliveredTask02",
+        "CP131.DiagonalNativeBackend"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status-through-backend.json"
+      },
+      "strict_log_sha256": "6ea2925319b3b4d5fbb6c0d9cf27b1fbae7887f3d2744d7882e031dac51dfc05"
+    },
+    "NativeFrozenScalar": {
+      "source_sha256": "bba48f3253809bef132d9ad5b1926e437a0e202eedc486daac1685d2761a2c2f",
+      "object_sha256_in_prior_replay": "4e5b542009ca28c7b0ea8eca4157491dc39bef80aa04d870457cbb62b8773f8f",
+      "imports": [
+        "NativeCountedRun",
+        "CompactNativeRun",
+        "Paper7.NewtonDenseRadix"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "41daea58db74e8bb37d831c998a7fbfc1f972fe3f1307fdb72d9290dcc5ff483"
+    },
+    "NativeLocalBranches": {
+      "source_sha256": "9f4fce72e80af354984bd2b781e2f3e61d42867be8fd1cc19256783b1a714607",
+      "object_sha256_in_prior_replay": "bc76fbc2743b7fdb5d7624df0a4edd2f1c5927fdd4e6ad5553fcf2d772f84201",
+      "imports": [
+        "Paper7.OrdinaryMenuSpinPredicates"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "cc855c828473809bc76ccdaecc675c90b014a1d73759b52bfda01c9d92e008c4"
+    },
+    "NativeMatrixWord": {
+      "source_sha256": "5fcb2d1adbcdb6a878273152fa2978c4763a7fc89f39c74c73485943d6190d24",
+      "object_sha256_in_prior_replay": "c5ae191b0debc18de50e81555957223582693008a9a4dc4d563d002311561fb9",
+      "imports": [
+        "Paper7.AlgebraPermissionLucasPower",
+        "Paper7.AlgebraPermissionExposedSliceFile",
+        "Paper7.NativeDfsFileArguments"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "e8c5aba2fa682384da60e0420529cbe9088e955cdbc57fa4fceb2239938a030c"
+    },
+    "NativeMeasuredSchedule": {
+      "source_sha256": "ba74379914fe1838d81b77a53fda745c2a65618be279f9ed2bd830689df1959d",
+      "object_sha256_in_prior_replay": "476d239aaf2ed27ebeba26f1e97ffc37f5399b2c7f0e19e6132bd438030602f5",
+      "imports": [
+        "CP131.DiagonalUniformHeader",
+        "Paper7.NativeDfsNamedBundle",
+        "Paper7.NativeDfsFileCallback",
+        "Paper7.NativeValueCNFHeader",
+        "Paper7.WordClassPhysicalLists"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "6092693cf8e7a0d31080158119abdb5fb1923ee0ec7164866bd9a8ab7b482b25"
+    },
+    "NativeOldFieldsExact": {
+      "source_sha256": "716fa7bfe5f517da851c1ba2dc116bb04012ad7b25d5fe606e5c07e39a73f734",
+      "object_sha256_in_prior_replay": "9b1d4039bd97510897750b81278b2eadedef84e88dc93239619ffc5a522014e2",
+      "imports": [
+        "ActualOldRowBits",
+        "FrozenOriginalClause",
+        "FrozenReferenceGraph"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ExactOriginalRows_Strict.zip",
+        "sha256": "764742038e734872ec2f8d08761663cdbebd0b43dc6472b97bb675705966f527",
+        "archive_source": "NativeOldFieldsExact.lean",
+        "archive_object": "NativeOldFieldsExact.olean"
+      }
+    },
+    "NativeOrderedSemantics": {
+      "source_sha256": "6d371be9d4fa7f2a1641e11187b19611e8c2851a4b38ef79c41eb0406fb61511",
+      "object_sha256_in_prior_replay": "881b4efecbd17dd2f165cfe2d3d0bf65b6c2e75066df5eb2464a7b0fd56049d1",
+      "imports": [
+        "NativeFrozenScalar",
+        "NativeRawDispatcher"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "7ebc64b7af15b7947bf6b563c625b5cad8deb164e59d68acada9e3ca5bee760a"
+    },
+    "NativeOriginalPrefix": {
+      "source_sha256": "ef198d3c42a28da8757f81e083b49443ae6d3c548f63eb2c5b6f718da5680328",
+      "object_sha256_in_prior_replay": "df854071de4bcdf84e5c9bfb77c52eb47b86df345dfdd3823423541b9eb91d16",
+      "imports": [
+        "CompactGraphRows",
+        "FullCloneCertificate"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "31aaa5b711d8bbe5229bbbdb1d7f24bc3a567f68c8b7f081f2025ef71465956e"
+    },
+    "NativeRawDispatcher": {
+      "source_sha256": "786d4dd17292cb4592629f3e88d57acb15130a680035851da9db3a481ce0f352",
+      "object_sha256_in_prior_replay": "15734afd8e67c0b47cceb44523e3b5d9a5a921d8bee02b1f4415e56226339502",
+      "imports": [
+        "NativeMeasuredSchedule",
+        "NativeRowSelector"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "35bad205a56fae9b8c00f2b22cd8d7b908b4a11a2f746b7f4befef3986675808"
+    },
+    "NativeRowSelector": {
+      "source_sha256": "8e062c099c51cc3001765a1f3195a88b3a4b12bae5d27c0cf40243cdcc2d2b56",
+      "object_sha256_in_prior_replay": "4db9ad51cd3da4c651c1986939ddfda64d21b7a4ceac127600be7d19a2ba3da3",
+      "imports": [
+        "NativeRowSigns",
+        "NativeDispatcher"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "e283364ebfb37d92c6bb11ff47b755fce9c767ce739e8668c9a2550953ebfc05"
+    },
+    "NativeRowSigns": {
+      "source_sha256": "f19509b68cb095b61c77a54c275c4ff305246e8ec3b119dd0c8af7dfaa906e17",
+      "object_sha256_in_prior_replay": "7661e02763ad68f9fc6a1be379236ab9e4c70ea95f799480c0803623a4aa0b84",
+      "imports": [
+        "NativeDescriptor",
+        "NativeLocalBranches",
+        "Paper7.NativeValueCNFRows"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "e63cfc40a7f06c7f65df26f856d77c3e840ce77c0234890acd1933455bee692d"
+    },
+    "NativeScaleWord": {
+      "source_sha256": "8e584d02d2b5c8385555dd3b0e264a9ef56a9893dbd6483311c822efabe4945a",
+      "object_sha256_in_prior_replay": "69617d3da3252bf757dfbea88f3baa815f6e5eac34304ff2081534c13f489840",
+      "imports": [
+        "Paper7.AlgebraPermissionTransferWordPower",
+        "Paper7.AlgebraPermissionTransferLiteral",
+        "Paper7.AlgebraPermissionTransferReturnedWord",
+        "Paper7.AlgebraPermissionExposedSliceFile",
+        "Paper7.NativeDfsFileArguments"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "fe6df5ddb4137be1623fc6cd7a2e83e47bc2ec77a987f1910597bb4b0a1775fe"
+    },
+    "NativeSeatCoordinates": {
+      "source_sha256": "3f41fd7d550f4b6a597a0df60974b73d12dbedbd2fb94916ae3d949f064b90ff",
+      "object_sha256_in_prior_replay": "662d0e51e7adffa6e5e581073cbe9bddd13d57da67d9d35c6e10b81398e3446d",
+      "imports": [
+        "Std"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "06735187240dcb45467262c826ec579750debed9b2d2afd084534bc995a1bf5b"
+    },
+    "NativeSmallWords": {
+      "source_sha256": "373edb007ec07bc377a36cc63ed4ab587c302d19bb42b812ef3a5bc5d92ce0b3",
+      "object_sha256_in_prior_replay": "01d873fa5cb8d494fcd9d3fbc9ad36b835f5fc877868c5f21efc31dc6aa18d0e",
+      "imports": [
+        "NativeLocalBranches",
+        "Paper7.NativeBinaryMask"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "79d6d3abfc62e2a0aa42a74749458ae0ac2f39c4245ed9acb2d18b73c685c448"
+    },
+    "OrderedRowBridge": {
+      "source_sha256": "a33372f36004aa0e14238934ab477a8a0dc8cb4b85568821181c799a989b01d1",
+      "object_sha256_in_prior_replay": "5a384ef590fb84eccdb0dd240b3237e5d35bb9377631cb85c4a952ee0cd0b587",
+      "imports": [
+        "BackendScalar",
+        "CollapsedNetwork",
+        "Paper7.NativeDfsRootDirectFile"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "a7f320bce7ea2f756beb504a703c195e9d540704dd0cc6e7570780b606358af2"
+    },
+    "OrderedRowBytes": {
+      "source_sha256": "050dbc8f6c04bec675ba46860eec516c8f9ce275f3c9133b72b4d0fd50bb762b",
+      "object_sha256_in_prior_replay": "e4eaa849209efe53487207e82c58c4475d19d00fae42c148728bcb49da450a18",
+      "imports": [
+        "Std"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "86b2f887491f16fe86d02ecc08870b1c8d70eed37cf30b20e716f6cd9d9dc76d"
+    },
+    "OrdinalPartition": {
+      "source_sha256": "e096686c339ba3275b81318a0274ffde6d67e452f3340c5fd3de93f9658f98d8",
+      "object_sha256_in_prior_replay": "178f43b59221e2a5fb55e5012920373043e9c2e8a09aa3daac236aa677ed8876",
+      "imports": [
+        "FullCloneCertificate",
+        "CompactGraphRows"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "71eafa362f8097a2ae067f663172b88f758742073b1fa6ccbf0fef84f1e327f3"
+    },
+    "OriginalEdgeEmission": {
+      "source_sha256": "5258cee3720861dfc5240403f817f5c3796ea391f01a919fa35bc7ce8f1eec10",
+      "object_sha256_in_prior_replay": "88b83fcdee578fa8515cabd189c2ae0990d9bfd4068630e5e46d51dd4e9d5312",
+      "imports": [
+        "GeometryRootABI",
+        "Paper7.NativeDfsNumberedField",
+        "Paper7.NativeDfsOriginalIncidences"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "1fc44d4ed25c88683f29e676438988a73e81d98c7a4c0d6fea9b4be78410fe59"
+    },
+    "OriginalEdgeLoop": {
+      "source_sha256": "354b1d1a4990296515bc6454b66c14b97d9b33c002ea17eada88f3f718774642",
+      "object_sha256_in_prior_replay": "1f4181e1b3ac11cb80d6e2720eedcbaf1df31581a286f93d1cff486b63a96b28",
+      "imports": [
+        "OriginalEdgeEmission",
+        "Paper7.NativeDfsMeasuredIteration"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "e1dd95f371ec0651cb7363743d520aa43099ed62974b8544720d5c1927e49b6d"
+    },
+    "OriginalEdgeStep": {
+      "source_sha256": "ed1f2680aa487e7d8f8ff0a861648d1640ddad9bfd0b53e4b72495e0dbcc03cb",
+      "object_sha256_in_prior_replay": "8a5982b1bb1989f5b6fb094af39f5d59ae819fbb13e8562134ca45acddfe6527",
+      "imports": [
+        "OriginalEdgeLoop",
+        "Paper7.NativeDfsFileTerms"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "aea8f07895211d619931d483a6f48770a0b2fb94c7b09d29b59599a68f3ca5f6"
+    },
+    "OriginalMeasuredEdgeCount": {
+      "source_sha256": "8d3de509ef319ee7a62a564b70c689cc5b13c78f44f5d48e2d22704f422ca280",
+      "object_sha256_in_prior_replay": "aaa6cb8646b1d4595edb8884e0fe99205b253bdc41cdcdfdcfa3c2bf595f64f4",
+      "imports": [
+        "CP131.DiagonalSourceMeasures",
+        "Paper7.NativeDfsRawParameterFields",
+        "Paper7.NativeDfsFileTerms"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "PHYSICAL_FOUR_FIELD_RECEIPT.json"
+      }
+    },
+    "QueryFrame": {
+      "source_sha256": "96bd54eac09e4f55171ea842b88804139665d4b5e538e0a38771569d123f1ce8",
+      "object_sha256_in_prior_replay": "228ea29c6530670a5327fa7a80b67898a252843c4c2b18d08cb84a8d23ed7239",
+      "imports": [
+        "Std"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "45d9db5fec5b3f60f83e13dfb2b3e23b3f822906df5ffcb7cfc0a3b7731bfd3b"
+    },
+    "RawOwnerTape": {
+      "source_sha256": "434ea1611663bbd62471a0a1ae1a5e0e3a42427d3eaa3367d3e2e4ef288b9728",
+      "object_sha256_in_prior_replay": "9dcfe71a727f21f0a82fa86d8e0d958f287e39a120928d4dc25d2ee6913ae54f",
+      "imports": [
+        "MeasuredInverseFile",
+        "CertificateTapeLookup"
+      ],
+      "provenance": {
+        "kind": "prior exact-source and strict-log hash manifest, original object audited separately",
+        "hash_manifest": "EXACT_SHA256SUMS",
+        "hash_manifest_sha256": "201a8648869a145c366c5db273aa7657b1713ffa67371fbf1cfccf012b26e20f",
+        "strict_log_sha256": "5c2716c5f59c974232c26b04b77f9715a63c578f5e932b77095cf3fd5fee436a"
+      },
+      "strict_log_sha256": "5c2716c5f59c974232c26b04b77f9715a63c578f5e932b77095cf3fd5fee436a"
+    },
+    "ScheduleClock": {
+      "source_sha256": "eaa0d8b93a7cb0cf0bbe357a75a818535969a657fee0a469afd9768c0b31a938",
+      "object_sha256_in_prior_replay": "5027033bce3efdacbc457cb97827cea9c54ba4e4182139d27327a19c5aa84ab6",
+      "imports": [
+        "NativeMeasuredSchedule",
+        "NativeEvaluatorClock",
+        "NativeDispatcher"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "ScheduleClock-status.json"
+      },
+      "strict_log_sha256": "6c2d4c835da97070cea601928d30d33b9814117df5d37ef586cf755aeb1fa0a0"
+    },
+    "SevenFieldChronologyQuery": {
+      "source_sha256": "6880912d21206435e8f6807f10308a9eb355b50f0a30177f84bdfd0cceb39f16",
+      "object_sha256_in_prior_replay": "de63615f5dd0b170c94e901d4f8270a1479c888a53aa17b06f5fc659aa9f30d4",
+      "imports": [
+        "ChronologyAlignedRows",
+        "Paper7.NativeValueMenuLoop",
+        "Paper7.NativeValueTotalFile"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ConcreteChronologicalGraphSender_Strict.zip",
+        "sha256": "df804bf27fbbea9cede452c284066856f35554401069e8f4ee5ab25be9025765",
+        "archive_source": "SevenFieldChronologyQuery.lean",
+        "archive_object": "SevenFieldChronologyQuery.olean"
+      }
+    },
+    "VacantFrozenAlignment": {
+      "source_sha256": "fee80bec64326cd0c68702b33fd42be0db8f64f1df2de910848a037b2a9cb884",
+      "object_sha256_in_prior_replay": "433d842d3dec26438e94b02ec98034b76241d30ca7ae6748146ab54e7d58cb94",
+      "imports": [
+        "VacantSeatSerialization",
+        "Paper7.AlgebraPermissionDiagonalSlots",
+        "Paper7.NativePhysicalGraphBytes",
+        "Paper7.FinitePrecisionUniversalBits"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "status.json"
+      },
+      "strict_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "VacantSeatSerialization": {
+      "source_sha256": "13121204fa982a3e08ebe3422bf78c011b6c14f77ec10a66d71cad11f1252537",
+      "object_sha256_in_prior_replay": "9978caba896a76662e7d77080f722680d30983193d0e0aadb10e2b2c30d2d8e4",
+      "imports": [
+        "Std"
+      ],
+      "provenance": {
+        "kind": "prior per-module receipt",
+        "receipt": "diag-full-status.json"
+      },
+      "strict_log_sha256": "eb8de30fc724abbab77960e0865a1a748b1d97af53ee00a58299ab739d876be0"
+    },
+    "WireDomainDispatch": {
+      "source_sha256": "3f392a872a0ed34fd33f8c0504c761fa3eec4dba1e53d3b8d75beb361d4ad5aa",
+      "object_sha256_in_prior_replay": "2f85afdc23b584897be445faa7acbce9c483aa89cd09d4669ca22a31e3270092",
+      "imports": [
+        "NativeOldFieldsExact",
+        "Paper7.NativeDfsComparedFields"
+      ],
+      "provenance": {
+        "kind": "prior authenticated archive",
+        "archive": "CP131_ExactOriginalRows_Strict.zip",
+        "sha256": "764742038e734872ec2f8d08761663cdbebd0b43dc6472b97bb675705966f527",
+        "archive_source": "WireDomainDispatch.lean",
+        "archive_object": "WireDomainDispatch.olean"
+      }
+    }
+  }
+}

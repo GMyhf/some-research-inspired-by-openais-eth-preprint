@@ -1,0 +1,66 @@
+{
+  "checked_utc": "2026-11-30T13:38:24.687841+00:00",
+  "scope": "Section 30.14 measured physical core, legal chart, and exact count",
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "lean_exe_sha256": "20bc808248e38cf072f84f4eb389f8f98e5925d703bcbfa400d9dd44f310c4db",
+  "strict_flags": [
+    "-j1",
+    "-s",
+    "65536",
+    "-DwarningAsError=true"
+  ],
+  "replay": "four owned modules independently rebuilt from an initially empty object directory; checked baseline and chronological dependencies reused",
+  "owned_modules": 4,
+  "all_owned_declarations": 69,
+  "owned_theorems": 43,
+  "transitive_axiom_allowlist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "baseline": {
+    "actual_input_sha256": "925dd58ad3ba699dd1dee96d89614f4213963570d19c5d349b62234eedef48eb",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+  },
+  "direct_dependency_objects": {
+    "CanonicalPacketFullClock": {
+      "object_sha256": "1ddbb1c09042a6d3f155819cb0828d590c34604ecdbc602ab1c0b998e7014bc6"
+    },
+    "Paper7.AlgebraPermissionDiagonalCensus": {
+      "object_sha256": "82be495bf23b19bbeda85462e7096908b60d57daf96dd3d17ceb93c66037e364"
+    },
+    "Paper7.AlgebraPermissionDiagonalProbeRead": {
+      "object_sha256": "d5efa36de7be7efcd2842d395589b1d926551458339735262f11fc3a131ecabe"
+    },
+    "Paper7.AlgebraPermissionUniversalMarkedCNF": {
+      "object_sha256": "515526e1181c259e47746e385167e79524ca0d45fc1428ac0cef3b5b8c8eec87"
+    }
+  },
+  "modules": {
+    "SectionPhysicalCoreSupport": {
+      "source_sha256": "fff4ad37878ede88c2422a55ce859909ceeefd5e3cc71bca209968660cfab41b",
+      "olean_sha256": "5385f3919050bb2d955735f638f6ce866b2dfcf0a8856af31dfd294f19fe2243",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "SectionPermittedChoice": {
+      "source_sha256": "c8070eb9df3b2767deea1f84405b1b86b7c390204740e7c397ea436866234117",
+      "olean_sha256": "64205b0ee0f82af7d6f5d8559befdf1eae85760f4691d41a0d85ab11cfc92e77",
+      "log_sha256": "67c53eb7602492886af4f11436b04b59c336434dd14ef2976715108459fcbaeb"
+    },
+    "SectionNoWrapInteger": {
+      "source_sha256": "c0ca09f94f581a56aa32267e2b13c773e832c6140403482330e1c6f5f44f6235",
+      "olean_sha256": "b4a04da2685c23650bab141262fcd86e5eb2a7b8c9ba17287cbeac0b62c933aa",
+      "log_sha256": "09a6530f18db220d749e6161fa5630c25e1243ec4b57592de588022d84443286"
+    },
+    "SectionPhysicalNumbering": {
+      "source_sha256": "1559c23f32d2bc8d6b78b7f5b4c9ba1a20459d4aaebe0cd2176f9099cf2812c9",
+      "olean_sha256": "ef9cfacec1e18712f95ae5e050f07476bd904dbff5aad29333d68a55def046b3",
+      "log_sha256": "4c7a8767103c857193972fd6fc12aec0808b146508836e58099fecd9094aec7f"
+    },
+    "AuditOriginalScope": {
+      "source_sha256": "095148e1304142f09ecce160163f11cd9cfa8176781ed62360261235d97287ff",
+      "olean_sha256": "d797ea9ad4c28a99c407bb06aeb146d31a40937a76524db6c3c718940e83b638",
+      "log_sha256": "3c326feff7860f6c5457c83b2f1cd175bba503390b006cafc33d40aec76678ed"
+    }
+  }
+}

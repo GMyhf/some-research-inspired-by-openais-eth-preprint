@@ -1,0 +1,2 @@
+'Paper7.DiagonalFrontend.FiberSuccessorTape.first_file' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.FiberSuccessorTape.successor_file' depends on axioms: [propext, Classical.choice, Quot.sound]

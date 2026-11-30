@@ -1,0 +1,2 @@
+'Paper7.DiagonalCompose.ChronologicalConcrete.original_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.ChronologicalConcrete.actual_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]

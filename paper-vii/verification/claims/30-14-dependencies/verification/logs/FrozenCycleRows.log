@@ -1,0 +1,7 @@
+'Paper7.DiagonalFrontend.FrozenCycleRows.carrier_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.FrozenCycleRows.clause_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.FrozenCycleRows.next_index_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.FrozenCycleRows.next_index_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalFrontend.FrozenCycleRows.negative_cycle_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

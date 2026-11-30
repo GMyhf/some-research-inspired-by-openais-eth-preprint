@@ -1,0 +1,11 @@
+正文或工单要求	新增 Lean 声明	输入或前提	精确结果
+§30.4a 的平面环用于 §31.23d 的同一端点	Paper7.DegreeThreeHamiltonian.PlanarOddEndpoint.query、.distinct、.incoming	任意冻结 Compiler.Input	输出沿用 Regular.Matrix.output 构造平面图时的整个矩阵，唯一进入 first 的边来自 second
+指定首尾的环到路径	CP131.ForcedClosingArc.used、CP131.ForcedClosingArc.equiv	任意边关系，每个顶点到 s 的边等价于该顶点等于 t	全部生成置换与首 s 末 t 路径逐一对应，具体 incoming 由最后一列证明
+原矩阵中启用的边	PlanarOddEndpoint.enabled_iff、.cyclesPaths	无自环矩阵，实际矩阵的该条件由原表导出	banned (MatrixArcs.arcs q.graph) 的逐边语义，原选边 Hamilton 环与原端点生成路径等价
+读入、生成与规模	PlanarOddEndpoint.physical、.raw_length	Compiler.raw、ArcQuery.raw	原普通机器输出含所有矩阵单元和两个地址的完整查询，求出精确文件位数
+同图平面性、总度与路径数	PlanarOddEndpoint.Shape、.table、.table_count	p.T.Live 且 0 < p.m	同一 query p 同时得到实际矩阵图画、逐点总度恰三、入出度界及源模型到原端点路径的等价
+§31.23d 的原二进制输入	PlanarOddEndpoint.parsimonious	任意 ReductionLanguages.SharpP f	同一个原输入唯一变化的普通打印机输出平面指定端点图，原核心计数等于 f(x)
+奇数版、正值、恢复及规模	PlanarOddEndpoint.Query、.original	任意 ReductionLanguages.SharpP f	原 OddCore.Query 加实际矩阵的平面承诺，同图原计数 C=2f(x)+1、Odd C、C>0、(C−1)/2=f(x)，查询长度多项式界及真实二进制回复机
+困难性传递	PlanarOddEndpoint.complete	一台在完整平面、至多三度、奇数计数承诺域正确输出原二进制数的普通机	NativeValueOracle.CountsInFP
+有限实例	PlanarOddEndpoint.Examples.zero_paths、.one_path、.three_paths、.three_planar_regular	三个显式的一行正恰一表，由定义验证 Live 且行数为一	同一实际构造的路径数分别为 0、1、3，第三图的同实例平面性和恰三度再次核验
+奇数零值与非零回复	PlanarOddEndpoint.Examples.constant_sharp、.constant_replies、.zero_reply、.one_reply	验证机零见证位并恒拒绝或恒接受	平面奇数端点图分别有 1、3 条路径，物理二进制回复分别恢复 0、1

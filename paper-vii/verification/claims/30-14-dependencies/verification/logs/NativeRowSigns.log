@@ -1,0 +1,7 @@
+'Paper7.DiagonalCompose.LocalBranches.selected_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.LocalBranches.on_request' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.LocalBranches.measured_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.LocalBranches.occurrence_tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper7.DiagonalCompose.LocalBranches.original_clause_request' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
