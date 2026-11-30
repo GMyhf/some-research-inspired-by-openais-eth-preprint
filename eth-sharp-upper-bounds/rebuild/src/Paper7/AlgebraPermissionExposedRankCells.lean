@@ -1,0 +1,54 @@
+import Paper7.AlgebraPermissionExposedShiftRun
+import Paper7.AlgebraPermissionExposedCompactRank
+
+/-! The one-hot word 1 advances by one bit precisely on the next
+used declaration. The whole prefix table gives a distinct compact
+owner address for every original literal pointer. -/
+namespace Paper7.PermissionExposedRankCells
+open PermissionExposedCountShift PermissionExposedShiftMachine PermissionExposedShiftRun PermissionExposedCompactRank
+  WordSimulation.MultiTape CounterCode.Stmt.Emitter BooleanTree Interpreter
+
+theorem grid_values (n w a f eb b:Term d) (v:Fin d→ℕ) (m:ℤ→Bool) (x:ℕ) (bad:Bool) (flags:ℕ→Bool)
+    (init:a.eval v+w.eval v≤b.eval v) (fr:f.eval v+n.eval v≤b.eval v) (er:eb.eval v<b.eval v)
+    (input:∀j<w.eval v,m (a.eval v+j:ℕ)=x.testBit j) (readBit:m (eb.eval v)=bad)
+    (readFlags:∀i<n.eval v,m (f.eval v+i:ℕ)=flags i):
+    let out:=rows 0 m ((emit n w a f eb b).rows v)
+    agree (b.eval v) out m ∧ ∀i≤n.eval v,∀j<w.eval v,
+      out (spot (b.eval v) (w.eval v) i j)=(value x bad flags i).testBit j:=by
+  let g:=grid n w b
+  let body:=formula a.up.up.up f.up.up.up eb.up.up.up b.up.up.up w.up.up.up (Cuboid.tick d) (Cuboid.column d)
+  let refm:=reference m (b.eval v) (w.eval v) x bad flags
+  have cap:g.base.eval v+g.times.eval v*(g.levels.eval v*g.width.eval v)≤(endT n w b).eval v:=by
+    simp only [g,grid,endT,Term.times_value,Term.plus,Term.eval,Bin.eval,Nat.one_mul,le_refl]
+  have seed:agree (g.base.eval v) m refm:=Cuboid.view_before m _ _ _ _
+  have whole:=Cuboid.memory g body v (endT n w b) m refm cap seed (by
+    intro i hi h hh j hj
+    have ind:i≤n.eval v:=by change i<n.eval v+1 at hi;omega
+    have hole:h=0:=by change h<1 at hh;omega
+    subst h
+    let v':=Cuboid.env v i 0 j
+    obtain ⟨ti,_,co⟩:=Cuboid.selections v i 0 j
+    have aq:=Cuboid.raised a v i 0 j;have fq:=Cuboid.raised f v i 0 j;have eq:=Cuboid.raised eb v i 0 j
+    have bq:=Cuboid.raised b v i 0 j;have wq:=Cuboid.raised w v i 0 j
+    have ch:=checked a.up.up.up f.up.up.up eb.up.up.up b.up.up.up w.up.up.up (Cuboid.tick d) (Cuboid.column d) v' m x bad flags
+      (n:=n.eval v) (by rw [ti];exact ind) (by rw [co,wq];exact hj) (by rwa [aq,wq,bq]) (by rwa [fq,bq])
+      (by rwa [eq,bq]) (by rw [wq,aq];exact input) (by rwa [eq]) (by rw [fq];exact readFlags)
+    simp only [v',bq,wq,ti,co] at ch
+    refine ⟨ch.1,ch.2.trans (at_ m _ _ x bad flags i j hj).symm⟩)
+  have end_:g.base.eval v+g.times.eval v*(g.levels.eval v*g.width.eval v)=b.eval v+(n.eval v+1)*w.eval v:=by
+    simp only [g,grid,Term.plus,Term.eval,Bin.eval,Nat.one_mul]
+  rw [end_] at whole
+  constructor
+  · intro i hi;exact (whole i (hi.trans_le (Nat.le_add_right ..))).trans (seed i hi).symm
+  · intro i hi j hj
+    have access:=Cuboid.inside (b.eval v) (n.eval v+1) 1 (w.eval v) i 0 j (by omega) (by decide) hj
+    rw [Nat.one_mul] at access
+    exact (whole _ access).trans (at_ m _ _ x bad flags i j hj)
+
+theorem one_hot (bs:ℕ→Bool) (i j:ℕ):(value 1 false bs i).testBit j=decide (j=rank bs i):=by
+  simp only [value,Bool.false_eq_true,if_false,Nat.one_mul,rank,Nat.testBit_two_pow]
+  apply Bool.eq_iff_iff.mpr;rw [decide_eq_true_eq,decide_eq_true_eq];exact eq_comm
+
+#print axioms grid_values
+#print axioms one_hot
+end Paper7.PermissionExposedRankCells

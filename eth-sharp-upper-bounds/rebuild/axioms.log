@@ -1,0 +1,2 @@
+'SharpETH.Fixed.ConcreteNative.sharp_fixed_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Ordinary.t2_fully_native_both' depends on axioms: [propext, Classical.choice, Quot.sound]
