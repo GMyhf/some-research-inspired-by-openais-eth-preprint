@@ -31,8 +31,8 @@
     {
       "paper": "root-separation/paper/editorial/root_separation",
       "pages": 21,
-      "sha256": "ee5a9ada99f7fc82cda7f813b8143d6ca958d2fc0a4c5a03aac8ce55696e2100",
-      "tex_sha256": "93b6d7c5abb7406a43bf149c70b95d989c4d5a1da191780c522ab0c7fdc06388",
+      "sha256": "6bd5f233d5a9c74bbbe752762304c652f10c24ed5c8a6d2774ced9ccd436d182",
+      "tex_sha256": "96490112f46f53d8fa239d6ed66315a3e58535206c2d41267279ca4951fa6d30",
       "compiler": "XeLaTeX/XDVIPDFMX",
       "undefined_references_or_citations": false,
       "flags": "edited standard source; reader-facing verification wording"
@@ -40,8 +40,8 @@
     {
       "paper": "rank-budget-barriers/paper/editorial/rank_budget_barriers",
       "pages": 45,
-      "sha256": "9b879b0ad6c7b1850ade8074acce0e1daf8fc6ec78eaee38134f07b2ebdeb450",
-      "tex_sha256": "89e46fa9d34844b84bb7325995ea0b6e071e379cc7b7c01e2450dafd085237a0",
+      "sha256": "b371ace489369df307ac653ea32183039735b16aef8e0717e67bbb236c211927",
+      "tex_sha256": "0806fc8401c5e2353a6a1f1062c5d139fe9e9d9065f6525b2af6c89f330b3612",
       "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
       "flags": "cached TeX bundle; revised input-degree bound in §18.1; only page 43 text changed"
@@ -59,8 +59,8 @@
     {
       "paper": "sparse-interpolation/paper/editorial/Grenet",
       "pages": 7,
-      "sha256": "841761c10c39ab0be55f98272981ea6c4160f15688ff437844f81a917ff04b0c",
-      "tex_sha256": "6d2f210d5b8bbef8396d2c516680fedeb1e54cf87edfb8923729f89995cdf58f",
+      "sha256": "824caa42b8fe56b57700a4b15c4820b211e847817fb2b6ebfec1899ccb9ac001",
+      "tex_sha256": "1f474e149d448515453773130d2b3c77841ca6376182656e2f193a5d44f63b54",
       "compiler": "Tectonic XeTeX/XDVIPDFMX",
       "undefined_references_or_citations": false,
       "flags": "Section 4 forced-factor degree proof for either parity majority"

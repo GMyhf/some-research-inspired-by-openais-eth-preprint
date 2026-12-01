@@ -8,6 +8,8 @@ Each paper has its own directory. Papers 2 and 3 share a [Lean project](shared/r
 
 [Editorial editions (PDF and LaTeX)](EDITORIAL_EDITIONS.md) are available alongside the original verification editions and reuse the same Lean projects.
 
+After changing a PDF, TeX source or README that a hash record covers, run `python check_release_hashes.py` to check `EDITORIAL_BUILDS.json` and the `SHA256SUMS.txt` manifests.
+
 **Lean source inventory:** [18,175 tracked files and 1,565,753 physical lines](#lean-source-inventory), counted by repository path. See [declaration counts and audit scope](#lean-declaration-counts-and-audit-scope) for proof-environment statistics.
 
 | Paper (PDF) | Directory | Lean verification |
