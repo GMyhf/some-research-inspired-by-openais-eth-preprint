@@ -94,6 +94,8 @@ This paper studies what finite-precision interfaces can compute and what their a
 
 ## Sharp Time Upper Bounds for Exact Counting of Bounded-Width CNFs
 
+The two rates come from [Appendix D of OpenAI's ETH preprint](https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-reduction.tex). This note contributes a machine-level Lean formalization in a separate file-tape model, not a new asymptotic rate or a port to OpenAI's official Lean project.
+
 For each fixed clause width, an ordinary file-tape machine computes the exact model count from canonical CNF bytes and uses polynomial visited-tape space. The time bound is a polynomial factor times $2^{O(n/\sqrt{\log n})}$ at fixed clause density and $2^{O(n\log\log n/\sqrt{\log n})}$ at arbitrary density. The general theorem uses the same machine for both regimes; the machine is chosen before the density constant.
 
 [Paper (PDF)](eth-sharp-upper-bounds/paper.pdf) · [LaTeX](eth-sharp-upper-bounds/paper.tex) · [Lean theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) · [Standalone Lean sources and replay instructions](eth-sharp-upper-bounds/rebuild/README.md)
