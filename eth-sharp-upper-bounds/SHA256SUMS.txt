@@ -922,3 +922,9 @@ c2507f2d013499f76b66e7aa022b238677d6a097e2190f772074d70eb67ab568  ./T2/SOURCE_OV
 adca5ab4cf0f090bd0e2673eb00c2dad2f7559bebca8c7d86e1ad81d36c8be69  ./THEOREM_CROSSWALK.md
 f9632fd352df7f4aafc7f12cf22f2188236188a75350865d4e5c4cef4692613d  ./paper.pdf
 52bcdccfbb2d3fe93b027ff072cde383e00522946f7b7dde2b735def6d8dff52  ./paper.tex
+7f4368972584f48d986789bd3278482d913d8df774a7aa97bbb1ebe706a9efaa  ./rebuild/full-declaration-audit/AuditStoredBodies.lean
+3b72ebb2b02c0b54ca87b3895032b1c43c709c1d4df5f00b77e4cb8676bb5720  ./rebuild/full-declaration-audit/AuditStoredBodies.log
+ff1c399d53ef453bb387639d10916d4287ac6a00d7c9d1564aa30972fe9330c8  ./rebuild/full-declaration-audit/README.md
+72030f8764b32351cb5a0b70d8325da6a6bef044b5e2e98b10f0e7a68adf674a  ./rebuild/full-declaration-audit/declarations-by-module.tsv
+9dace17b73331ba8bab3537e55d982cb8531371dce88998eb8cef22593acfa34  ./rebuild/full-declaration-audit/module-counts.tsv
+dee154743876c01669d5797ce09abb7a02ad69119ed3b8414d589fba9760f508  ./rebuild/full-declaration-audit/receipt.json

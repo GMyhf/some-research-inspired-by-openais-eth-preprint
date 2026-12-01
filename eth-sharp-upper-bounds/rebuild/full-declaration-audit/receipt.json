@@ -1,0 +1,23 @@
+{
+  "baseline_source_commit": "d2360d2b1e4c8188e97bb85bdcb6b914e4a3470b",
+  "lean": "Lean 4.24.0 (797c613eb9b6d4ec95db23e3e00af9ac6657f24b)",
+  "scope": "Sharp ETH upper bounds",
+  "modules_in_audit": 4063,
+  "declaration_rows": 91516,
+  "theorem_rows": 55099,
+  "distinct_stored_names": 91326,
+  "stored_body_fallback_rows": 194,
+  "project_axioms": 0,
+  "sorryAx_dependencies": 0,
+  "axiom_dependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "files_sha256": {
+    "AuditStoredBodies.lean": "7f4368972584f48d986789bd3278482d913d8df774a7aa97bbb1ebe706a9efaa",
+    "AuditStoredBodies.log": "3b72ebb2b02c0b54ca87b3895032b1c43c709c1d4df5f00b77e4cb8676bb5720",
+    "module-counts.tsv": "9dace17b73331ba8bab3537e55d982cb8531371dce88998eb8cef22593acfa34",
+    "declarations-by-module.tsv": "72030f8764b32351cb5a0b70d8325da6a6bef044b5e2e98b10f0e7a68adf674a"
+  }
+}

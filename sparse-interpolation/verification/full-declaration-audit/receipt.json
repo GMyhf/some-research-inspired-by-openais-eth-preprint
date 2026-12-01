@@ -1,0 +1,33 @@
+{
+  "baseline_source_commit": "d2360d2b1e4c8188e97bb85bdcb6b914e4a3470b",
+  "lean": "Lean 4.24.0 (797c613eb9b6d4ec95db23e3e00af9ac6657f24b)",
+  "scope": "Sparse interpolation",
+  "modules_in_audit": 48,
+  "declaration_rows": 839,
+  "theorem_rows": 721,
+  "distinct_stored_names": 834,
+  "stored_body_fallback_rows": 5,
+  "project_axioms": 0,
+  "sorryAx_dependencies": 0,
+  "axiom_dependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "files_sha256": {
+    "AuditStoredBodies.lean": "df7125446170aeffef7678ea204052c5ba6490f5922dc13152bb28a65380ebbe",
+    "AuditStoredBodies.log": "32ed83f43fbd6a62ec6b321ee86260173a0e33736f2041001ac30841434527c6",
+    "module-counts.tsv": "032602bdbaeaa7c94d9cbe224b1fbce4987c50c377b93263d13b13a062855ae2",
+    "declarations-by-module.tsv": "cee288ca6d7cdb22553dd847ce31f3c7ceae0a6df786bd4975de4fae6a115ed4"
+  },
+  "paper_core": {
+    "modules": 47,
+    "declarations": 837,
+    "theorems": 719
+  },
+  "editorial_check": {
+    "modules": 1,
+    "declarations": 2,
+    "theorems": 2
+  }
+}

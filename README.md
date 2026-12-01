@@ -100,13 +100,13 @@ For each fixed clause width, an ordinary file-tape machine computes the exact mo
 
 [Paper (PDF)](eth-sharp-upper-bounds/paper.pdf) · [LaTeX](eth-sharp-upper-bounds/paper.tex) · [Lean theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) · [Standalone Lean sources and replay instructions](eth-sharp-upper-bounds/rebuild/README.md)
 
-A clean project replay on Lean 4.24.0 with pinned Mathlib built all 4,063 source modules. Both main theorems passed the standard-axiom check. [Replay receipt](eth-sharp-upper-bounds/rebuild/receipt.json) · [Axiom log](eth-sharp-upper-bounds/rebuild/axioms.log)
+A clean project replay on Lean 4.24.0 with pinned Mathlib built all 4,063 source modules. The [full declaration audit](eth-sharp-upper-bounds/rebuild/full-declaration-audit/README.md) checked 91,516 declaration rows, including 55,099 theorem declarations, and found only standard axiom dependencies. Counts include reused project modules. [Replay receipt](eth-sharp-upper-bounds/rebuild/receipt.json)
 
 ## Sharp sample bounds for sparse interpolation on prescribed arithmetic progressions
 
 For polynomials with at most $t$ terms and unbounded degree, how many consecutive evaluations on a prescribed arithmetic progression determine the polynomial? Over a nonzero commutative ring with identity and torsion-free additive group, every progression with a non-zero-divisor step succeeds after $4t$ evaluations. For each such ring and step, some start requires all $4t$. The paper also determines the exact minimum for each rational normalized start.
 
-[Paper (PDF)](sparse-interpolation/paper/Grenet.pdf) · [LaTeX source](sparse-interpolation/paper/Grenet.tex) · [Lean and reproduction instructions](sparse-interpolation/README.md)
+[Paper (PDF)](sparse-interpolation/paper/Grenet.pdf) · [LaTeX source](sparse-interpolation/paper/Grenet.tex) · [Lean and reproduction instructions](sparse-interpolation/README.md) · [Full declaration audit](sparse-interpolation/verification/full-declaration-audit/README.md)
 
 ## Contact
 
