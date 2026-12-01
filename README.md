@@ -8,6 +8,8 @@ Each paper has its own directory. Papers 2 and 3 share a [Lean project](shared/r
 
 [Editorial editions (PDF and LaTeX)](EDITORIAL_EDITIONS.md) are available alongside the original verification editions and reuse the same Lean projects.
 
+**Lean source inventory:** [18,175 tracked files and 1,565,753 physical lines](#lean-source-inventory), counted by repository path. See [declaration counts and audit scope](#lean-declaration-counts-and-audit-scope) for proof-environment statistics.
+
 | Paper (PDF) | Directory | Lean verification |
 | --- | --- | --- |
 | [Optimal Degrees for Local Polynomial Reconstruction on the Boolean Cube](boolean-cube/paper/paper.pdf) | [Paper 1](boolean-cube/README.md) | [Theorem index](boolean-cube/FORMALIZATION_SCOPE.md) · [Verification record](boolean-cube/VERIFICATION.md) |
@@ -90,7 +92,7 @@ Which information survives finite-precision interpolation, and how much does it 
 
 This paper studies what finite-precision interfaces can compute and what their actual executions cost. The O2 theorem gives a two-way equivalence: under the stated source-table assumptions, the specified family of addressed values has a fixed polynomial-time evaluator exactly when exact Boolean witness counting is in FP. Section 30.14 gives an ordinary-machine exact counting bound for the clone layout numbered in input clause order, with a separate endpoint for the full high-precision word.
 
-[Paper (PDF)](paper-vii/Exact_Computation_at_Finite_Precision.pdf) · [LaTeX](paper-vii/Exact_Computation_at_Finite_Precision.tex) · [Lean sources](paper-vii/formal/) · [Verification scope](paper-vii/verification/SCOPE.md)
+[Paper (PDF)](paper-vii/Exact_Computation_at_Finite_Precision.pdf) · [LaTeX](paper-vii/Exact_Computation_at_Finite_Precision.tex) · [Lean sources](paper-vii/formal/) · [Verification scope](paper-vii/verification/SCOPE.md) · [Abstract and introduction (revised PDF)](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/b31d4b60847453e8f40d493470855064200d31c7/paper-vii/Exact_Computation_at_Finite_Precision.pdf#page=2)
 
 ## Sharp Time Upper Bounds for Exact Counting of Bounded-Width CNFs
 
@@ -110,7 +112,7 @@ For polynomials with at most $t$ terms and unbounded degree, how many consecutiv
 
 ## Lean declaration counts and audit scope
 
-Except for the current Paper 5 row, these figures come from the public audit records available at [commit `27f0f66`](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/27f0f6690b3199190509a57cdc1f1c11a099be01). The current Paper 5 row comes from its separate [build and audit receipt](rank-budget-barriers/verification/full-declaration-audit/receipt.json). A declaration count is a count of Lean declaration records in the indicated audit, generally keyed by module and declaration name. It can include private helpers and compiler-generated declarations. The theorem column counts Lean theorem declarations, not independent mathematical results or the number of prose claims covered. A named axiom check is a different metric.
+These figures are taken from the audit record linked in each row. Some records cover frozen or historical builds; they are not a fresh audit of every tracked file in the current source inventory. A declaration count is a count of Lean declaration records in the indicated audit, generally keyed by module and declaration name. It can include private helpers and compiler-generated declarations. The theorem column counts Lean theorem declarations, not independent mathematical results or the number of prose claims covered. A named axiom check is a different metric.
 
 | Paper / recorded project scope | Declaration rows | Lean theorem declarations | Evidence |
 | --- | ---: | ---: | --- |
@@ -128,6 +130,26 @@ Except for the current Paper 5 row, these figures come from the public audit rec
 - **Paper 5’s historical count.** The [earlier 643-module audit](rank-budget-barriers/verification/joint-kernel.txt) counted 12,664 declarations and 8,370 theorem declarations with the merged-environment owner filter. The current row also counts the stored variants whose names resolve to a different owner; the two counting scopes are not interchangeable.
 - **No repository-wide total is implied.** Independent paper projects are not deduplicated across papers. The two Paper 6 routes overlap, and Paper 9's standalone closure includes reused project modules. Do not add these rows to infer a unique repository declaration count.
 - **Verification and coverage differ.** The linked records describe each clean or incremental replay and its axiom policy. The paper-specific theorem maps describe correspondence with the mathematical claims.
+
+## Lean source inventory
+
+The table counts every tracked regular file whose path ends in `.lean` in the [source snapshot `b31d4b6`](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/b31d4b60847453e8f40d493470855064200d31c7). A physical line is a newline-terminated line or the final nonempty line segment without a newline. Blank lines, comments and Lean build configuration files count. Paths are the unit of counting, so copies in separate projects or replay directories are retained. Untracked build objects, external dependencies not committed here, and Lean source inside archives are excluded.
+
+| Repository directory | Tracked `.lean` files | Physical lines |
+| --- | ---: | ---: |
+| [Boolean cube](boolean-cube/) | 39 | 6,107 |
+| [Node-dependent reconstruction](node-dependent-reconstruction/) | 11 | 1,439 |
+| [Ternary local recovery](ternary-local-recovery/) | 7 | 1,247 |
+| [Shared proof sources](shared/) | 107 | 18,735 |
+| [Root separation](root-separation/) | 190 | 26,633 |
+| [Rank-budget barriers](rank-budget-barriers/) | 676 | 78,056 |
+| [Retained execution](checked-retained-execution/) | 3,207 | 345,281 |
+| [Exact computation](paper-vii/) | 9,197 | 690,449 |
+| [Sparse interpolation](sparse-interpolation/) | 49 | 6,777 |
+| [Sharp ETH upper bounds](eth-sharp-upper-bounds/) | 4,692 | 391,029 |
+| **Repository total** | **18,175** | **1,565,753** |
+
+These are source-tree metrics, not counts of independent proofs or recompiled modules. In particular, Papers 2 and 3 share a proof project, and the upper-bound directory includes reused source files. The audit table above gives a separate measure.
 
 ## Lean source layout
 
