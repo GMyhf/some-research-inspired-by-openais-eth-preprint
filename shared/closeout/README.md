@@ -24,14 +24,4 @@
 
 ## Replaying the Lean proof sources
 
-Each proof-source group is compiled separately against its existing
-Lake project. First build the corresponding baseline from this repository
-using its committed toolchain and dependency pins. The current project roots are [boolean-cube](../../boolean-cube/) for Paper 1, [shared/reconstruction/formal](../reconstruction/formal/) for Papers 2–3, [root-separation/formal](../../root-separation/formal/) for Paper 4 and [rank-budget-barriers/formal](../../rank-budget-barriers/formal/) for Paper 5. The proof sources are in their respective paper directories.
-In a new output directory on Lean's module search path, compile these proof
-files in their local import order, treating warnings as errors. Paper 5's
-P5OverlayPinnedSqZeroLib is a vendored support module from the pinned Mathlib;
-its license is included, and it is not in the authored-module count. The
-existing PDF and TeX files have not changed. SHA256SUMS.txt lists the exact
-published Lean source bytes.
-
-SHA256SUMS.txt is the historical receipt for the original proof-source bundle, using its original paths. The Lean sources themselves live in their respective paper directories today.
+Build each paper from its normal Lean project rather than compiling separate proof-source directories. The papers keep their own pinned dependencies; Papers 2 and 3 continue to share the existing core library. The historical checksums below refer to the [original layout](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/c90c5c4eb7bb48fb99ab81bad61392452b0462e6/shared/closeout), and the original evidence is retained.

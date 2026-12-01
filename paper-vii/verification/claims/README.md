@@ -1,6 +1,6 @@
 # Lean declarations by section
 
-All proof sources are part of the same [Lean project](../../formal/), with the additional checks entered as a default Lake target. The [module-to-source map](../declaration-sources.tsv) identifies exact paths and source hashes. This directory holds statement maps and the archived audit evidence for those paths. The receipts identify the exact scope of each run.
+The source entry point for every current statement is the same [Lean project](../../formal/), whose default Lake build includes the verified claim modules. The copies in this directory are historical reproducibility inputs, not another proof project. The [module-to-source map](../declaration-sources.tsv) identifies exact paths and source hashes. This directory holds statement maps and the archived audit evidence for those paths. The receipts identify the exact scope of each run.
 
 | Directory | Correspondence |
 | --- | --- |

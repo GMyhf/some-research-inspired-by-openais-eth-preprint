@@ -46,7 +46,7 @@ lake exe cache get
 ./verify.ps1 -LogDirectory ../boolean-cube-audit-runs
 ```
 
-Run the verifier in PowerShell 7. It builds the baseline and supplements, then checks the axioms of the public theorems. For the build alone, run `lake build`. [Verification record](boolean-cube/VERIFICATION.md) · [AI disclosure](AI_DISCLOSURE.md)
+Run the verifier in PowerShell 7. It builds the complete paper project, then checks the axioms of the public theorems. For the build alone, run `lake build`. [Verification record](boolean-cube/VERIFICATION.md) · [AI disclosure](AI_DISCLOSURE.md)
 
 ## Rank lower bounds for node-dependent polynomial reconstruction in SAT counting
 
@@ -107,6 +107,14 @@ A clean project replay on Lean 4.24.0 with pinned Mathlib built all 4,063 source
 For polynomials with at most $t$ terms and unbounded degree, how many consecutive evaluations on a prescribed arithmetic progression determine the polynomial? Over a nonzero commutative ring with identity and torsion-free additive group, every progression with a non-zero-divisor step succeeds after $4t$ evaluations. For each such ring and step, some start requires all $4t$. The paper also determines the exact minimum for each rational normalized start.
 
 [Paper (PDF)](sparse-interpolation/paper/Grenet.pdf) · [LaTeX source](sparse-interpolation/paper/Grenet.tex) · [Lean and reproduction instructions](sparse-interpolation/README.md) · [Full declaration audit](sparse-interpolation/verification/full-declaration-audit/README.md)
+
+## Lean declaration audits
+
+Current declaration inventories and replay commands: [Paper 1](boolean-cube/verification/full-declaration-audit/README.md), [Papers 2–3 with their shared core](shared/reconstruction/verification/full-declaration-audit/README.md), [Paper 4](root-separation/verification/full-declaration-audit/README.md), [Paper 5](rank-budget-barriers/verification/joint-kernel.txt), [Paper 6](checked-retained-execution/verification/kernel.json), [Paper 7](paper-vii/verification/windows/final/strict_audit_receipt.json), [Paper 8](sparse-interpolation/verification/full-declaration-audit/README.md), and [Paper 9](eth-sharp-upper-bounds/rebuild/full-declaration-audit/README.md). These are project-scope counts; historical verification scopes may differ from current source-file counts.
+
+## Lean source layout
+
+Each paper has its own Lean entry point or existing shared core. The current proof modules are registered in the papers’ normal builds; section-specific logs and historical reproductions are retained as verification evidence.
 
 ## Contact
 

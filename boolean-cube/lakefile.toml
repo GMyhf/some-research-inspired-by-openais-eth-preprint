@@ -1,6 +1,6 @@
 name = "boolean_cube"
 version = "0.1.0"
-defaultTargets = ["BooleanCube", "Paper1Supplements"]
+defaultTargets = ["BooleanCube", "BooleanCubeProofs"]
 moreLeanArgs = ["-DwarningAsError=true"]
 
 [[require]]
@@ -13,8 +13,7 @@ name = "BooleanCube"
 globs = ["BooleanCube.*"]
 
 [[lean_lib]]
-name = "Paper1Supplements"
-srcDir = "supplements"
+name = "BooleanCubeProofs"
 roots = [
   "Paper1Eq18",
   "Paper1EvalKernel",

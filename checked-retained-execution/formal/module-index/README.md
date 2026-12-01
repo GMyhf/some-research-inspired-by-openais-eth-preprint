@@ -1,6 +1,6 @@
 # Lean module index
 
-The main route uses 3,136 modules and the binary route uses 1,483. Both import the same 1,479 shared source files. The two versions of `NativeProbeRing` have separate links. Each link below opens a table of individual Lean files.
+The historical Main route uses 3,136 modules and the binary route uses 1,483. Both import the same 1,479 shared source files. The two versions of `NativeProbeRing` have separate links. Each link below opens a table of individual Lean files. The 63 current Main additions are listed in [the current source plan](../current-main.json); they belong to the same replay and export.
 
 [Main count and time theorem](../sources/shared/Paper6R119LiteralSourceRun.lean) · [Binary count and time theorem](../sources/binary/CanonicalFreshPhysicalTime.lean) · [Main endpoint audit](../checks/main/R119ReplayEndpointAudit.lean) · [Binary endpoint audit](../checks/binary/R119ReplayEndpointAudit.lean) · [How to replay](../README.md)
 

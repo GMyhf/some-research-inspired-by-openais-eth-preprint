@@ -13,14 +13,14 @@ try {
         if ($LASTEXITCODE -ne 0) { throw "lake $($Arguments -join ' ') failed with exit code $LASTEXITCODE" }
     }
 
-    $supplements = @(Get-ChildItem -LiteralPath supplements -Filter '*.lean' -File | Sort-Object Name)
+    $sectionSources = @(Get-ChildItem -LiteralPath . -Filter 'Paper1*.lean' -File | Sort-Object Name)
     $baselineSources = @(Get-Item -LiteralPath BooleanCube.lean)
     $baselineSources += @(Get-ChildItem -LiteralPath BooleanCube -Filter '*.lean' -File -Recurse)
-    $proofSources = $baselineSources + $supplements + @(Get-Item -LiteralPath Audit.lean)
+    $proofSources = $baselineSources + $sectionSources + @(Get-Item -LiteralPath Audit.lean)
     $modules = @($baselineSources | ForEach-Object {
         $relative = [IO.Path]::GetRelativePath($PSScriptRoot, $_.FullName)
         $relative.Substring(0, $relative.Length - $_.Extension.Length).Replace('\', '.').Replace('/', '.')
-    }) + @($supplements | ForEach-Object { $_.BaseName })
+    }) + @($sectionSources | ForEach-Object { $_.BaseName })
     $modules = @($modules | Sort-Object -CaseSensitive)
     $allowedAxioms = @('propext', 'Classical.choice', 'Quot.sound')
     $holes = @($proofSources | Select-String -Pattern '\b(sorry|sorryAx|admit|axiom|native_decide|implemented_by|unsafe)\b')
@@ -49,22 +49,22 @@ try {
 
     Invoke-RecordedLake 'build.log' @('build')
 
-    # Use the module-local lists as the source of truth for the supplement checks.
+    # Use the module-local lists as the source of truth for the section checks.
     $baselineChecks = @(Select-String -LiteralPath Audit.lean -Pattern '^#print axioms (\S+)\s*$')
-    $supplementChecks = foreach ($source in $supplements) {
+    $sectionChecks = foreach ($source in $sectionSources) {
         $checks = @(Select-String -LiteralPath $source.FullName -Pattern '^#print axioms (\S+)\s*$')
         if (!$checks.Count) { throw "No named axiom checks in $($source.Name)" }
         $checks
     }
     $auditFile = Join-Path $runDirectory 'NamedAudit.lean'
-    @('import BooleanCube') + @($supplements | ForEach-Object { "import $($_.BaseName)" }) +
-        @('') + @(($baselineChecks + $supplementChecks).Line) |
+    @('import BooleanCube') + @($sectionSources | ForEach-Object { "import $($_.BaseName)" }) +
+        @('') + @(($baselineChecks + $sectionChecks).Line) |
         Set-Content -LiteralPath $auditFile -Encoding utf8NoBOM
 
     Invoke-RecordedLake 'axioms.log' @('env', 'lean', '-DwarningAsError=true', $auditFile)
     $axioms = Get-Content -LiteralPath (Join-Path $runDirectory 'axioms.log') -Raw
     $outputs = [regex]::Matches($axioms, "'([^']+)' (?:depends on axioms:\s*\[([^\]]*)\]|does not depend on any axioms)")
-    $named = @($baselineChecks + $supplementChecks | ForEach-Object { $_.Matches[0].Groups[1].Value })
+    $named = @($baselineChecks + $sectionChecks | ForEach-Object { $_.Matches[0].Groups[1].Value })
     $reported = @($outputs | ForEach-Object { $_.Groups[1].Value })
     if ($reported.Count -ne $named.Count -or (Compare-Object $named $reported -CaseSensitive)) {
         throw 'Axiom reports do not match the requested declaration names'
@@ -129,7 +129,7 @@ run_cmd
     } | Set-Content -LiteralPath (Join-Path $runDirectory 'source-sha256.txt') -Encoding utf8NoBOM
 
     $result = @(
-        "Verified $($outputs.Count) axiom reports ($($baselineChecks.Count) baseline, $($supplementChecks.Count) supplement)."
+        "Verified $($outputs.Count) axiom reports ($($baselineChecks.Count) baseline, $($sectionChecks.Count) section-specific)."
         "Audited $($summary.Groups[2].Value) public theorem declarations across $($modules.Count) library modules."
     )
     $result | Set-Content -LiteralPath (Join-Path $runDirectory 'result.txt') -Encoding utf8NoBOM

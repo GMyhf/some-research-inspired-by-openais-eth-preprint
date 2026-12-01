@@ -22,7 +22,7 @@ independent mathematical results. Third-party module declarations are not counte
 
 The audit used Lean 4.24.0 (797c613eb9b6d4ec95db23e3e00af9ac6657f24b) and the source-verified independent replay objects plus a fresh build of `EditorialDegree.lean`.
 
-Use the [source replay instructions](../../README.md#reproduce-the-checks) for the 47 paper modules. Copy [EditorialDegree.lean](../EditorialDegree.lean) into your scratch directory. With the paper objects and the same dependencies on `LEAN_PATH`, run `lean -DwarningAsError=true -o EditorialDegree.olean EditorialDegree.lean` there. Then include that output directory on `LEAN_PATH` as well.
+Use the [source replay instructions](../../README.md#reproduce-the-checks) for the 47 paper modules. The current source replay also builds EditorialDegree as part of the same project.
 
 From this directory, with those objects and dependency libraries on
 `LEAN_PATH`, run:

@@ -13,6 +13,11 @@
 - [Printed addresses](sources/main/J8R120DirectPrinted.lean): `J9R20SameFile.fixed_printed_full_roster_decodes_all_signs` chooses actual printed indices before the sign input and counts (N(p_t+1)) requests.
 - [Source graph](sources/main/J8R120GraphPack.lean): `J9R21Implication.cubic_graph_implication_fixed_full_J8` instantiates the full-precision result on the literal four-clone construction with the original entry precision (4N+1) and wire count (24N). No bound on the cost of evaluating an arbitrary slot follows from the number of addresses.
 
+## Native acquisition and same-layout statements
+
+- [Joint native acquisition](sources/main/P6JointActualPartitions.lean) and the [pool-to-receiver bridge](sources/main/P6JointPhysicalPool.lean) concern the same singleton receipt and its finite-precision projection, with supplied contraction plans and weights.
+- [Same-layout low erasure and high recovery](sources/main/P6JointWorld.lean) establishes both claims for the same legal four-clone layout under the stated precision and load hypotheses. It does not give a cheap acquisition algorithm for an arbitrary completed slot.
+
 ## Reproduction
 
 The current files are registered in the same Main source plan by [current-main.json](current-main.json), leaving the original R119 plan and historical receipts unchanged. Use the existing pinned replay driver:

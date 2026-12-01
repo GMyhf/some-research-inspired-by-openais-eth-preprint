@@ -9,6 +9,7 @@ root = Path(__file__).resolve().parent
 formal = root / "formal"
 evidence = root / "verification"
 records = (evidence / "modules.sha256").read_text().splitlines()
+records += (evidence / "current-section-modules.sha256").read_text().splitlines()
 expected = dict(record.split("  ", 1)[::-1] for record in records)
 actual = {p.name: sha256(p.read_bytes()).hexdigest() for p in formal.glob("*.lean")}
 if actual != expected:

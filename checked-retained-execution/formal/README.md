@@ -6,7 +6,7 @@ The directories below contain the complete source bytes of both verified Lean va
 
 ## Current Main statements
 
-The [C1 and J8 theorem index](CURRENT_THEOREMS.md) links the current formal statements and their [independent replay record](evidence/current-main-replay.json). The 12 files registered in `current-main.json` are part of Main replay and export. The R119 plan and historical receipts are preserved.
+The [C1 and J8 theorem index](CURRENT_THEOREMS.md) links the current formal statements and their [independent replay record](evidence/current-main-replay.json). The 63 files registered in `current-main.json` are part of Main replay and export, including the joint-acquisition and same-layout results. The R119 plan and historical receipts are preserved.
 
 ## Verify and reconstruct
 

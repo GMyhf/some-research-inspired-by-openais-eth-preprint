@@ -6,7 +6,7 @@ $modules=Get-Content (Join-Path $root 'MODULES.json') -Raw | ConvertFrom-Json
 $build=Join-Path $root ('replay-'+[DateTime]::UtcNow.ToString('yyyyMMdd-HHmmssfff'))
 [void](New-Item -ItemType Directory $build)
 $env:LEAN_PATH=(@($build)+$BaseLeanPath) -join [IO.Path]::PathSeparator
-foreach($m in $modules){Copy-Item -LiteralPath (Join-Path $root "lean/$m.lean") -Destination $build}
+foreach($m in $modules){Copy-Item -LiteralPath (Join-Path $root "../../formal/$m.lean") -Destination $build}
 Push-Location $build
 try {
  foreach($m in $modules){

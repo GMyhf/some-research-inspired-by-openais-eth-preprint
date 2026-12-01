@@ -32,7 +32,7 @@
 ## 合并重放与原文分派
 
 - Lean 4.24.0：643 个 Lake 目标模块、10 个随文证明模块、1 个支持模块，共 **654/654** 从源码重编通过；没有复用旧项目编译对象，警告按错误处理。3,065 项具名公理检查；联合审计未发现本地额外公理。论文对照表中有 73 个具名引用逐条与重放日志核对。第 6 节数值验证的输出逐字节一致。
-- §11 原文分派：[P5D1PrintedDispatcher.lean](P5D1PrintedDispatcher.lean) 对实际克隆 CNF 的输入子句数证明 `oldRow_dispatch_selects_clause_network`。原文分派条件为 \(m\le n\lceil\log_2\lceil\log_2 n\rceil\rceil\)。分派、根节点活动与有限参数的合法性是不同条件，不可互相替代。
+- §11 原文分派：[P5D1PrintedDispatcher.lean](../formal/P5D1PrintedDispatcher.lean) 对实际克隆 CNF 的输入子句数证明 `oldRow_dispatch_selects_clause_network`。原文分派条件为 \(m\le n\lceil\log_2\lceil\log_2 n\rceil\rceil\)。分派、根节点活动与有限参数的合法性是不同条件，不可互相替代。
 - 上述 654 个模块之外，分派定理在同一批新编依赖上另行严格重放；见 [核验回执](dispatch-replay.json) 与 [3 项公理检查](dispatcher-axioms.txt)。
 
 此处保存的是固定提交的重放记录。MSS 图族存在性及原算法的比特时间上界为外引结果；完整 MAIN 源程序提取不属于该形式化范围。

@@ -1,0 +1,38 @@
+{
+  "lean": "4.24.0",
+  "modules": 124,
+  "declaration_rows": 4295,
+  "theorem_rows": 3066,
+  "distinct_names": 4289,
+  "stored_body_fallback_rows": 6,
+  "project_axioms": 0,
+  "sorryAx_dependencies": 0,
+  "axiom_dependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "files_sha256": {
+    "Audit.lean": "e03433200b6d1b59cadb815cfbe53c9981d2d3caca5cce84a33d94dad0f4210b",
+    "Audit.log": "b42382a05bf53addb53ce60b2db88c9828da38defd2863920e0264d061a2a0a9",
+    "module-counts.tsv": "ee44212e26cb657ce7e7afed852ade4007a1d7e3142f48659c506b0b851f7981",
+    "declarations-by-module.tsv": "302f60323115da3027b829ff9c6db59b634615f717bdc119691413d820e5104b"
+  },
+  "layers": {
+    "shared": {
+      "modules": 106,
+      "declarations": 3850,
+      "theorems": 2719
+    },
+    "paper2": {
+      "modules": 11,
+      "declarations": 215,
+      "theorems": 181
+    },
+    "paper3": {
+      "modules": 7,
+      "declarations": 230,
+      "theorems": 166
+    }
+  }
+}

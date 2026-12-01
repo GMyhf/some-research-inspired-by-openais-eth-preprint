@@ -13,7 +13,7 @@ lake exe cache get
 lake build
 ~~~
 
-The default build compiles the baseline and all 13 modules in [supplements](supplements/), with Lean warnings treated as errors. The supplement source paths and module names are preserved.
+The default build compiles the complete project, including all 13 section modules, with Lean warnings treated as errors. The section modules are stored beside the package entry point and retain their Lean module names.
 
 For the complete recorded verification, run the following in PowerShell 7 after `lake exe cache get`. This also runs the default build.
 

@@ -1,5 +1,7 @@
 # Verification
 
+See the [full declaration audit](verification/full-declaration-audit/README.md) for the complete kernel inventory. The older public-theorem and named-check scopes are recorded below.
+
 Lean 4.28.0 checked the formalization on Windows. The [toolchain pin](lean-toolchain) and [Lake manifest](lake-manifest.json) specify the versions, including Mathlib commit `8f9d9cff6bd728b17a24e163c9402775d9e6a365`.
 
 The clean build recorded below compiled all 24 baseline library modules and 13 supplements from source with `-DwarningAsError=true`, using cached objects for the pinned upstream dependencies. The later audit run reused those 37 Paper I objects and ran both axiom audits with the same flag.

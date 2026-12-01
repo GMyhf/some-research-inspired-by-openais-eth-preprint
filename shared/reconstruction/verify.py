@@ -1,4 +1,4 @@
-"""Build Papers 2 and 3 with their supplements and audit their Lean axioms."""
+"""Build Papers 2 and 3 and audit their Lean axioms."""
 import argparse
 import hashlib
 import json
@@ -14,8 +14,8 @@ FORMAL = ROOT / "formal"
 REPOSITORY = ROOT.parent.parent
 SOURCE_DIRS = (
     FORMAL,
-    REPOSITORY / "node-dependent-reconstruction" / "supplements",
-    REPOSITORY / "ternary-local-recovery" / "supplements",
+    REPOSITORY / "node-dependent-reconstruction" / "formal",
+    REPOSITORY / "ternary-local-recovery" / "formal",
 )
 STANDARD = {"propext", "Classical.choice", "Quot.sound"}
 

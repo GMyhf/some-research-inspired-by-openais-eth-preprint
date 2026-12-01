@@ -42,6 +42,201 @@
       ],
       "sha256": "f3c68aae51fe0e1a233a6b8cbf24da9c5520c163ecdd3421f460466e0d4a1a0c"
     },
+    "J8RelaxedAllPins": {
+      "imports": [
+        "J8RelaxedRecovery",
+        "J9R17AllPinsDecode"
+      ],
+      "layer": "main",
+      "prints": [
+        "tile_decoder_public",
+        "exact_physical_tile_from_receipts",
+        "publicAllPinDecoder_exact"
+      ],
+      "sha256": "0cc876e86883681c7ec79a308e54f68b79c33a838b111427ac14b53634df913a"
+    },
+    "J8RelaxedBase": {
+      "imports": [
+        "J8EndToEndConstants",
+        "J8RelaxedRecovery"
+      ],
+      "layer": "main",
+      "prints": [
+        "constructed_base_agrees",
+        "liftedGroup_matches",
+        "liftedPublic_matches"
+      ],
+      "sha256": "11f46dbc8230b83efa26dac9ad71aac93b58e9dce3c492adc40153acf24aad76"
+    },
+    "J8RelaxedBinding": {
+      "imports": [
+        "J6R16SpecializedBoxBinding",
+        "J8RelaxedFusion",
+        "J8RelaxedNativeBase"
+      ],
+      "layer": "main",
+      "prints": [
+        "scalar_high_is_compiled",
+        "seated_actual_children_high_observation"
+      ],
+      "sha256": "7395b2fafcfafcf3895ad1318d9fa9fc04ed99766fcf6baab173325a1ae92b55"
+    },
+    "J8RelaxedChart": {
+      "imports": [
+        "J8RelaxedFusion",
+        "J9R13ChartFirst"
+      ],
+      "layer": "main",
+      "prints": [
+        "baseline_chart",
+        "compiled_constant_on_chart",
+        "exactFirst_from_seated_children"
+      ],
+      "sha256": "e82e56ee2759af0abb65a9cf8b0cf98a8cf56bf2f57983259ff4941a6742e955"
+    },
+    "J8RelaxedFusion": {
+      "imports": [
+        "J8RelaxedAllPins",
+        "J8RelaxedBase",
+        "J9R13PhysicalFusion"
+      ],
+      "layer": "main",
+      "prints": [
+        "physical_compiler_singleton",
+        "observation_is_physical_child_product",
+        "physical_first_derived"
+      ],
+      "sha256": "6493f7488b6d6a2fa1c69f3a1bb9c1e830cc0f87274165cd17ef00b79176756d"
+    },
+    "J8RelaxedKernel": {
+      "imports": [
+        "J8PhysicalKernel",
+        "J8RelaxedWiring"
+      ],
+      "layer": "main",
+      "prints": [
+        "physicalArgument_pin_invariant",
+        "center_to_compiled_argument"
+      ],
+      "sha256": "4768dc1c4053311274bfcd6924d5e41e030291c6c611925ff48c07b2d7f72a2b"
+    },
+    "J8RelaxedNativeBase": {
+      "imports": [
+        "J6R15SpecializedBoxFrame",
+        "J8RelaxedBase"
+      ],
+      "layer": "main",
+      "prints": [
+        "physical_base_at_original_center",
+        "genuine_base_is_own_divX",
+        "genuine_samepage_box"
+      ],
+      "sha256": "ed8c6569a6dfc845866625c16c35d6fcd80e9450aed95c946922a63970b73cae"
+    },
+    "J8RelaxedPublicHigh": {
+      "imports": [
+        "J8RelaxedBinding",
+        "J8RelaxedReceipt",
+        "J9R20SameFileHighAnchors"
+      ],
+      "layer": "main",
+      "prints": [
+        "chart_first_equals_physical_coeff",
+        "same_public_high_decodes_all_signs"
+      ],
+      "sha256": "fbb7569eda62fbcbb3ba1884d5791e8b9e146e050fe484caddbf8019e7699782"
+    },
+    "J8RelaxedReceipt": {
+      "imports": [
+        "J6R16SpecializedBoxReadReceipt",
+        "J8RelaxedChart"
+      ],
+      "layer": "main",
+      "prints": [
+        "chart_one_hit",
+        "read_chart_from_same_children",
+        "signed_first_from_verified_receipts"
+      ],
+      "sha256": "2b853adb59f833aea45224442258f0c0b788f1f1ea26b83357ba96af694f0a8f"
+    },
+    "J8RelaxedRecovery": {
+      "imports": [
+        "J8PhysicalRecovery",
+        "J8RelaxedKernel"
+      ],
+      "layer": "main",
+      "prints": [
+        "physicalMarked_constant",
+        "physicalMarked_sign_independent",
+        "publicSiblings_pos",
+        "recover_physical_tile_exact"
+      ],
+      "sha256": "08e86f08209f340f679f115d29c7dd6f0206c066a1999f9a64172867a5505115"
+    },
+    "J8RelaxedWiring": {
+      "imports": [
+        "J8PhysicalWiring"
+      ],
+      "layer": "main",
+      "prints": [
+        "localHit_complete",
+        "localHit_sound",
+        "no_repeated_shift_port"
+      ],
+      "sha256": "a79857d485ece1bee07c9cc490a917300298240af53f8afdb85de9eda183722e"
+    },
+    "P6ActualCauchy": {
+      "imports": [
+        "J6R18ChildWriteKernel",
+        "Mathlib.RingTheory.Nilpotent.Basic",
+        "P6ScopePrimitive"
+      ],
+      "layer": "main",
+      "prints": [
+        "nonzero_binary_probe_unit",
+        "unit_actual_normFactor",
+        "actual_cauchy_survives_unit"
+      ],
+      "sha256": "59f41c7e4fedfa51bff6c311a35f2459863f8dec164f97592b37a4225da4ae66"
+    },
+    "P6ActualDiagonal": {
+      "imports": [
+        "J7SeatRounded",
+        "P6ScopePrimitive"
+      ],
+      "layer": "main",
+      "prints": [
+        "diagonal_load_from_source_variance",
+        "dense_of_rounded_deviation",
+        "diagonal_packet_card",
+        "diagonal_cell_uniform",
+        "exists_dense_actual_diagonal_page"
+      ],
+      "sha256": "ce2d07551c28120e6608252c17f51fca4ffa52e5eacde7cf77eb22e5ea0f0d7c"
+    },
+    "P6ActualDiagonalScope": {
+      "imports": [
+        "J6R9PacketRealTile",
+        "P6ActualCauchy",
+        "P6ActualDiagonal"
+      ],
+      "layer": "main",
+      "prints": [
+        "extreme_diagonal_10M_of_density",
+        "diagonal_page_native_scope"
+      ],
+      "sha256": "cedb488e76318405443fd7bc52859e5f4be94f88d8d9638ede7ab17cd2bbf4b3"
+    },
+    "P6ActualDiagonalSource": {
+      "imports": [
+        "P6ActualDiagonalScope"
+      ],
+      "layer": "main",
+      "prints": [
+        "extreme_diagonal_10M_from_source_certificate"
+      ],
+      "sha256": "29ad977de6a69f9988bdde319cd2acf73af27b77c0a7c5ffd85f8512f59374f4"
+    },
     "P6C1DualRailCompiler": {
       "imports": [
         "Mathlib.Data.ZMod.Basic",
@@ -190,6 +385,435 @@
         "originalF1_off_diagonal_legal_and_inconsistent"
       ],
       "sha256": "27826b82c1ee6ac917a5b7a581c5f26fe113a64152d74ebba293d5344d1a62c3"
+    },
+    "P6JetPrimitive": {
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "P6Joint"
+      ],
+      "layer": "main",
+      "prints": [
+        "normalized_tail_term_zero",
+        "anchored_product_expand",
+        "anchored_coeff_small"
+      ],
+      "sha256": "8c868edc56a2c1b39fea88213ee7525d451d4a0e2c116b2dc18ac10b27269dd6"
+    },
+    "P6Joint": {
+      "imports": [
+        "J8R59PhysicalReceipts"
+      ],
+      "layer": "main",
+      "prints": [
+        "integralChild_linear",
+        "integralChild_add",
+        "jointSource_eq",
+        "jointObservation_eq",
+        "jointObservation_reduce"
+      ],
+      "sha256": "c5ab705c438fb68972222f860b80b6b3c33db5e36afb7e9e7580eeeb967e45f1"
+    },
+    "P6JointActual": {
+      "imports": [
+        "P6Joint"
+      ],
+      "layer": "main",
+      "prints": [
+        "actual_singleton_eq_joint"
+      ],
+      "sha256": "af6e19b807ae512857f31d4dbfc41bee3ec3fc5f948f52f09cf235cb248dcfa5"
+    },
+    "P6JointActualPartitions": {
+      "imports": [
+        "P6JointActual",
+        "P6JointPartition"
+      ],
+      "layer": "main",
+      "prints": [
+        "actual_singleton_eq_partitions"
+      ],
+      "sha256": "5f30cff0a3d9acade877463273f45137f6b66ef25ea5648f06a4d24eeac8855c"
+    },
+    "P6JointAllCloneLow": {
+      "imports": [
+        "J9R20SameFileCatalog",
+        "P9BalancedChart"
+      ],
+      "layer": "main",
+      "prints": [
+        "all_clone_guard_card_le_kept",
+        "actual_all_clone_nonzero_menu_zero"
+      ],
+      "sha256": "3c262bc7cef2e76ab7e56804fee75d8d689b61be71c8963bd48cb45e6ea129bc"
+    },
+    "P6JointAtlas": {
+      "imports": [
+        "J9R20SameFileCatalog",
+        "P6JointReserve"
+      ],
+      "layer": "main",
+      "prints": [
+        "clone_wire_is_clone",
+        "clone_wire_same_row",
+        "clone_wire_of_injOn",
+        "associatedClone_eq_of_row",
+        "clone_port_owner_exact",
+        "clone_port_owner_reverse"
+      ],
+      "sha256": "efd844c000d1819dfaf1039daa6764a6e9449eb48171c9de02e414e25c74a1f8"
+    },
+    "P6JointAtlasDegree": {
+      "imports": [
+        "P6JointAtlas"
+      ],
+      "layer": "main",
+      "prints": [
+        "cloneWires_nonpin",
+        "clone_port_cap",
+        "match_clone_cap"
+      ],
+      "sha256": "e98984cfd2675c63033774f32a8ec446214df36045aaa4e5a52e86d82411dbe5"
+    },
+    "P6JointBaseAgnostic": {
+      "imports": [
+        "P6JointFactors"
+      ],
+      "layer": "main",
+      "prints": [
+        "jointSourceAtBase_eq"
+      ],
+      "sha256": "01d7877a95949b6b64d3268ca4902a8b80005fc82130108cefc8095dcffc0bc5"
+    },
+    "P6JointCalibrated": {
+      "imports": [
+        "P6JointGeometryModel"
+      ],
+      "layer": "main",
+      "prints": [
+        "calibrated_cap"
+      ],
+      "sha256": "e233b033c70cad3699703caae54289078c2badb7ed80630f86344f461cf0c44e"
+    },
+    "P6JointChart": {
+      "imports": [
+        "P9SeatPhysical"
+      ],
+      "layer": "main",
+      "prints": [
+        "place_exhausted_endpoints"
+      ],
+      "sha256": "c6e375061892abda0de57c33c71e33dba7c87a1a8bd44a049279beb8bd18f66a"
+    },
+    "P6JointConstruct": {
+      "imports": [
+        "P6JointWeights"
+      ],
+      "layer": "main",
+      "prints": [
+        "joint_from_matching"
+      ],
+      "sha256": "da7fd03cc314a5a3d28aa7fa0278f79f9cfdba7ed73eb519be4ea3354411e207"
+    },
+    "P6JointDP": {
+      "imports": [
+        "P6JointPartition",
+        "P6SeparatorCost"
+      ],
+      "layer": "main",
+      "prints": [
+        "PartitionPlan.exact_value_and_cost",
+        "PhysicalGroupPlan.correct"
+      ],
+      "sha256": "9d6ad3d00a994be0f868ce4c2cb58362ad2f5840886757458e5693960f511159"
+    },
+    "P6JointFactors": {
+      "imports": [
+        "P6Joint"
+      ],
+      "layer": "main",
+      "prints": [
+        "integralChild_eval_partition",
+        "partition_plain",
+        "partition_marked"
+      ],
+      "sha256": "9761b0dc602fb036e6831138088fd1747f319e56228734a0a00ebb1a13f13119"
+    },
+    "P6JointFill": {
+      "imports": [
+        "P9SeatPhysical"
+      ],
+      "layer": "main",
+      "prints": [
+        "fillEndpointSets"
+      ],
+      "sha256": "d874cf79e2ab01326bff489622a82ce172a5e922cbcef469081aeab0c3bf926c"
+    },
+    "P6JointGeometry": {
+      "imports": [
+        "J9R20SameFilePublicWorld",
+        "P6JointGeometryModel",
+        "P6JointPrintedSeats"
+      ],
+      "layer": "main",
+      "prints": [
+        "JointLabelCollision",
+        "original_joint_geometry_with_label_collision",
+        "original_joint_geometry_at_printed_root"
+      ],
+      "sha256": "f7fe498eb26119dd10f2a684adef50f47b4af2c88e616384d01555f2e930e054"
+    },
+    "P6JointGeometryModel": {
+      "imports": [
+        "J9R20SameFilePublicWorld",
+        "P6JointAtlas",
+        "P6JointGeometryTransport"
+      ],
+      "layer": "main",
+      "prints": [],
+      "sha256": "cc79fe9a46378bd2db42bda3e426a7e1825dd9d6cef6d838f0520c18e68c2178"
+    },
+    "P6JointGeometryTransport": {
+      "imports": [
+        "J8RelaxedWiring",
+        "J9R20SameFileGeometry"
+      ],
+      "layer": "main",
+      "prints": [
+        "relaxed_endpoint_of_raw",
+        "off_of_raw_label"
+      ],
+      "sha256": "dcf67f7b6850533ec04abad405bed3d1904c98b96341d60a0649bd9fcb8dfd63"
+    },
+    "P6JointLiteral": {
+      "imports": [
+        "P6JointAtlasDegree",
+        "P6JointConstruct"
+      ],
+      "layer": "main",
+      "prints": [
+        "literalJointPlacement"
+      ],
+      "sha256": "e40fad6f037815a4db67e5fed27e97e528809e10dad854bfc99744c365bfcdb0"
+    },
+    "P6JointMarking": {
+      "imports": [
+        "P9GuardedPacking"
+      ],
+      "layer": "main",
+      "prints": [
+        "uniform_joint_potential",
+        "centered_cell",
+        "centered_count",
+        "squareDeviation_le_sqrt"
+      ],
+      "sha256": "5b1b8ae1a115b7b962907748b4740f31da0315a16563dc4beaa4356e87426403"
+    },
+    "P6JointMatching": {
+      "imports": [
+        "J7SeatQuota",
+        "P6JointWeights"
+      ],
+      "layer": "main",
+      "prints": [
+        "matching_from_cell_quota"
+      ],
+      "sha256": "4670c86111293160e2040080c6140a0500e29fd6f91d4529ff8c2d96860040a4"
+    },
+    "P6JointNumeric": {
+      "imports": [
+        "J7R13Endpoints"
+      ],
+      "layer": "main",
+      "prints": [
+        "enlargedMatchingMargin",
+        "sqrtMarkBudget_le_delta"
+      ],
+      "sha256": "5f12dad6f4dfb23fedfba16a50b3bcff5342e464d47c2d030fa37046f561cc56"
+    },
+    "P6JointPartition": {
+      "imports": [
+        "P6JointFactors"
+      ],
+      "layer": "main",
+      "prints": [
+        "liftedGroup_eval_partition",
+        "jointObservation_as_partitions"
+      ],
+      "sha256": "72a69bd0f5bcec86bc9e911f9b7b76c91e957979cee8fe26d1224b83c08207ef"
+    },
+    "P6JointPhysicalPool": {
+      "imports": [
+        "P6JointDP",
+        "P6JointReceiverPartitions"
+      ],
+      "layer": "main",
+      "prints": [
+        "physicalPool_same_native_receipt",
+        "physicalPool_same_10M_receipt",
+        "slotFromPool_exact"
+      ],
+      "sha256": "f3a5a8dfa1b9ba2afe75dd71ab0a76cab583f19b1a99c5ac764c96965bdb19a5"
+    },
+    "P6JointPool": {
+      "imports": [
+        "P6SeparatorCost"
+      ],
+      "layer": "main",
+      "prints": [
+        "SlotRequests.assemble_pool_correct",
+        "SlotRequests.assemblyOps_le",
+        "capped_pool_and_assembly_cost"
+      ],
+      "sha256": "592a79b08ed2f61b62034518ec96ff56d58b1d9d26b0d973438c58f0a9991592"
+    },
+    "P6JointPrintedLow": {
+      "imports": [
+        "J9R20SameFilePrinted",
+        "P6JointAllCloneLow"
+      ],
+      "layer": "main",
+      "prints": [
+        "printed_all_nonzero_center_erasure"
+      ],
+      "sha256": "3c3d702e25f2c7b314441c7670e07419ac250537336ca2c5b7c7cccecc1ffc68"
+    },
+    "P6JointPrintedSeats": {
+      "imports": [
+        "J7R13Root",
+        "P6JointLiteral",
+        "P6JointMatching",
+        "P6JointNumeric"
+      ],
+      "layer": "main",
+      "prints": [
+        "literalJointPrintedSeats"
+      ],
+      "sha256": "33bbae396e5ffcd929eb8472f051aaae0a24980863117226c9cceba2f29c57ad"
+    },
+    "P6JointReceiver": {
+      "imports": [
+        "J8R59SignedReceipt",
+        "P6Joint"
+      ],
+      "layer": "main",
+      "prints": [
+        "lower_actual_singleton_eq_joint"
+      ],
+      "sha256": "059e2e25eaba0b8d92732cb7710f80038f9b9cab8a54dc82c6c3b11c0986483f"
+    },
+    "P6JointReceiverPartitions": {
+      "imports": [
+        "P6JointPartition",
+        "P6JointReceiver"
+      ],
+      "layer": "main",
+      "prints": [
+        "lower_actual_singleton_eq_partitions"
+      ],
+      "sha256": "c243493c4b96a778a0c8a3677447ab1a066ddbd11f8551def51c8d106365b359"
+    },
+    "P6JointReserve": {
+      "imports": [
+        "P6JointChart",
+        "P6JointFill"
+      ],
+      "layer": "main",
+      "prints": [
+        "reserveAndPlace"
+      ],
+      "sha256": "05396afa4db01f338da9fb10012826dfdecf8b1d6d10760390180a1312871a25"
+    },
+    "P6JointSignedQuota": {
+      "imports": [
+        "P6JointMarking"
+      ],
+      "layer": "main",
+      "prints": [
+        "select_with_conflict"
+      ],
+      "sha256": "101c550f9f994a403bbc0e3a27eeb75b8b524ae7d5eb17d1b5264ae934e57d1f"
+    },
+    "P6JointWeights": {
+      "imports": [
+        "P6JointReserve",
+        "P6JointSignedQuota"
+      ],
+      "layer": "main",
+      "prints": [
+        "load_filter",
+        "variance_le"
+      ],
+      "sha256": "59947411c486e86335827566d996912655bed090722811ca2445ffe71597b56e"
+    },
+    "P6JointWorld": {
+      "imports": [
+        "P6JointCalibrated",
+        "P6JointGeometry",
+        "P6JointWorldCore"
+      ],
+      "layer": "main",
+      "prints": [
+        "JointImplicationWorld",
+        "joint_literal_world_complete",
+        "cubic_graph_same_certified_layout"
+      ],
+      "sha256": "3fcd969851fa5a24ba673806d0242e4cde7a9e7c90d82aba497e8fc4016f8d73"
+    },
+    "P6JointWorldCore": {
+      "imports": [
+        "J8RelaxedPublicHigh",
+        "P6JointGeometryModel",
+        "P6JointWorldLow"
+      ],
+      "layer": "main",
+      "prints": [
+        "JointImplicationWorld",
+        "joint_literal_world_complete"
+      ],
+      "sha256": "5f3ba2e50877e86052c91b379a3f2491c854958faddc2844eaf004687ce02031"
+    },
+    "P6JointWorldLow": {
+      "imports": [
+        "J9R21ImplicationPublicWorld",
+        "P6JointGeometryModel",
+        "P6JointPrintedLow"
+      ],
+      "layer": "main",
+      "prints": [
+        "actualCloneCert",
+        "joint_atlas_same_geometry_all_nonzero_erases"
+      ],
+      "sha256": "f9121f92e5060a6205a08d90ed1f28eb1136c331c1cdafb09e2b9d6f7eed54e4"
+    },
+    "P6ScopePrimitive": {
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+        "P6JointPartition"
+      ],
+      "layer": "main",
+      "prints": [
+        "surviving_ports_le_three_scope",
+        "supported_scope_from_units",
+        "dyadic_unit_survives"
+      ],
+      "sha256": "26ef8b512f490d09d9a77aba7720daef84077ae084b8cd39fa24342213c9d2ac"
+    },
+    "P6SeparatorCost": {
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Tactic"
+      ],
+      "layer": "main",
+      "prints": [
+        "cutContraction_eq",
+        "substitute_at_cut",
+        "BoundaryPlan.tableOps_le",
+        "BoundaryPlan.from_padded_assignment",
+        "BoundaryPlan.pooled_table_arithmetic_cost",
+        "BoundaryPlan.denotation_eq_partition_of_witness"
+      ],
+      "sha256": "e0a84de39c0ba63e4486c96c6192b86412a42e49bacf33592f06e2f15d33ec2f"
     }
   }
 }

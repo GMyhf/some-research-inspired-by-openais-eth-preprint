@@ -2,7 +2,7 @@
 
 How many local products are needed to recover the final model count of a pinned expanding graph? This paper gives an exponential lower bound even when each term may choose its own eligible coordinate. A second lower bound applies to traces that materialize every term at positive cost.
 
-[Paper (PDF)](paper/root_separation.pdf) · [LaTeX source](paper/root_separation.tex) · [Theorem index](THEOREMS.md) · [Lean verification record](verification/result.txt)
+[Paper (PDF)](paper/root_separation.pdf) · [LaTeX source](paper/root_separation.tex) · [Theorem index](THEOREMS.md) · [Full declaration audit](verification/full-declaration-audit/README.md) · [Earlier Lean verification record](verification/result.txt)
 
 For the full-group bound the alphabet has at least 27 symbols. The layout has a nonempty set of retained coordinates and satisfies the collision and feasibility inequalities in the paper. The balanced-menu bound separately quantifies over eligible cuts. Appendices A and B derive the rational Huber estimate and its edge-space version.
 

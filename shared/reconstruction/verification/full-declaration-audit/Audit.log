@@ -1,0 +1,3 @@
+FULL modules=124 declarations=4295 theorems=3066 distinctNames=4289 extraRowsAuditedFromStoredBodies=6 axioms=[propext,
+ Quot.sound,
+ Classical.choice]

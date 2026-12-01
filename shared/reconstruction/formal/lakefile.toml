@@ -1,6 +1,6 @@
 name = "reconstruction_rank_and_codes"
 version = "0.2.0"
-defaultTargets = ["ReconstructionStudies", "NodeDependentSupplement", "TernaryRecoverySupplement"]
+defaultTargets = ["ReconstructionStudies", "NodeDependentReconstruction", "TernaryLocalRecovery"]
 leanOptions = { warningAsError = true }
 
 [[require]]
@@ -120,8 +120,8 @@ roots = [
 ]
 
 [[lean_lib]]
-name = "NodeDependentSupplement"
-srcDir = "../../../node-dependent-reconstruction/supplements"
+name = "NodeDependentReconstruction"
+srcDir = "../../../node-dependent-reconstruction/formal"
 roots = [
   "P2CloseoutA2Actual",
   "P2CloseoutAudit",
@@ -137,8 +137,8 @@ roots = [
 ]
 
 [[lean_lib]]
-name = "TernaryRecoverySupplement"
-srcDir = "../../../ternary-local-recovery/supplements"
+name = "TernaryLocalRecovery"
+srcDir = "../../../ternary-local-recovery/formal"
 roots = [
   "P3BareissBitBackward",
   "P3BareissBitCells",

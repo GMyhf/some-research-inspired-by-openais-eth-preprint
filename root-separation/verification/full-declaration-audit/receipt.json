@@ -1,0 +1,21 @@
+{
+  "lean": "4.24.0",
+  "modules": 189,
+  "declaration_rows": 4805,
+  "theorem_rows": 3295,
+  "distinct_names": 4797,
+  "stored_body_fallback_rows": 9,
+  "project_axioms": 0,
+  "sorryAx_dependencies": 0,
+  "axiom_dependencies": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "files_sha256": {
+    "Audit.lean": "fdd695736733bcd34bb69f0ea339b3cafaae68401bb3bdf5fa4b2cd41efd5087",
+    "Audit.log": "119fe82efc84808edf6347569e3155fa14dde6749b58eb304efd6a99373931b5",
+    "module-counts.tsv": "bafd2ff31c663e9bb8c72060121f175c4de28c75f690876db2a91f6e6c727944",
+    "declarations-by-module.tsv": "d6bca792166b3aab02bc6eaba9baf3d2119492e8222bd609d91156b881206112"
+  }
+}
