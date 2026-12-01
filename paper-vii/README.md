@@ -7,7 +7,7 @@
 - [Archived section-by-section verification](verification/claims/README.md)
 - [Claim-to-Lean map](verification/theorem-map.tsv) · [Verification scope](verification/SCOPE.md) · [Clean build and axiom evidence](verification/windows/final/strict_audit_receipt.json) · [File hashes](SHA256SUMS.txt)
 
-The clean build recompiled all 8,878 project modules from source. The all-declaration audit covers 188,876 owned declaration records, including private and generated declarations, and reports only `propext`, `Classical.choice`, and `Quot.sound`. A successful build and axiom audit do not, by themselves, establish correspondence with every prose claim; see the map for individual status and the scope notes for external results.
+The clean build of the frozen baseline recompiled 8,878 project modules from source. Its all-declaration audit covers 188,876 owned declaration rows, including 113,273 Lean theorem declarations, and reports only `propext`, `Classical.choice`, and `Quot.sound`. These counts are for that baseline. The integrated proof modules outside it are reported in the claim-specific replay records linked above. A successful build and axiom audit do not, by themselves, establish correspondence with every prose claim; see the map for individual status and the scope notes for external results.
 
 **AI assistance.** Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing.
 

@@ -108,9 +108,25 @@ For polynomials with at most $t$ terms and unbounded degree, how many consecutiv
 
 [Paper (PDF)](sparse-interpolation/paper/Grenet.pdf) · [LaTeX source](sparse-interpolation/paper/Grenet.tex) · [Lean and reproduction instructions](sparse-interpolation/README.md) · [Full declaration audit](sparse-interpolation/verification/full-declaration-audit/README.md)
 
-## Lean declaration audits
+## Lean declaration counts and audit scope
 
-Current declaration inventories and replay commands: [Paper 1](boolean-cube/verification/full-declaration-audit/README.md), [Papers 2–3 with their shared core](shared/reconstruction/verification/full-declaration-audit/README.md), [Paper 4](root-separation/verification/full-declaration-audit/README.md), [Paper 5](rank-budget-barriers/verification/joint-kernel.txt), [Paper 6](checked-retained-execution/verification/kernel.json), [Paper 7](paper-vii/verification/windows/final/strict_audit_receipt.json), [Paper 8](sparse-interpolation/verification/full-declaration-audit/README.md), and [Paper 9](eth-sharp-upper-bounds/rebuild/full-declaration-audit/README.md). These are project-scope counts; historical verification scopes may differ from current source-file counts.
+These figures come from the public audit records available at [commit `27f0f66`](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/27f0f6690b3199190509a57cdc1f1c11a099be01). A declaration count is a count of Lean declaration records in the indicated audit, generally keyed by module and declaration name. It can include private helpers and compiler-generated declarations. The theorem column counts Lean theorem declarations, not independent mathematical results or the number of prose claims covered. A named axiom check is a different metric.
+
+| Paper / recorded project scope | Declaration rows | Lean theorem declarations | Evidence |
+| --- | ---: | ---: | --- |
+| 1 · Boolean cube, full 37-module inventory | 865 | 733 | [Full audit](boolean-cube/verification/full-declaration-audit/README.md) |
+| 2 and 3 · Shared core and both paper-specific layers, 124 modules | 4,295 | 3,066 | [Shared audit and layer breakdown](shared/reconstruction/verification/full-declaration-audit/README.md) |
+| 4 · Root separation, full 189-module inventory | 4,805 | 3,295 | [Full audit](root-separation/verification/full-declaration-audit/README.md) |
+| 5 · Rank-budget barriers, combined kernel audit | 12,664 | 8,370 | [Kernel audit](rank-budget-barriers/verification/joint-kernel.txt) · [Replay scope](rank-budget-barriers/README.md#reproduction) |
+| 6 · Retained execution, historical R119 Main route, 3,136 modules | 61,873 | 32,494 | [Route audits](checked-retained-execution/VERIFICATION.md#verification-of-r119) |
+| 6 · Retained execution, historical R119 Binary route, 1,483 modules | 32,264 | 16,890 | [Route audits](checked-retained-execution/VERIFICATION.md#verification-of-r119) |
+| 7 · Exact computation, frozen 8,878-module baseline | 188,876 | 113,273 | [Baseline receipt](paper-vii/verification/strict_audit_receipt.json) · [Current claim-level evidence](paper-vii/verification/claims/README.md) |
+| 8 · Sparse interpolation, 47 paper modules | 837 | 719 | [Full audit](sparse-interpolation/verification/full-declaration-audit/README.md) |
+| 9 · Sharp ETH upper bounds, 4,063-module standalone replay | 91,516 | 55,099 | [Full audit](eth-sharp-upper-bounds/rebuild/full-declaration-audit/README.md) |
+
+- **Separate replay scopes.** Paper 1's 165 named checks and earlier inventory of 216 public theorem declarations use different inclusion criteria from its full audit. Paper 6's current C1 and J8 replays separately report 461 / 232 and 135 / 28 declaration / theorem rows. Paper 7's integrated claim modules have their own receipts; the frozen row does not count the entire current source tree. Paper 8's editorial audit adds one module and two theorem rows, giving 839 declarations / 721 theorem declarations across both scopes. Paper 9's later [official-interface crosswalk](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md#checked-transport) is separate from the standalone inventory.
+- **No repository-wide total is implied.** Independent paper projects are not deduplicated across papers. The two Paper 6 routes overlap, and Paper 9's standalone closure includes reused project modules. Do not add these rows to infer a unique repository declaration count.
+- **Verification and coverage differ.** The linked records describe each clean or incremental replay and its axiom policy. The paper-specific theorem maps describe correspondence with the mathematical claims.
 
 ## Lean source layout
 

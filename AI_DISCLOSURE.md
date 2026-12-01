@@ -2,7 +2,7 @@
 
 Chuhang Ding set the research questions and direction and proposed conjectures. AI assistants and agents contributed to proofs, tests, Lean formalization, review, and writing.
 
-This statement applies to all seven papers listed in the [README](README.md). Machine checks and internal reviews do not constitute independent human peer review. No claim of research priority is made here.
+This statement applies to the papers listed in the [README](README.md). Machine checks and internal reviews do not constitute independent human peer review. No claim of research priority is made here.
 
 ## Additional details for the Boolean-cube paper
 
