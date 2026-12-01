@@ -15824,10 +15824,13 @@ complete family satisfies
 Setting missing edge variables to zero gives the supported cycle
 polynomial coefficient for coefficient. A size-\(s\) binary arithmetic
 DAG over \(p\) individual edge variables that grants free affine forms
-has an ordinary variable/scalar DAG of at most \((4p+4)s+2p+1\)
-operations. This construction retains every old gate value once,
-including outputs that are free leaves, and preserves all fixed-degree
-coefficient vectors and their Zariski closures. Finally
+translates into an ordinary variable/scalar DAG with at most
+\((4p+4)s+2p+1\) operations. The translation retains every old gate value
+once, including an output that is a free affine leaf, and preserves the
+coefficient vector of each fixed-degree output component. At each fixed
+degree, the source coefficient image is therefore contained in the
+ordinary coefficient image at the larger budget. The same inclusion
+holds for their Zariski closures. Finally
 \(N\le M\le N^k\) implies that \((\log M)^2/(\log\log M)^2\) is at most
 \(k^2\) times the same expression at \(N\) for large \(N\). The
 exponential with half the original constant absorbs every fixed
@@ -23548,6 +23551,23 @@ actual steps. On a separate output tape it writes a status bit and all
 The declaration \path|Raw.some_valid| proves that the returned set has
 size at most \(k\) and each component has private width at most \(h\);
 \path|Raw.none_iff| gives the exact condition for the failure bit.
+
+\paragraph{Variable-width binary budget fields.}
+A separate cutset-search interface uses the same gate-circuit prefix
+and two length-prefixed fields in place of the clipped fields. Unary
+lengths \(r,s\) specify how many most-significant-bit-first digits to
+read for \(k<2^r\) and \(h<2^s\), respectively. Neither length needs to
+be minimal. The ordinary front end \path|Raw.Unbounded.normalizer|
+converts a complete valid file to exactly the clipped input described
+above. The machine in \path|Raw.Unbounded.searchFile| performs
+normalization and search in the same execution and returns the same
+status and membership bits. If \(S_{\mathrm{raw}}\) is the whole input
+length, the time bound is
+\[\PaperFitMath[\linewidth]{\left(1+\sum_{j=0}^k\binom{w+g}{j}\right)
+\operatorname{poly}(S_{\mathrm{raw}}+w+1),}\]
+with a \(\operatorname{poly}(S_{\mathrm{raw}}+w+1)\) bound on the head
+range of each tape throughout, including normalization. The counting
+controller below continues to use the original bounded-field format.
 
 The declaration \path|Feedback.branch_count| identifies the sum, over assignments
 to the cutset, of products of integer block counts with the number of
@@ -32547,9 +32567,12 @@ slice whose markers were all blank at the start of the same run. Require
 that the materialized slice contain at least \(a+1\) marked cells. A
 step can set at most one of these cells on that tape, so the elapsed
 time at the write checkpoint, and hence the whole run, is at least
-\(a+1\ge 2^T\). For a nonzero numerator one may instead use a verified
-rightward binary slice with a changed high digit at distance at least
-\(a\), and charge the transitions needed to reach and write that digit.
+\(a+1\ge 2^T\). For a nonzero natural numerator divisible by \(2^a\),
+one may instead use its exact rightward binary encoding in a slice whose
+digits are initially zero. The head of that tape must start at or to the
+left of the slice base. A digit at offset \(j\ge a\) must become one, so
+the run spends at least \(j+1\) transitions reaching and writing that
+digit. See \path|PeakWriter.native_clock_of_blank_binary_write|.
 Both arguments require a link to the identified quotient on that very
 run. Abstract operand size, preloaded words, and compressed
 representations do not supply this link. No unconditional machine-time
@@ -33310,8 +33333,19 @@ counter for the original odd-count degree-three endpoint problem implies
 the existing \path|CountsInFP| predicate for every original \#P
 function. With all outer pairs fixed to (1,0), the planting theorem in
 Section 31.23c returns precisely this core count, completing the
-odd-count reduction used in original §10. The additional planar promise
-from original §1 is a separate strengthening.
+odd-count reduction used in original §10.
+
+The planar version is proved separately in \path|PlanarOddEndpoint.original|.
+For each \(f\) in \(\#\mathrm{P}\), a fixed ordinary polynomial-time
+printer maps \(x\) to an adjacency matrix and two distinct endpoints.
+The loopless graph consisting of the enabled arcs of that very matrix
+has total degree three at each vertex and admits a planar drawing.
+The endpoint count is \(2f(x)+1\), and a polynomial-time recovery
+machine obtains \(f(x)\) from its canonical binary encoding.
+Consequently, \path|PlanarOddEndpoint.complete| gives the same
+counting consequence for a counter restricted to these planar odd
+queries. The associated drawing is for the graph of enabled arcs,
+not the ambient permission host in Section 31.23c.
 
 \backmatter
 \end{document}

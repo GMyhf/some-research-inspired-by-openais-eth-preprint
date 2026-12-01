@@ -63,7 +63,7 @@
 
 \section{Abstract}\label{abstract}
 
-We study polynomial reconstruction on the Boolean cube with a restricted set of shared linear measurements. The reconstruction matrix equals the identity at zero, and at each of \(q\) prescribed nonzero arguments each output can be determined using the shared measurements and a specified half-cube of the input. For a fixed budget exponent \(\gamma>1/2\), at most \(2^q/q^\gamma\) shared measurements are allowed. Under bit-flip and coordinate-permutation invariance of the measurement row space, we obtain an exact finite-dimensional characterization as a weighted integer-layer deletion problem and establish the sharp expansion \(d_{q,\gamma}^2/q=(2\gamma-1)\ln q+\ln(8/\pi)+o(1)\). We also determine the leading constant \(2\gamma-1\) for arbitrary rational shared linear measurements. The lower bound follows directly from the half-cube support condition in the input coordinates. A bilinear refinement bounds the squared degree divided by \(q\) to within an interval of width \(2\ln\ln q+O_\gamma(1)\). The exact second-order term without measurement symmetry remains open.
+We study polynomial reconstruction on the Boolean cube with a restricted set of shared linear measurements. The reconstruction matrix equals the identity at zero, and at each of the evaluation sites \(1,\ldots,q\) each output can be determined using the shared measurements and a specified half-cube of the input. For a fixed budget exponent \(\gamma>1/2\), at most \(2^q/q^\gamma\) shared measurements are allowed. Under bit-flip and coordinate-permutation invariance of the measurement row space, we obtain an exact finite-dimensional characterization as a weighted integer-layer deletion problem and establish the sharp expansion \(d_{q,\gamma}^2/q=(2\gamma-1)\ln q+\ln(8/\pi)+o(1)\). We also determine the leading constant \(2\gamma-1\) for arbitrary rational shared linear measurements. The finite matrix lower bounds in Section~7 follow from the half-cube support condition and hold at any \(q\) distinct nonzero rational sites. A bilinear refinement bounds the squared degree divided by \(q\) to within an interval of width \(2\ln\ln q+O_\gamma(1)\). The exact second-order term without measurement symmetry remains open.
 
 \section{1. Problem and main results}\label{problem-and-main-results}
 
@@ -96,7 +96,7 @@ All four minima exist. Take \(m=0\) and \(P(X)=I_D\prod_{t=1}^q(1-X/t)\). In par
  0\le\eta^{\mathbb Q}_{q,\gamma}\le\eta_{q,\gamma}\le\delta_{q,\gamma}\le d_{q,\gamma}\le q.
 \]
 
-\textbf{Theorem A (exact symmetric optimum).} For \(K\subseteq\{0,\ldots,q\}\) let \(M(K)\) be the largest endpoint difference \(U-L\) of a nonempty consecutive integer interval \([L,U]\cap\mathbb Z\) contained in \(\{0,\ldots,q\}\mathbin{\backslash} K\). Then
+\textbf{Theorem A (exact symmetric optimum).} For each \(K\subseteq\{0,\ldots,q\}\) satisfying the budget in (2), let \(M(K)\) be the largest endpoint difference \(U-L\) of a nonempty consecutive integer interval \([L,U]\cap\mathbb Z\) contained in \(\{0,\ldots,q\}\mathbin{\backslash} K\). Such an interval exists because \(2^q/q^\gamma<2^q\). Then
 
 \[
  \boxed{d_{q,\gamma}=
@@ -104,7 +104,7 @@ All four minima exist. Take \(m=0\) and \(P(X)=I_D\prod_{t=1}^q(1-X/t)\). In par
  \sum_{k\in K}\binom qk\le 2^q/q^\gamma}}M(K).}\tag{2}
 \]
 
-Equivalently, if \(K=\{k_1<\cdots<k_s\}\) and \(k_0=-1,\ k_{s+1}=q+1\), then \(M(K)=\max_{0\le i\le s}(k_{i+1}-k_i)-2\).
+For such \(K=\{k_1<\cdots<k_s\}\) and \(k_0=-1,\ k_{s+1}=q+1\), the equivalent formula is \(M(K)=\max_{0\le i\le s}(k_{i+1}-k_i)-2\).
 
 \textbf{Theorem B (sharp symmetric asymptotics).}
 

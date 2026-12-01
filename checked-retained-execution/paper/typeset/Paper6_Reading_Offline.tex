@@ -90,11 +90,10 @@ counting procedure can be charged. These questions have different answers.
 \item \textbf{Reconstruction at fixed addresses (J8--J9, Sections 14--15).}
   Fix the certified row-side four-clone layout, the printed modes and the
   addresses before choosing the pin signs. At the specified node, a
-  prescribed list of \(N(10M+1)\) requests read at \(10M\) bits suffices to
-  recover the signs. At \(M/12\) bits the common low-precision menu consists
-  of zeros, as a projection of the same original registers. These are
-  decoder and request-count results. They do not price each completed
-  slot. The separately guarded column-side erasure in J2/P9 concerns a
+  prescribed list of \(N(10M+1)\) products reduced coefficientwise modulo
+  \(2^{10M}\) suffices to recover the signs. Reducing the same registers
+  modulo \(2^{M/12}\) makes the common low menu zero. These are coefficient
+  precisions, not slot lengths; the request count does not price each slot. The separately guarded column-side erasure in J2/P9 concerns a
   different orientation.
 \item \textbf{Acquiring a completed slot (J6, Section 16.6).}
   The general evaluation problem on sparse clause inputs with a supplied
@@ -3240,8 +3239,8 @@ J9 compares two precisions of the completed-slot interface at $t=L-1$.
 The paper's erasure argument covers every certified layout in that
 orientation, whereas the upper bound uses a chosen layout. The checked
 upper semantic certificate recovers all pins from a printed $10M+1$-probe
-prefix at $10M$ bits for each singleton moment under its seating and
-source guards. The separate lower certificate projects unchanged
+prefix reduced coefficientwise modulo \(2^{10M}\) for each singleton
+moment, under the seating and source guards. The separate lower certificate projects unchanged
 high-precision modes of the seated clone file to the low receiver, up to
 the stated $M/6-3M/L$ bound under its mask and preservation guards.
 This is not one guard-free Lean theorem. The $N(10M+1)$ bound counts
@@ -3354,8 +3353,8 @@ Completed native reconstruction, J8--J9
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 At most \(N(10M+1)\) completed
-values at one node, read at \(10M\) bits, recover all signs. Their
-required first coefficients have a polynomial joint evaluator.
+values at one node, reduced coefficientwise modulo \(2^{10M}\), recover
+all signs. Their required first coefficients have a polynomial joint evaluator.
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 Any
@@ -3369,8 +3368,8 @@ Sharp precision order, J9
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 The same orientation erases all completed
-information at that node through \(M/6-3M/L\) bits on every certified
-layout; one layout permits recovery at \(10M\) bits.
+information there at coefficient precisions up to \(M/6-3M/L\) on every
+certified layout; one layout permits recovery at coefficient precision \(10M\).
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 Single node and
@@ -4051,7 +4050,7 @@ where these recoveries are unavailable.
 linear}\label{v9-j9-the-single-node-precision-order-is-linear}
 
 On the J7--J8 layout it suffices to supply every completed evaluation
-used in J8 at the public precision \(p=10M\). Indeed \(|c|<2^{2L}\) is
+used in J8 with coefficients reduced modulo \(2^{10M}\). Indeed \(|c|<2^{2L}\) is
 an integer and \(1+|c|\le2^{2L}\). The explicit bounds above, including
 the positive odd denominator \(U_{\tau b}\), give \[
  \log_2\bigl(1+|U_{\tau b}[z]Q_{\tau b}|\bigr)
@@ -5746,21 +5745,25 @@ corresponding historical proof archives; they are not current theorem hypotheses
 
 \begin{itemize}
 \item \textbf{Exact capacities, C and F families:} Sections 2--11
-  characterize the decoder and its observation modules. See the full
-  theorem index for the respective Part I coverage and the family-specific
-  assumptions.
+  characterize the decoder and its observation modules. The exact budget
+  (\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/V8CapacityUnifiedMinLoss.lean}{\texttt{U4\_is\_least}}), separation \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/V8CapacityUnifiedWidth.lean}{width endpoints}, and \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/V8CapacitySpecialNativeLarge.lean}{large-residue endpoints}
+  retain their Smith-chart, input-domain and residue hypotheses as stated in
+  the theorem index.
 \item \textbf{Recovery and erasure:} Sections 14--16 and Appendix N give
   the J8--J9 recovery construction and its receiver precisions. Appendix
   M records the J2 query-count results and the separate zero-probe
   erasure statement.
 \item \textbf{Acquisition and clock:} Section 16.6 and Appendix O give
-  the J6 reduction and the two measured execution statements, including
-  their input and cost hypotheses.
+  distinct statements. The J6 reduction (\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/shared/J6R33OriginalJ6Official.lean}{\texttt{original\_J6}}) counts through the
+  completed-slot oracle under its root guard, bounding reduction work and
+  requests, not oracle evaluation. See the separate \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/shared/J6R33OriginalJ6Zero.lean}{direct-zero} and \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/J6R33OriginalJ6SmallCases.lean}{small-input}
+  endpoints. Appendix O measures the two stated retained executions under
+  their typed-input and cost hypotheses.
 \end{itemize}
 
-\noindent\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/ebab675ea9d4330e8f62db9c83e8e3692f77dc0e/checked-retained-execution/paper/Paper6.pdf}{Full verification edition (PDF)}
-\quad\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/ebab675ea9d4330e8f62db9c83e8e3692f77dc0e/checked-retained-execution/THEOREMS.md}{Theorem and Lean declaration index}
-\quad\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/ebab675ea9d4330e8f62db9c83e8e3692f77dc0e/checked-retained-execution/VERIFICATION.md}{Reproduction and axiom audit}
+\noindent\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/main/checked-retained-execution/paper/Paper6.pdf}{Full verification edition (PDF)}
+\quad\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/main/checked-retained-execution/THEOREMS.md}{Theorem and Lean declaration index}
+\quad\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/main/checked-retained-execution/VERIFICATION.md}{Reproduction and axiom audit}
 \quad\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/ebab675ea9d4330e8f62db9c83e8e3692f77dc0e/checked-retained-execution/paper/EVIDENCE_CATALOG.md}{Historical evidence catalogue}.
 
 \paragraph*{Contributions.}
@@ -5866,7 +5869,8 @@ selected native addresses, interpolation on the actual completed slots
 at precision $p_t$ gives the exact recovered first coefficients and all
 pin signs. One list of $N(p_t+1)$ requests suffices for all sign words;
 the cost of producing the individual replies must be accounted for separately. The separate
-$10M$-bit receiver proof uses only $10M+1$ selected addresses. For the
+receiver proof modulo \(2^{10M}\) per coefficient uses only \(10M+1\)
+selected addresses. For the
 full-precision argument the inlet precision restriction matters: Ready
 and Stable alone permit raising the working precision beyond the
 unchanged native menu size.

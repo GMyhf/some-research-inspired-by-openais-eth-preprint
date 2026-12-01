@@ -1,0 +1,465 @@
+{
+  "auditor_template_sha256": "1c8efd03244f1d6e7d170d493e726b9c7c1832e462efd0b121e393be86726454",
+  "auxiliary_uncloned_precision_check": "PASS; outside the 674 owner modules",
+  "baseline_count_crosscheck": {
+    "distinctNames": 12666,
+    "modules": 643,
+    "nonFirstOwnerRows": 43,
+    "projectAxioms": 0,
+    "reachableNames": 54317,
+    "storedDeclarations": 12707,
+    "theoremDeclarations": 8413,
+    "transitiveAxioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "counting_unit": "each stored Lean kernel (module, declaration name) row, theorem if ConstantInfo.thmInfo",
+  "distinctNames": 13295,
+  "historical_joint_name_filter": {
+    "declarations": 12664,
+    "modules": 643,
+    "theoremDeclarations": 8370
+  },
+  "joint_declaration_traversal_fresh": true,
+  "modules": 674,
+  "nonFirstOwnerRows": 50,
+  "parent_source_commit": "5d29e3e25e5379fc0bbae1038e5ec6878c205364",
+  "projectAxioms": 0,
+  "project_source_manifests": {
+    "current-section-modules.sha256": "c1961e47dca843bf686ed0c08d928a2f0e849ab822c2753f7c095ab1a240bf5b",
+    "modules.sha256": "53101f697a4b2a84bffe2d56faebfa852a2bfcb32202dd1aa732cfd9a8c808f4"
+  },
+  "raw_run_sha256": {
+    "AllModulesCurrent.lean": "99aa763b07925e6df32b3de36ac5eeac5d0a2a994335d1e521762fbd18c03149",
+    "UnclonedPrecision.log": "9946afd7bb8341f0545371d362c0e6e6262dcde7b1f3a8c8d601799ac7d3a0ec",
+    "current-audit.log": "97121465473874ddfad5ba710925861d71ca84d61770c82dd9adcb45fd73b0af",
+    "declarations-by-module.tsv": "65c5512b3bbf4849ced10e3b3c0691c17fb9c7a45ccd567d4f50f948c1abbbed",
+    "module-counts.tsv": "d50d8a4d18e6174596a291ce83cd6cdfadef805f8f9bda43538297f7ac87a2d2",
+    "summary.txt": "97121465473874ddfad5ba710925861d71ca84d61770c82dd9adcb45fd73b0af"
+  },
+  "reachableNames": 55063,
+  "report_sha256": {
+    "Audit.log": "97121465473874ddfad5ba710925861d71ca84d61770c82dd9adcb45fd73b0af",
+    "declarations-by-module.tsv": "8560202ab4729fe4756011bfad74d01b54e676e1a5534b2db2ed2a6fb7c62d17",
+    "module-counts.tsv": "11b41eef2a4f28baeea68ee3ff1ddef728c669479d5e5e4285d8eeacb6489ade"
+  },
+  "source_build": {
+    "external_dependency_pins": {
+      "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+      "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+      "Qq": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+      "aesop": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+      "batteries": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+      "importGraph": "d768126816be17600904726ca7976b185786e6b9",
+      "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+      "plausible": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+      "proofwidgets": "556caed0eadb7901e068131d1be208dd907d07a2"
+    },
+    "fresh_module_receipts": [
+      {
+        "build_log_sha256": "6b1e5a66984bbf9ddd596b55ce6d982c5fe9013ce122a22ebe9cb0bb6a15617b",
+        "direct_owned_imports": [
+          "P5D1LiteralPrinted"
+        ],
+        "git_blob": "9cbde8e9391e3e75c09337848cb9a0eb7699cf78",
+        "module": "P5D1PrintedDispatcher",
+        "object_sha256": "4dd3a7b3bd75f110d382b6f0ce60c30385bb48348721582553634f6da005fe67",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 34.6,
+        "source_sha256": "7c4a8e6072b36e5342ea75d23ba1900f4926ddf54fec7bb9c4a0d19e4c0fd10e"
+      },
+      {
+        "build_log_sha256": "ef256b6fa97b1dbd4880fc363e15bcb17b493830b6a0b3f01693d52bcd5368f5",
+        "direct_owned_imports": [
+          "P5MainBalanceM6SizeB"
+        ],
+        "git_blob": "961f85c8dd3034a6c160c16083bc5aeca49d17a7",
+        "module": "P5EditorialSchedule",
+        "object_sha256": "1d83fcd03720c04f2f48a5ae394215ded070a56406dfe90fe2d1e47ebb34bb64",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 35.438,
+        "source_sha256": "9bdc4d33d8efaacf2e506d9b8fb5812cf46e0c7384540dfa2fa26e70d71513df"
+      },
+      {
+        "build_log_sha256": "0e1ebb14020424e752d3acadb1d04dfa4fb7725963f866e7b3ead0ab0a09c36d",
+        "direct_owned_imports": [
+          "J6R10ProbeFieldZero",
+          "P5HybridDUnclonedRoot"
+        ],
+        "git_blob": "72097206cca3593cd324f0d5ec8375da400d71b2",
+        "module": "P5OuterCenterCenters",
+        "object_sha256": "2f2ff9ac5d33270f74c78842428ec068d60f6bcf1c29887b7f8d8dc025c5b66e",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 35.14,
+        "source_sha256": "7af9815abde83949d437cbd18eb55df66180ef2726a9b786e40c0409c792893d"
+      },
+      {
+        "build_log_sha256": "b41771ba86c46a7b88e570c289cd5a1170fb77967e359ca22795603fe1fcf925",
+        "direct_owned_imports": [
+          "J6R12BlueprintPacket",
+          "P5OuterCenterRows"
+        ],
+        "git_blob": "b3c8829d37df2f0b0188482d7b78a5677fc6eb1c",
+        "module": "P5OuterCenterChild",
+        "object_sha256": "e11aeb1f046a94b6195ae85b9097b210ab3a3ad66e964dbba5f1ebc28e51e54b",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 23.672,
+        "source_sha256": "44ef414e5d4a21de94430351d6cdfcb14dab30c2e397b990d9ec6a216c105ff4"
+      },
+      {
+        "build_log_sha256": "6f7aa132707afe2e2a089c231b981bcfbfd27ad10b145ac3251c78cb9792e6dc",
+        "direct_owned_imports": [
+          "P5D1LiteralRoot",
+          "P5HybridDUnclonedParams",
+          "P5OuterCenterGraph"
+        ],
+        "git_blob": "40479977698ea119e1be650e6f0c7f827d465866",
+        "module": "P5OuterCenterCloneExact",
+        "object_sha256": "8621e9489039644945b9664ef47f64be9f59d42bf135c07b65bb662b872f0965",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.252,
+        "source_sha256": "c1f7954b86ff8c1af76ee880b582adda1fd978c7d95c060d0eaed5519fe901e9"
+      },
+      {
+        "build_log_sha256": "feae3d01ab380782bcc1b8a14146699f4105fb1220e2687d8a32a7da4f905d4b",
+        "direct_owned_imports": [
+          "P5OuterCenterClonePins",
+          "P5OuterCenterFiber"
+        ],
+        "git_blob": "6922da79e34b4d4ec3901c0e464911e91802fa7d",
+        "module": "P5OuterCenterCloneFiber",
+        "object_sha256": "9d4e2833b35c040e2faa1f1ba5f92092a8d998909a46569da07a92a18c453d1b",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.462,
+        "source_sha256": "d48b415c6f9cfdf2f98ae879c3a48f8b806a9a9c1f67cdf2bb9c7e1e0db0f818"
+      },
+      {
+        "build_log_sha256": "fa602544bd3e912317a929d5f2e6333fab8143375a53f7d7bb6b1616ff26f50e",
+        "direct_owned_imports": [
+          "P5HybridClosureTriangle",
+          "P5OuterCenterCloneFiber"
+        ],
+        "git_blob": "cd57b25f30adf76315a63607d974f89c677a7aa5",
+        "module": "P5OuterCenterClonePacking",
+        "object_sha256": "8f5779dcdbe092024276fb61dbf4f3ffcdd324b0f0cb22b7239ac50f61f6d98f",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 24.426,
+        "source_sha256": "3f2df10d8d5fa84a756743b10a82e1b1a2fff1e5cbb3cf652508d4fa1a4c3d65"
+      },
+      {
+        "build_log_sha256": "bffa71da2faf1da851e544a268e999bca90cdc166ab9be6366de05810534a862",
+        "direct_owned_imports": [
+          "P5D1LiteralCount",
+          "P5OuterCenterChild"
+        ],
+        "git_blob": "dbe2163ad0db7fb330baf625df266e27f8a5c862",
+        "module": "P5OuterCenterClonePins",
+        "object_sha256": "3b4cae5fb1e57729c15bc4fbe01ffd3c50dfd6162570868e5923bc028e306d5d",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 25.939,
+        "source_sha256": "4244ae48337af84ffe8b6e340fe915fa41f05a6ada0ce2839215936fe7144869"
+      },
+      {
+        "build_log_sha256": "ff6bb6d5f74efdec24436a82e9e469f65c0c788ecdee1b7fbfcd20381dbd74df",
+        "direct_owned_imports": [
+          "P5OuterCenterCenters",
+          "P5OuterCenterCloneExact"
+        ],
+        "git_blob": "51e6df61c4ab97f8beb5909d40a09ce60a80c033",
+        "module": "P5OuterCenterCloneRoot",
+        "object_sha256": "f4500979380579e9c70b9f97241c74725c4cfd49592b990f7a3bc2a4f4e26125",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 22.955,
+        "source_sha256": "1ddd6041aa018b3a36066df2cc0b23dcd34994c56295320b24504425317dfe4b"
+      },
+      {
+        "build_log_sha256": "9ca112865cedf6cd8f93c0a46af38056d19c4ab4784012477525a20f4ea1c729",
+        "direct_owned_imports": [],
+        "git_blob": "f170dadf2bcc2ded3443ad6555f1a94196996c9c",
+        "module": "P5OuterCenterCombinatorics",
+        "object_sha256": "1cfac2d46a1190fd49555a5a7857eb5bbe6d450142e3422edfc3daaa04796992",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.128,
+        "source_sha256": "f85e015b64922b88b8aadf7f1b68e55b9a0974ffe0c2a3a2d4003ef273cb9e59"
+      },
+      {
+        "build_log_sha256": "7338ba9bceee0b67b0aa6d5a2ec8639d1a413569633ad511e1f6290f81d038e0",
+        "direct_owned_imports": [],
+        "git_blob": "ec2b89f3df22afdd94e20eb30e96ffe977a9c9f4",
+        "module": "P5OuterCenterDecode",
+        "object_sha256": "8e4b1ba4846f612e9cb250bf33e6279de9b64fad92fe31da4905bc6c5348c2cf",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 29.381,
+        "source_sha256": "1b52800fd0bb93811ea74a57bd16f2253962a8ff77626fa99818026666d479ed"
+      },
+      {
+        "build_log_sha256": "3976b78becfd3154d68d80dbee19a3d7526487b52283866d815374e135db1ccd",
+        "direct_owned_imports": [
+          "P5OuterCenterCloneRoot",
+          "P5OuterCenterFactors",
+          "P5OuterCenterRootExact"
+        ],
+        "git_blob": "014af9f03239bf1509ca022fd7d0053f982c1f1f",
+        "module": "P5OuterCenterFactorReadouts",
+        "object_sha256": "24e2edd62592ad9e02a3d90f03ee0e5e2ee1813ccd5d7370187a8c206bf14897",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 23.084,
+        "source_sha256": "a324ba85cdffa866f16f4e35b6658bea8c5dbeca54cf3e0f3308d68b49a84639"
+      },
+      {
+        "build_log_sha256": "fbe3ca4884fbe78f2d264e953e9fe96dc96bdad77b85e9842051749f92f7c319",
+        "direct_owned_imports": [
+          "P5HybridClosureProduct",
+          "P5OuterCenterGraph"
+        ],
+        "git_blob": "d0cb61c4251fa5b6d0c61d6eebcf21649be7812f",
+        "module": "P5OuterCenterFactors",
+        "object_sha256": "c1d122e939a1be186ebe01d676476bb1cba14fe18cd4708bf0143ff613c629f1",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 29.998,
+        "source_sha256": "4e9578f98faa0f502a0ea250d07698a58349c1751998268ba8c8159dbddb278d"
+      },
+      {
+        "build_log_sha256": "2fd963ed81b4357f4dd6c5fb7752065054f0c2fc710fec1361eb922a7edabfa4",
+        "direct_owned_imports": [
+          "P5OuterCenterCombinatorics",
+          "P5OuterCenterPins"
+        ],
+        "git_blob": "9c105dbf6df5d25e5ce259b1ea7c160b987c112a",
+        "module": "P5OuterCenterFiber",
+        "object_sha256": "77ed1111f1c8cc614d53eb9f0f0ed9ca50eaad4c682a7cab48b87054c88d4552",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 28.763,
+        "source_sha256": "65d9fbadcab8dd214a69fd09ca2d41f7acce339a1026ffc6dc83494b1e6b40c9"
+      },
+      {
+        "build_log_sha256": "84ee147fbfcaedb2058a9a1fd9d9d4890cf4fd939c17f5c28d84504ddbaa5444",
+        "direct_owned_imports": [
+          "P5OuterCenterClonePacking",
+          "P5OuterCenterPacking"
+        ],
+        "git_blob": "6cfe9ea8db207f4850fb099a7d82042fe818b854",
+        "module": "P5OuterCenterGraph",
+        "object_sha256": "651d95cea078d9e219bd5197d63e159f00e55f9a95b112575535503576f6fc49",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 23.202,
+        "source_sha256": "379a5d6d663958d976298df8b8a3339185f73a51cdc36395de1dd13749d7c0f9"
+      },
+      {
+        "build_log_sha256": "86fb1bcc73190b9d559f413f94ae0424229c8b5df611ddd49e5fb7dd627cb3ec",
+        "direct_owned_imports": [
+          "J6R10ProbeFieldZero",
+          "J6R12BlueprintFactory"
+        ],
+        "git_blob": "617d9f3e0e496b91e1cf13642ee7ba9d0349973e",
+        "module": "P5OuterCenterPacketAddress",
+        "object_sha256": "16cb6dafd7b498b245b90dc6cfa8aea373170127cece4e3c32e5ebdd7192f114",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.756,
+        "source_sha256": "7d4b1d55294a6c8aa1829936b87e4e34fbf44f5a4c7977aa3d1c487bf86da7c5"
+      },
+      {
+        "build_log_sha256": "1f959ea06d5953e0decba36437be794a5222bbddbdf61fa61e1959eb3f4608cd",
+        "direct_owned_imports": [
+          "P5HybridClosureTriangle",
+          "P5OuterCenterFiber"
+        ],
+        "git_blob": "911dfe8459c5a3caa9e3092adcee062894319596",
+        "module": "P5OuterCenterPacking",
+        "object_sha256": "9b479baf761099b38bb7c727c7348d5c7404c468a56630dffda4316ecfb5e620",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 29.356,
+        "source_sha256": "d6a919e8441acfa720350d7ab2b31da49cc4eec1b5c5d620b7e87446ccfb3e6e"
+      },
+      {
+        "build_log_sha256": "f30e14b62f72651ce8fead2a4bc6f3a567ad7e3a1adfd22708efde96c96c2339",
+        "direct_owned_imports": [
+          "P5HybridDUnclonedCount",
+          "P5OuterCenterChild"
+        ],
+        "git_blob": "c54f6f386fb46071081c086d9eaccc6664441103",
+        "module": "P5OuterCenterPins",
+        "object_sha256": "5aef3548a31cd228da35484bab1f8895a39a9000e0d27a3662f2aa436f4be4a1",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 28.457,
+        "source_sha256": "f6c7ae2507e56cd11c76e599461c68c17f44c4ead9aebc318385ed5a1f56bb4b"
+      },
+      {
+        "build_log_sha256": "28df8c3a3b6cbb74e92b9705c308ab99da458a605ab08242e28eab158b843e04",
+        "direct_owned_imports": [
+          "P5OuterCenterCenters",
+          "P5OuterCenterGraph"
+        ],
+        "git_blob": "7a9316cdc37819a5fd67a3c527a001d346dbb288",
+        "module": "P5OuterCenterRootExact",
+        "object_sha256": "87ecf30e20052a9b7e76a614c35ce5db3d85a7baec0ceb37eb595b3ce07d1438",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.692,
+        "source_sha256": "e3b06f7ce9e217200c1480d41aaf3a780f037ad3ac942ea00c9f3f0dc0045cdb"
+      },
+      {
+        "build_log_sha256": "2637053871c2f30487a6a82586d2aab6bea2302b061b1d915918290ddd1647d0",
+        "direct_owned_imports": [
+          "J6R9PacketChild"
+        ],
+        "git_blob": "3d974cf65eed039af41d9bd97dad350a621aa556",
+        "module": "P5OuterCenterRows",
+        "object_sha256": "c92381b7f7120880865a82c199d4b2c7ce225f5625894a279a5e548614020b72",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.222,
+        "source_sha256": "745f85b812a1a1d053adc9aa73c99573452600dc0468a92f0568a61c7d66675d"
+      },
+      {
+        "build_log_sha256": "91d3e5a1bf33e5df40a377bbd3c6fc1f6ba8e81c679858a0a74b0057e40bb0da",
+        "direct_owned_imports": [
+          "P5H4SharpComplete",
+          "P5LiteralJets"
+        ],
+        "git_blob": "3e58d74729d86d311163fdb1756b5568453d28c9",
+        "module": "P5OverlayAnchorExamples",
+        "object_sha256": "24f43a822c60f34dcf81e8fc65c298df76ea827fecc0a5d1a8d10f770e3cc136",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 29.96,
+        "source_sha256": "a2ca7a326bf236f9789ec2b1c8a9296f137018e50b35e89c5e63fef3876c7576"
+      },
+      {
+        "build_log_sha256": "b2fc1cb1fdb124a753252511fce934bec1e8548e4c5f877aecc93e7e49a2d217",
+        "direct_owned_imports": [
+          "P5D1LiteralPublicSum",
+          "P5EveryPrintedRoot"
+        ],
+        "git_blob": "1f39eb2c2db0ebd07bca73f5476336919da91515",
+        "module": "P5OverlayD1ValueAndVisits",
+        "object_sha256": "ec53ab45a17a1df7fd91f5bf8deb2b91ef6453be3ea57d088c468aa599703a55",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.578,
+        "source_sha256": "ecd3b06cafe0a4139694a7921fb606e322390f621d0734868f0138c943182547"
+      },
+      {
+        "build_log_sha256": "dee5ca5b2ee4f9026f60513e6ab7ccc2446727dd6fbba07f6e9110825e8e6fa7",
+        "direct_owned_imports": [
+          "P5OverlayPinnedSqZeroLib"
+        ],
+        "git_blob": "aed7b96278dfe1aba5e7b220ae1d63c8c8b4ec47",
+        "module": "P5OverlayDoubleTruncation",
+        "object_sha256": "a2e18637c3f7f6e639f866cf3ebfcd28c744ce2d18ff6220f5f303a95cf9f66e",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 25.58,
+        "source_sha256": "207124058baacdd0009bb3130824a1377528df7f1b8e43d4d998e1ad5ec74682"
+      },
+      {
+        "build_log_sha256": "acae488628bc1627c69a72c80c1385e6d48cd21a65dd7d88adc16d31bb9ec966",
+        "direct_owned_imports": [
+          "P5EveryPrintedRoot"
+        ],
+        "git_blob": "ccba203cc35c85fe225b98d0fe642a9b30a0524c",
+        "module": "P5OverlayEventualCollision",
+        "object_sha256": "e278785f5f10d1538c84dc051c7cdd4ea06bd45ab2ac3449107c3ab256e20cba",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 23.423,
+        "source_sha256": "8fdf614d6e7f72e2ca09f3a75ad08d8e83f9791b50f54d8a97792bd233b81b26"
+      },
+      {
+        "build_log_sha256": "962b2541c0be2a503bd85c6b1af530e834b0eeb4001f4e0091e3c2605e67bc0a",
+        "direct_owned_imports": [],
+        "git_blob": "6af1c00964d55e3f16410fdbe5fdb2113dbe1a2d",
+        "module": "P5OverlayHermiteExamples",
+        "object_sha256": "bbeece1bed3fbfe51690bac6279ee44da0e9f0d7ad2c40d1a5b21c75f17d38c6",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 19.999,
+        "source_sha256": "9a7a13ecc8ea4a7475c2bed907524de5a62830be0d32f259be176d88d6e7d5ff"
+      },
+      {
+        "build_log_sha256": "45a28f35558a272308435807b66a559fa50d485db047784e7189b045173dc893",
+        "direct_owned_imports": [
+          "P5H4WidthLower"
+        ],
+        "git_blob": "757d04f0fe99e29f1160aa065c824bc4cbf0386d",
+        "module": "P5OverlayJetMinorExamples",
+        "object_sha256": "a6df75c03bc60b2924d6a9db5d4aea78ce9a9e4262f3e0a2fd3548fdecc8eae7",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 20.066,
+        "source_sha256": "f8e4b2550b97aec5551ba87cbd14af4e196851f0989eac5ae8755b2cc87ab83e"
+      },
+      {
+        "build_log_sha256": "3c4ee85e0e57552ccaca9b773fdc98fc9c856194dbdf165a0ec2f61df3cb57bc",
+        "direct_owned_imports": [
+          "P5H4FractionRank",
+          "P5H4Rectangular"
+        ],
+        "git_blob": "f0e2b25b1a8ffc3785fd5bfac6ff96c0ddf3ca94",
+        "module": "P5OverlayMinimumLift",
+        "object_sha256": "110250693d038173475c7b0ec518aec46553214c12e867dd156a03b21cefe4a8",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 22.54,
+        "source_sha256": "cbabcf2a0bf55110ad7fd3ccb17a9b4de6cce233b64b07a1ef5cd60d19c3c506"
+      },
+      {
+        "build_log_sha256": "993bc2e039d99f58841f14efab6d53e191d1bd32f67a15512ce903d449ca4d2a",
+        "direct_owned_imports": [
+          "P5H4SharpComplete",
+          "P5HermiteTransportGenericH1"
+        ],
+        "git_blob": "e960edf1d9665239652e46f30b1ce0c848f7320e",
+        "module": "P5OverlayOffGridFailure",
+        "object_sha256": "5d5af729eceac2d732044947dfa7b594a5149fd0c0069db992639c5554c44207",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 28.783,
+        "source_sha256": "203afe60f37bad826ff645c17db6ef02267246f6ec90809df27a09aa8e3e7928"
+      },
+      {
+        "build_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "direct_owned_imports": [],
+        "git_blob": "f3dc063e6c9285ae7e5f6f8c2bac016a927f96e2",
+        "module": "P5OverlayPinnedSqZeroLib",
+        "object_sha256": "b1d0a3dcbde7be9a2d7aa2fb525e1b2312e440be32484c777d876d0e019835ab",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 35.662,
+        "source_sha256": "d735d44d27f1e7c5571f30d43308fbf548f2f2a964a60272bc6b1bb88b181dab"
+      },
+      {
+        "build_log_sha256": "743ea72ad07e0c70d7f401b6a67a7255a0f62f74c08c70e9ddd528c2a7ffb86d",
+        "direct_owned_imports": [
+          "P5OverlayScalarSubstitution"
+        ],
+        "git_blob": "e661978b6d3cdc2399932fbff1d0aa36781f3259",
+        "module": "P5OverlayScalarCokerLength",
+        "object_sha256": "5412e755e9f5a60529ef3d6a8e15eeeca1f047b8bd0d6d6e5620e8f6e3db28bc",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 30.735,
+        "source_sha256": "d51a3f55a1ea1bd340c44d2865ced4bfd36dd94e4ae7499ecf4d4c7d30e26f6f"
+      },
+      {
+        "build_log_sha256": "de2ccc6f022c0776607b97070379a5bad004104d532a799f1d365cfeadf1308b",
+        "direct_owned_imports": [
+          "P5CyclicLength",
+          "P5LiteralJets"
+        ],
+        "git_blob": "7c8f14bfbfac1e18184e9648db4b055ec6be83c0",
+        "module": "P5OverlayScalarSubstitution",
+        "object_sha256": "13be221e095881d1f81191a5c26e0bd65ae7c14ff2d7baee16e1a190b433b8dc",
+        "provenance": "fresh-strict-source-compile",
+        "seconds": 33.765,
+        "source_sha256": "664843348df94f1e2fc490307115d6e34ac6eb02a4269380925f2dc361c00c32"
+      }
+    ],
+    "fresh_source_modules": 31,
+    "historical_object_provenance_sha256": "2618443f92c852ef41c477779befebd95059ae1bd2fcd872f17a052749289b07",
+    "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+    "lean_executable_sha256": "20bc808248e38cf072f84f4eb389f8f98e5925d703bcbfa400d9dd44f310c4db",
+    "method": "strict direct Lean replay, with previously built baseline and external objects",
+    "project_cold_replay": false,
+    "reused_project_modules": 643,
+    "warnings_are_errors_for_fresh_sources": true
+  },
+  "storedDeclarations": 13343,
+  "theoremDeclarations": 8911,
+  "transitiveAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "verifier_sha256": "07c1c04d968bdf8d474333e2967fbe6fedc37108bfaa4512c6dbc0babcb51943"
+}

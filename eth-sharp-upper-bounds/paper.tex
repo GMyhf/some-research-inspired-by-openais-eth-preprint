@@ -119,21 +119,25 @@ incidences between groups \(g,h\), and \(N=\sum_{g,h}N_{gh}\), the
 truncated parity lift retains total incidence degree at most
 \(K=O_k(n)\). For fixed block degrees \(0\leq d_{gh}\leq N_{gh}\)
 with sum at most \(K\), rank the subsets in each block; invalid
-wire indices contribute zero. The wire bound is
+wire indices contribute zero. The index graph has
 \[
- M\leq \sum_{g,h}\left\lceil\log\binom{N_{gh}}{d_{gh}}\right\rceil
-    \leq J^2+\log\binom{N+K}{K}=O_k(n\nu).
+ M_{\mathrm{idx}}
+    =\sum_{g,h}\left\lceil\log\binom{N_{gh}}{d_{gh}}\right\rceil
+    \leq J^2+\log\binom{N+K}{K}
 \]
-Indeed, the product of the block binomial coefficients counts certain
-subsets of at most \(K\) of the \(N\) incidences. They are among the
-monomials of total degree at most \(K\) in \(N\) formal variables.
+wires. The product of the block binomial coefficients counts some of
+the subsets of at most \(K\) of the \(N\) incidences, hence at most the
+number of monomials of total degree at most \(K\) in \(N\) variables.
 Ranking avoids building a table of these subsets.
 
-The ordinary query evaluator charges local entry generation, contraction
-and readout. Its precision and reached branch sizes are budgeted
-against the original declared variable count, not an assumed residual
-size. The degree fits the sublinear contraction threshold for
-sufficiently large \(n\). The contraction scale is consequently
+For each mode using this contraction, the evaluator appends \(n\) neutral one-edge
+components, leaving the value unchanged. It therefore charges the
+physical wire count \(M_{\mathrm{phys}}=M_{\mathrm{idx}}+n=O_k(n\nu)\),
+including when \(M_{\mathrm{idx}}=0\). Both the precision and the padding
+use the original declared variable count, not the residual width.
+The total cost includes local entry generation, contraction and readout.
+The degree fits the sublinear contraction threshold for sufficiently
+large \(n\), so the contraction scale is
 \[
  O_k\!\left(\frac{n\nu}{\sqrt{\log(n\nu)}}\right)
  =O_k\!\left(\frac{n\log\log n}{\sqrt{\log n}}\right).
@@ -171,20 +175,19 @@ discharge the other intermediate premises; the final endpoint
 assumes no query oracle.
 \end{description}
 
-Both endpoints were checked in Lean and depend only on
+In Lean~4.24.0 both endpoints depend only on
 \code{propext}, \code{Classical.choice}, and \code{Quot.sound}.
-The accompanying verification records specify the pinned dependencies
-and distinguish the checked endpoints from the scope of the standalone
-source build.
+The rates match the upper bounds stated in \cite{eth}; sharp refers
+to those rates, not to an optimality or lower-bound claim.
+The upstream scope note \cite{oaiscope} reports a checked
+arbitrary-density bound with a squared \(\log\log n\) factor at
+the cited revision.
 
-The rates in this note match the upper bounds already stated in
-\cite{eth}; sharp here refers to those rates, without an optimality
-or lower-bound claim. The upstream scope note \cite{oaiscope}
-reports a checked arbitrary-density bound with a squared
-\(\log\log n\) factor at the cited revision. The present proof is
-for the local ordinary file-tape model and canonical encoding.
-It does not claim a port to the official Lean comparator or a
-verified parser for arbitrary external formats.
+The companion model crosswalk transports the local result to a pinned
+primitive machine interface in Lean~4.24.0. Its separate field-level
+checks in Lean~4.34.1 do not replay the composed theorem in that
+toolchain or establish acceptance by the OpenAI comparator. The input
+remains the canonical encoding, not an arbitrary external format.
 
 \paragraph{AI contribution disclosure.}
 Chuhang Ding set the research questions and direction and proposed

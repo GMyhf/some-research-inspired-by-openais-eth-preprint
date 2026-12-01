@@ -2,7 +2,7 @@
 
 The paper studies how much rank a prescribed interpolation procedure can recover from local data. It proves bounds for nonuniform Hermite jets, attainable Boolean measurements, affine combinations across layouts and the literal root loop of the printed Appendix D evaluator.
 
-[Paper (PDF)](paper/rank_budget_barriers.pdf) · [LaTeX source](paper/rank_budget_barriers.tex) · [Theorem index](THEOREMS.md) · [Kernel audit](verification/joint-kernel.txt)
+[Paper (PDF)](paper/rank_budget_barriers.pdf) · [LaTeX source](paper/rank_budget_barriers.tex) · [Theorem index](THEOREMS.md) · [Full declaration and axiom audit](verification/full-declaration-audit/README.md)
 
 ## Results and scope
 
@@ -18,12 +18,14 @@ Install the Lean toolchain specified in [formal/lean-toolchain](formal/lean-tool
 cd formal
 lake exe cache get
 cd ..
-python verify.py
+python verify.py --logs ./replay
 ```
 
-The verifier checks the 643-source baseline and the post-baseline section module digests, the nine dependency revisions and the toolchain, runs the default Lake build, and imports every module into a single environment to check axiom dependencies. The 609 C17 modules were independently compiled from source into a fresh object directory. The five modules on the direct MAIN window and Appendix D packing were compiled against those objects with warnings treated as errors. The 29 Section 8 modules were compiled from source into a new object directory, using previously replayed dependencies whose 245 source digests were rechecked. They produced 125 named axiom reports. The verifier also instantiates the native precision formula at every active center of the uncloned root. The combined audit inspected 12,664 project declarations, including 8,370 theorem declarations, and found zero local axioms. Its transitive axiom set consisted of `propext`, `Classical.choice`, and `Quot.sound`. The recorded compilation used the Lean compiler directly; the repository provides Lake as a reproduction entry point. For the other checked declarations in the theorem index, follow the [replay instructions](../shared/closeout/README.md) for their proof files.
+The verifier checks both source manifests, the nine dependency pins and the Lean toolchain, runs the Lake build, and audits every stored declaration of the exact union of the 674 project modules. The recorded audit has **13,343 declaration rows and 8,911 theorem rows**, with no project axioms or `sorryAx`. The output includes private and generated kernel declarations and counts each stored (module, name) separately. Omit `--logs` to run without keeping the audit files. The separate check of all active uncloned-root precisions is retained.
 
-[Named axiom output](verification/axioms.txt) · [Module hashes](verification/modules.sha256) · [Dependency pins](verification/dependency-pins.json) · [C17 compilation results](verification/c17-replay.json) · [Section 8 compilation results](verification/section8-replay.json) · [Uncloned register precision](verification/UnclonedPrecision.lean)
+The current receipt rebuilds 31 modules from source with warnings treated as errors, reuses 643 reviewed project objects and runs a new audit across their union. The [earlier 643-module audit](verification/joint-kernel.txt) and named checks remain available as historical evidence, not the current totals. For other declarations indexed outside this Lake project, see the [replay instructions](../shared/closeout/README.md).
+
+[Named axiom output](verification/axioms.txt) · [Baseline source hashes](verification/modules.sha256) · [Current-section source hashes](verification/current-section-modules.sha256) · [Dependency pins](verification/dependency-pins.json) · [C17 compilation results](verification/c17-replay.json) · [Section 8 compilation results](verification/section8-replay.json) · [Uncloned register precision](verification/UnclonedPrecision.lean)
 
 The project owner supplied the research direction and the earlier model. AI systems contributed to the mathematical proofs, formalization and review. This is a public research draft.
 

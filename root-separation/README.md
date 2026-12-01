@@ -22,7 +22,11 @@ python check_all.py --logs ./finite-replay
 
 The first script runs `lake build`, enumerates the public theorem declarations, and executes `#print axioms` for those declarations and the [named checks](named-declarations.txt). The recorded run includes the [build log](verification/build.txt), [axiom output](verification/axioms.txt) and [source hashes](verification/source-sha256.txt). The scripts in [tests](tests) run additional finite examples, including examples from the research leading to this paper.
 
-The finite checker runs all five scripts in [tests](tests) and verifies [the current source manifest](SOURCE_MANIFEST.json) before and after the run. Its optional `--upstream-sources DIR` compares a directory of upstream TeX files with the four [reference hashes](upstream.json) and writes its report under `--logs`. [Historical finite-check record](verification/finite/result.txt)
+The finite checker verifies [the current source manifest](SOURCE_MANIFEST.json) before and after running all five scripts in [tests](tests). The manifest covers every tracked file in this paper's directory except the manifest itself, including both PDF editions, all 189 Lean modules and their pinned build files, and the archived verification evidence. Untracked local outputs such as `.lake` and `finite-replay` are not included. The checker's optional `--upstream-sources DIR` compares a directory of upstream TeX files with the four [reference hashes](upstream.json) and writes its report under `--logs`.
+
+To refresh the manifest for a release, first stage the intended changes under this directory in Git. Run `python refresh_source_manifest.py` here, stage the resulting `SOURCE_MANIFEST.json`, and run `python refresh_source_manifest.py --check` followed by the finite checker above. The generator checks that the bytes on disk match the staged Git objects before hashing them. The finite checker itself does not need Git to verify those recorded bytes.
+
+The [earlier finite-check record](verification/finite/result.txt) and its [original 180-module source manifest](verification/finite/SOURCE_MANIFEST.historical.json) are preserved as historical evidence. Refreshing the manifest and rerunning the finite examples does not rerun Lean. See the separately scoped [189-module declaration audit](verification/full-declaration-audit/README.md) for the kernel record.
 
 ## Research status and attribution
 

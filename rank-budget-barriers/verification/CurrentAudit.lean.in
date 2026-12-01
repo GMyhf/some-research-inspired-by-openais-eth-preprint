@@ -1,0 +1,123 @@
+
+/- This body is appended to generated imports from the verified source manifest.
+   Use an ordinary Lean file (not module mode) to load private declarations. -/
+open Lean Elab Command
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+namespace RankBudgetCurrentAudit
+
+private def kind : ConstantInfo → String
+  | .axiomInfo _  => "axiom"
+  | .defnInfo _   => "definition"
+  | .thmInfo _    => "theorem"
+  | .opaqueInfo _ => "opaque"
+  | .quotInfo _   => "quotient"
+  | .inductInfo _ => "inductive"
+  | .ctorInfo _   => "constructor"
+  | .recInfo _    => "recursor"
+
+private def addRefs (todo : List Name) (info : ConstantInfo) : List Name :=
+  let addExpr := fun (names : List Name) (expr : Expr) =>
+    expr.getUsedConstants.foldl (fun ns n => n :: ns) names
+  let todo := addExpr todo info.type
+  match info with
+  | .defnInfo v   => addExpr todo v.value
+  | .thmInfo v    => addExpr todo v.value
+  | .opaqueInfo v => addExpr todo v.value
+  | .inductInfo v => v.ctors ++ todo
+  | .ctorInfo v   => v.induct :: todo
+  | .recInfo v    => v.rules.foldl (fun todo rule => addExpr (rule.ctor :: todo) rule.rhs)
+                      (v.all ++ todo)
+  | _ => todo
+
+/-- Follow the checked environment, but also traverse all actual stored
+    variants of any colliding name. Fail if a referenced name is unresolved. -/
+private partial def checkRefs (kernel : Kernel.Environment)
+    (variants : Std.HashMap Name (List ConstantInfo)) (seen : NameHashSet)
+    (axioms : NameHashSet) : List Name → CommandElabM (Nat × Array Name)
+  | [] => pure (seen.size, axioms.toArray)
+  | n :: todo => do
+    if seen.contains n then
+      return ← checkRefs kernel variants seen axioms todo
+    let some checked := kernel.find? n
+      | throwError m!"Unresolved axiom-audit dependency: {n}"
+    let infos := variants[n]?.getD [checked]
+    let mut axioms := axioms
+    let mut todo := todo
+    for info in infos do
+      if kind info == "axiom" then
+        unless [``propext, ``Classical.choice, ``Quot.sound].contains n do
+          throwError m!"Unexpected transitive axiom: {n}"
+        axioms := axioms.insert n
+      todo := addRefs todo info
+    checkRefs kernel variants (seen.insert n) axioms todo
+
+run_cmd
+  let env ← getEnv
+  let kernel := env.checked.get
+  let wanted : Std.HashSet String := Std.HashSet.ofList [@OWNED_NAMES@]
+  let names := env.header.moduleNames
+  let mods := env.header.moduleData
+  unless names.size == mods.size do
+    throwError "Inconsistent Lean module tables"
+  let mut present : Std.HashSet String := {}
+  let mut ownNames : NameHashSet := {}
+  let mut collisions : NameHashSet := {}
+  let mut displacedRows := 0
+  let mut roots : List Name := []
+  let mut rows : Array String := #["module\tdeclaration\tkind"]
+  let mut counts : Array String := #["module\tstored_declarations\ttheorem_declarations"]
+  let mut theoremCount := 0
+  for i in [:names.size] do
+    let moduleName := names[i]!.toString
+    let owned := wanted.contains moduleName
+    if owned then
+      if present.contains moduleName then
+        throwError m!"Duplicate imported module: {moduleName}"
+      present := present.insert moduleName
+    let cs := mods[i]!.constants
+    let mut moduleTheoremCount := 0
+    for c in cs do
+      let displaced := (env.getModuleIdxFor? c.name).map (·.toNat) != some i
+      if displaced then
+        collisions := collisions.insert c.name
+      if owned then
+        let k := kind c
+        if k == "axiom" then
+          throwError m!"Project axiom: {moduleName}.{c.name}"
+        if k == "theorem" then
+          moduleTheoremCount := moduleTheoremCount + 1
+        if displaced then
+          displacedRows := displacedRows + 1
+        ownNames := ownNames.insert c.name
+        roots := c.name :: roots
+        rows := rows.push s!"{moduleName}\t{c.name}\t{k}"
+    if owned then
+      theoremCount := theoremCount + moduleTheoremCount
+      counts := counts.push s!"{moduleName}\t{cs.size}\t{moduleTheoremCount}"
+  let missing := wanted.toArray.filter fun n => !present.contains n
+  unless missing.isEmpty do
+    throwError m!"Missing verified project modules: {missing}"
+  let mut variants : Std.HashMap Name (List ConstantInfo) := {}
+  unless collisions.isEmpty do
+    for mod in mods do
+      for c in mod.constants do
+        if collisions.contains c.name then
+          variants := variants.insert c.name (c :: variants[c.name]?.getD [])
+  let (reached, axioms) ← checkRefs kernel variants {} {} roots
+  let some outputDir ← liftIO (IO.getEnv "P5_AUDIT_OUTPUT")
+    | throwError "Set P5_AUDIT_OUTPUT via verify.py"
+  let path : System.FilePath := outputDir
+  let summary := s!"P5_CURRENT_AUDIT modules={present.size} storedDeclarations={rows.size-1} " ++
+    s!"theoremDeclarations={theoremCount} distinctNames={ownNames.size} " ++
+    s!"nonFirstOwnerRows={displacedRows} reachableNames={reached} projectAxioms=0 " ++
+    s!"transitiveAxioms={axioms.qsort Name.quickLt}"
+  liftIO do
+    IO.FS.writeFile (path / "declarations-by-module.tsv") (String.intercalate "\n" rows.toList ++ "\n")
+    IO.FS.writeFile (path / "module-counts.tsv") (String.intercalate "\n" counts.toList ++ "\n")
+    IO.FS.writeFile (path / "summary.txt") (summary ++ "\n")
+  logInfo summary
+
+end RankBudgetCurrentAudit

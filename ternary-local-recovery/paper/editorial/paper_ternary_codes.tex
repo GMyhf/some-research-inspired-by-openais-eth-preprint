@@ -508,7 +508,9 @@ guarantee that these rational linear systems are consistent. Gaussian
 elimination constructs \(P\) in deterministic time polynomial in \(D\),
 \(q\) and the bit length of the labels. After denominators are cleared,
 the sizes of the minors bound the bit length needed by fraction-free
-elimination.
+elimination. The Lean analysis connects correctness and cost to the same
+elimination run in a padded table-access model with bounded-word
+navigation and charged binary arithmetic and word I/O.
 The Lean sources also give a direct construction for this encoder. It
 generates the coefficient computations from the slot count, evaluates
 them on binary encodings of the rational labels, and writes every
@@ -596,8 +598,9 @@ receiver on the full binary arrays for \(q=1,2,3\), with ranks
 \(q=2,3,4\), with labels \(2,5,8,11\) truncated to the required number
 of nodes. One eliminated the entrywise polynomial unknowns in the
 original row equations. The other formed the divisibility matrix in
-Lemma 4. Both certified all output rows at ranks \(5,7,8\). Removing a
-row made half of the second-word blocks infeasible in each case.
+Lemma 4. Both certified all output rows at ranks \(5,7,8\). In these
+tests, removing the last parity row of (5) made half of the second-word
+blocks infeasible.
 Lowering the degree also made the tested constructions at \(q=3,4\)
 fail. The accompanying Lean development formalizes the binary endpoints,
 the general alphabet construction and its even-alphabet limit, the

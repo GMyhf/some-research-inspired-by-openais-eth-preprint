@@ -18,6 +18,10 @@
 - [Joint native acquisition](sources/main/P6JointActualPartitions.lean) and the [pool-to-receiver bridge](sources/main/P6JointPhysicalPool.lean) concern the same singleton receipt and its finite-precision projection, with supplied contraction plans and weights.
 - [Same-layout low erasure and high recovery](sources/main/P6JointWorld.lean) establishes both claims for the same legal four-clone layout under the stated precision and load hypotheses. It does not give a cheap acquisition algorithm for an arbitrary completed slot.
 
+## Exact capacities and the J6 reduction
+
+See the [capacity and completed-slot oracle crosswalk](../THEOREMS.md#algebraic-capacity-and-the-completed-slot-oracle) for the U4 minimum-loss, separation-width, large-residue jet, and J6 deterministic field-search and metered reduction declarations. The J6 oracle reduction and the two retained executions in Appendix O have different hypotheses and account for different costs.
+
 ## Reproduction
 
 The current files are registered in the same Main source plan by [current-main.json](current-main.json), leaving the original R119 plan and historical receipts unchanged. Use the existing pinned replay driver:

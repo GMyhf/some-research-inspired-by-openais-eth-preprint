@@ -4,29 +4,29 @@
     {
       "paper": "boolean-cube/paper/editorial/paper",
       "pages": 12,
-      "sha256": "6cc58418c03ebaa09ddf8a715028cb353cf0229d5290b96565e4acc4793b1928",
-      "tex_sha256": "cf13ee891e3dc573d5c675756a65ae99696e0dcef79e0d4b0dbeb9b6d465dba1",
-      "compiler": "Tectonic XeTeX/XDVIPDFMX",
+      "sha256": "26080ac0d0e782352f2509462d72f3846715b2d50d904400cdf335cd8257e3b9",
+      "tex_sha256": "e59aef42380a3ea0a16fb5bbe14e69de32c7ca034fe1986aad180c66c52821e9",
+      "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source"
+      "flags": "cached TeX bundle; clarify standard sites and feasible layer deletion"
     },
     {
       "paper": "node-dependent-reconstruction/paper/editorial/paper_polynomial_recovery",
       "pages": 9,
-      "sha256": "a321c0489fdeb8cad2a2c5a4dcd9e4b74d0fa1e139d4c646c925be4fb9916ef5",
-      "tex_sha256": "2756fd609892d18c41df240bc235285cc28c54b36334afcfa5307bac1c38c55a",
-      "compiler": "XeLaTeX/XDVIPDFMX",
+      "sha256": "b97ceb1f3cae48657502d1367bf0829aded4038a938c895bca9ed87ba1fa9c4c",
+      "tex_sha256": "1d734bcba639d5b7a3861613168d3e7dbf58b56c114fd95358cad223a1476d25",
+      "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source; reader-facing verification wording"
+      "flags": "cached TeX bundle; make the nonempty node requirement explicit in Corollary 2"
     },
     {
       "paper": "ternary-local-recovery/paper/editorial/paper_ternary_codes",
       "pages": 7,
-      "sha256": "5d121ef4d5fc5535766c7adb42700a334ca3c6e80124046990ed73a8a360207d",
-      "tex_sha256": "ceb720ff42b2d89e3e9a33477e0a83c72f6fa2b14e016e983a7844d9370e6afb",
-      "compiler": "Tectonic XeTeX/XDVIPDFMX",
+      "sha256": "656eae28de3ee2c95fd3ec1c8992453e45c107062883893e89f978aa0abd7c7d",
+      "tex_sha256": "adb6285213ada773cc2134200d1f8bfa6718bbda948939d975fe2a2e64576424",
+      "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
-      "flags": "edited standard source"
+      "flags": "cached TeX bundle; document the same-run Bareiss cost model and the specific row deletion tested"
     },
     {
       "paper": "root-separation/paper/editorial/root_separation",
@@ -48,13 +48,13 @@
     },
     {
       "paper": "checked-retained-execution/paper/Paper6_Reading",
-      "pages": 80,
-      "sha256": "8465cc360d98eefaab107bb89dc38f9025b6de81a33935a2994e003bfab29034",
-      "tex_sha256": "c3fff763d7af4572e420e1198b2a2e0186ee50f72e0feb4bd5c0cbf20daf98b8",
-      "compiler": "XeLaTeX/XDVIPDFMX",
+      "pages": 81,
+      "sha256": "40c17893ef6c08a6a5fbacf19653b6166e91ebd0adceeaea942a5b8042253e97",
+      "tex_sha256": "81bf11563aec68d2553d6f3f6a39772ebaf11c255e97642c51c083abbff756d2",
+      "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
-      "flags": "offline public font setup; reader-facing verification wording",
-      "typeset_tex_sha256": "9d96237ffa71a36be29dbd4bacc72dbe4e54079236ce30248cdc1aaceb53f5be"
+      "flags": "offline public font setup; precise acquisition and Appendix O scope",
+      "typeset_tex_sha256": "04b270bbd26055176f8292d9ae96badcce95bb315b4cad0181ed801dd230a3f9"
     },
     {
       "paper": "sparse-interpolation/paper/editorial/Grenet",

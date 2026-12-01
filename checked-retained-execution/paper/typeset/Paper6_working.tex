@@ -88,11 +88,11 @@ See the \hyperref[paper6-current-coverage]{current theorem coverage and
 release evidence}, distinct from the historical appendices.
 \subsection*{Reading the source comparisons}
 \textbf{Same addresses, different precision.} In the four-clone family in J9, the public probes and modes are fixed on one
-physical layout before the pin signs vary. The prescribed 10M-bit observations
-recover all signs from N(10M+1) requested products. Projecting the same
-original registers to M/12 bits makes every value in the common low-precision
-menu zero. That comparison concerns available observations. It does not price
-their acquisition or authorize separate runs at the two precisions.
+physical layout before the pin signs vary. The \(N(10M+1)\) requested
+products, reduced coefficientwise modulo \(2^{10M}\), recover all signs.
+Reducing the same registers modulo \(2^{M/12}\) makes the common low menu
+zero. These exponents are coefficient precisions, not slot lengths.
+The comparison neither prices acquisition nor authorizes separate runs.
 
 \textbf{Different locality rules.} C3 uses a different, five-copy family. The MAIN calculation separates
 individual switch factors across a cut even when a MAIN group meets both
@@ -3240,8 +3240,8 @@ J9 compares two precisions of the completed-slot interface at $t=L-1$.
 The paper's erasure argument covers every certified layout in that
 orientation, whereas the upper bound uses a chosen layout. The checked
 upper semantic certificate recovers all pins from a printed $10M+1$-probe
-prefix at $10M$ bits for each singleton moment under its seating and
-source guards. The separate lower certificate projects unchanged
+prefix reduced coefficientwise modulo \(2^{10M}\) for each singleton
+moment, under the seating and source guards. The separate lower certificate projects unchanged
 high-precision modes of the seated clone file to the low receiver, up to
 the stated $M/6-3M/L$ bound under its mask and preservation guards.
 This is not one guard-free Lean theorem. The $N(10M+1)$ bound counts
@@ -3354,8 +3354,8 @@ Completed native reconstruction, J8--J9
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 At most \(N(10M+1)\) completed
-values at one node, read at \(10M\) bits, recover all signs. Their
-required first coefficients have a polynomial joint evaluator.
+values at one node, reduced coefficientwise modulo \(2^{10M}\), recover
+all signs. Their required first coefficients have a polynomial joint evaluator.
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 Any
@@ -3369,8 +3369,8 @@ Sharp precision order, J9
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 The same orientation erases all completed
-information at that node through \(M/6-3M/L\) bits on every certified
-layout; one layout permits recovery at \(10M\) bits.
+information there at coefficient precisions up to \(M/6-3M/L\) on every
+certified layout; one layout permits recovery at coefficient precision \(10M\).
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 Single node and
@@ -4051,7 +4051,7 @@ where these recoveries are unavailable.
 linear}\label{v9-j9-the-single-node-precision-order-is-linear}
 
 On the J7--J8 layout it suffices to supply every completed evaluation
-used in J8 at the public precision \(p=10M\). Indeed \(|c|<2^{2L}\) is
+used in J8 with coefficients reduced modulo \(2^{10M}\). Indeed \(|c|<2^{2L}\) is
 an integer and \(1+|c|\le2^{2L}\). The explicit bounds above, including
 the positive odd denominator \(U_{\tau b}\), give \[
  \log_2\bigl(1+|U_{\tau b}[z]Q_{\tau b}|\bigr)
@@ -5768,7 +5768,7 @@ U / S.1--S.8 / J.1--J.6
 Actual evaluation modules, scalar/common-cut bounds and large-residue jet capacity at the stated field-size and loss thresholds.
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.49261\OfflineResearchTableWidth}\raggedright
-The preserved finite algebra and exact-decoder components support these statements; this evidence does not claim a global replay of the full written DVR and large-residue theories.
+\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/V8CapacityUnifiedMinLoss.lean}{\texttt{U4\_is\_least}} gives the exact target budget, including its basis-invariance and impossibility counterparts. The \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/V8CapacityUnifiedWidth.lean}{width endpoints} prove sharp separation width over the stated local PID at positive receiver precision; native realization uses exact numerator-image equality. The \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/V8CapacitySpecialNativeLarge.lean}{large-residue endpoints} assume \(k,p>0\), the specified residue representatives, and \(\mathrm{DegreeCap}(L+p,k)<q\). These links identify specific results, not a new global replay.
 \end{minipage}%
 \OfflineResearchRow
 \noindent%
@@ -5820,10 +5820,10 @@ Exact and bounded-error query results require their own actual-path contracts an
 J6
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31165\OfflineResearchTableWidth}\raggedright
-Uniform multi-node reduction through one planted CNF and one supplied packing, with the outer root mode \(\beta=0\).
+Uniform multi-node reduction through one planted CNF and one immutable packing supplied to the oracle, with outer root mode \(\beta=0\).
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.49261\OfflineResearchTableWidth}\raggedright
-\path{J6R15SignedReadNative.printedFallback_raw_count} connects genuine recursive receipts in the prescribed nonzero-probe fallback, centered integer lift, odd-root extraction and final \(\#F\) under its source guards. This top-level certificate is not an unguarded uniform implementation of both paper branches or an oracle bit-time theorem. A4 is a separate single-mesh edge-cover reduction.
+\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/shared/J6R33OriginalJ6Official.lean}{\texttt{original\_J6}} composes deterministic field search and frame construction with the exact completed-slot oracle under the printed root guard. It proves the count, a reduction-side meter bound and an explicit polynomial request bound. The \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/shared/J6R33OriginalJ6Zero.lean}{direct-zero} and \href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/5d29e3e25e5379fc0bbae1038e5ec6878c205364/checked-retained-execution/formal/sources/main/J6R33OriginalJ6SmallCases.lean}{small-input} branches have separate certificates and hypotheses. The meter excludes oracle evaluation and is not a full ordinary oracle-machine implementation. A4 is separate.
 \end{minipage}%
 \OfflineResearchRow
 \noindent%
@@ -5834,7 +5834,7 @@ J7--J9: recovery
 Seated four-clone source, subdivision equalities as rows, \(t=L-1\); actual singleton moments and signed first-coefficient recovery.
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.49261\OfflineResearchTableWidth}\raggedright
-The earlier proof recovers all pins under its stated guards. The literal-implication theorem \path{cubic_graph_implication_public_J9} fixes one graph-only seat layout, singleton choices and a \(10M+1\)-probe prefix before the signs vary. The decoder uses only the \(10M\)-bit receiver reductions of the original \(p_t\)-bit recursive products at those same addresses; it does not rerun the source at \(10M\) bits. Separate collection uses \(N(10M+1)\) request occurrences, or 64 times as many individually requested group receipts. This is not a bound on raw-slot acquisition cost.
+The earlier proof recovers all pins under its stated guards. The literal-implication theorem \path{cubic_graph_implication_public_J9} fixes one graph-only seat layout, singleton choices and a \(10M+1\)-probe prefix before the signs vary. The decoder reduces coefficients of the original recursive products at those same addresses from modulus \(2^{p_t}\) to \(2^{10M}\), without rerunning the source. Separate collection uses \(N(10M+1)\) request occurrences, or 64 times as many individually requested group receipts. This is not a bound on raw-slot acquisition cost.
 \end{minipage}%
 \OfflineResearchRow
 \noindent%
@@ -7737,7 +7737,7 @@ determinant may be even.
 \end{minipage}\hfill%
 \begin{minipage}[t]{0.31500\OfflineResearchTableWidth}\raggedright
 A bound on the cleared integer gives the
-concrete sufficiency of \(10M\) bits and \(N(10M+1)\) completed
+concrete sufficiency of coefficient precision \(10M\) and \(N(10M+1)\) completed
 addresses at one fixed node, \(t=L-1\), on the constructed layout. In
 the same orientation \textbf{every} certified packing has at least
 \(M/6-3M/L\) unused equality columns at that node. Their complete menu
@@ -8673,7 +8673,8 @@ selected native addresses, interpolation on the actual completed slots
 at precision $p_t$ gives the exact recovered first coefficients and all
 pin signs. One list of $N(p_t+1)$ requests suffices for all sign words;
 the cost of producing the individual replies must be accounted for separately. The separate
-$10M$-bit receiver proof uses only $10M+1$ selected addresses. For the
+receiver proof modulo \(2^{10M}\) per coefficient uses only \(10M+1\)
+selected addresses. For the
 full-precision argument the inlet precision restriction matters: Ready
 and Stable alone permit raising the working precision beyond the
 unchanged native menu size.
