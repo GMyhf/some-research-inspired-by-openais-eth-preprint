@@ -120,13 +120,33 @@
 \maketitle
 \hypersetup{pageanchor=true}
 
+% Front-matter abstract; the introduction retains the mathematical conventions.
+\chapter*{Abstract}
+\begin{quotation}
+We study how input representations and access rules affect exact
+computation with finite-precision algebraic data. Over rings of integers
+modulo powers of two, finite-box Newton expansions give normal forms for
+exact division, and observable modules characterize what fixed
+two-sided interfaces can recover. We derive bounds for separated
+representations and adaptive local access, and give explicit finite-word
+encodings showing how stronger interfaces can simulate Boolean
+computation. For interpolation-based exact counting, we distinguish
+recovering an answer from a specified intermediate word from obtaining
+that word within a stated resource bound. The resulting lower bounds
+apply to the interfaces and executions specified in the theorems, not
+to unrestricted SAT or exact counting algorithms. The accompanying
+Lean development provides machine-checked proofs with the scope of
+verification recorded in the theorem index.
+\end{quotation}
+
+
 {
 \hypersetup{linkcolor=}
 \setcounter{tocdepth}{1}
 \tableofcontents
 }
 \mainmatter
-\chapter{Scope and mathematical architecture}\label{paper-vii-scope-and-mathematical-architecture}
+\chapter{Introduction}\label{paper-vii-scope-and-mathematical-architecture}
 
 \section{Scope and verification}\label{status-of-this-reconstruction}
 
