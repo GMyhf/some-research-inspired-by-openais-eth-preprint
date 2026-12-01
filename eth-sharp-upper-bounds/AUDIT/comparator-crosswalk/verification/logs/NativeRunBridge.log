@@ -1,0 +1,3 @@
+'SharpETH.Crosswalk.Native.native_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Native.blocks_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Native.stopped_middle' depends on axioms: [propext, Classical.choice, Quot.sound]

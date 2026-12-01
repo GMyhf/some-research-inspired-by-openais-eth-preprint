@@ -1,0 +1,3 @@
+'SharpETH.Crosswalk.Finish.file_of_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Finish.output_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Finish.output_prefix_radius' depends on axioms: [propext, Classical.choice, Quot.sound]

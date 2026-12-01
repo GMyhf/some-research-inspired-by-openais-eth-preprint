@@ -1,0 +1,41 @@
+{
+  "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "comparator_git_blob": "a8d5ff3a3e80323675b1f2d1ea611560b783e9ca",
+  "upstream_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "formula": "exact source byte ranges L3-128, L143-189 (no asymptotics, no challenge theorem), narrowed pinned Mathlib import header, then fresh seven lemmas",
+  "mathlib_closure": 752,
+  "rounds": [
+    {
+      "SmallOfficialInterface": {
+        "source": "073054b5402c8efe3bb9614c7cc140b0d4643243d46ebd6ca276b690ad72faa5",
+        "olean": "916c9fbcadfdb9b0d2212ebd24f371226eeda2269428a4f01dd24532e233703b",
+        "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exit": 0
+      },
+      "ComparatorFieldLemmas": {
+        "source": "7b9e0a5a811c50be62ea45763c276c768154e1cacf616cf734e894e9111560c4",
+        "olean": "af97d762d7afa9df3069e37353f9c766a9658e527ecfcabb339c429318a4961c",
+        "log": "c7420a5e7f43fe9461e3b37c2ed7ed0abb060bda84daf72116085b103a3caf45",
+        "exit": 0
+      }
+    },
+    {
+      "SmallOfficialInterface": {
+        "source": "073054b5402c8efe3bb9614c7cc140b0d4643243d46ebd6ca276b690ad72faa5",
+        "olean": "916c9fbcadfdb9b0d2212ebd24f371226eeda2269428a4f01dd24532e233703b",
+        "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exit": 0
+      },
+      "ComparatorFieldLemmas": {
+        "source": "7b9e0a5a811c50be62ea45763c276c768154e1cacf616cf734e894e9111560c4",
+        "olean": "af97d762d7afa9df3069e37353f9c766a9658e527ecfcabb339c429318a4961c",
+        "log": "c7420a5e7f43fe9461e3b37c2ed7ed0abb060bda84daf72116085b103a3caf45",
+        "exit": 0
+      }
+    }
+  ],
+  "number_new_theorems": 7,
+  "project_build": "not run",
+  "canonical_challenge_statement": "not proved by this test"
+}

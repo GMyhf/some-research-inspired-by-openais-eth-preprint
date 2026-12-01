@@ -1,0 +1,7 @@
+'ComparatorFieldLemmas.inner_sorted_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComparatorFieldLemmas.outer_sorted_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComparatorFieldLemmas.monitor_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComparatorFieldLemmas.located_step_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComparatorFieldLemmas.same_length_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComparatorFieldLemmas.same_length_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComparatorFieldLemmas.initial_visited_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

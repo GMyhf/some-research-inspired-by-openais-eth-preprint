@@ -1,0 +1,2 @@
+'SharpETH.Crosswalk.Machine.macro_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Machine.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]

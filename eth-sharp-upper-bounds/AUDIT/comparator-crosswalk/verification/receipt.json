@@ -1,0 +1,164 @@
+{
+  "status": "pass",
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "upstream": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "scope": "fresh compatibility crosswalk, reusing checked standalone and external dependencies",
+  "modules": [
+    {
+      "module": "ActualGetD24",
+      "source": "77fb8ce0b6fc8a00b52b6da7859ec15b821783711f35d06b2bec237dc8d35430",
+      "object": "e3f14a07cb6d03ec8efff2ee4e22048c170523b9ea9264c59429a3c4443671cc",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ActualTape24",
+      "source": "8a27dcb5a65392d8bd956932222d74943986ba2b9c8d7e8d45243a709a8b49df",
+      "object": "98d30f072b93de120599e6c9f7767506b4863a2f838d7e08f498aef8a1dcb0e3",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "PrimitiveTrimFixture24",
+      "source": "7bd9ef067eacff670a88203a3154a0e1cfa2f4a833f4a8ffe705ed3378096a2b",
+      "object": "553f9ec161c4417b08d10c33d21514c88247af9ad1b2fc2405f627410ec59cfd",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "VisitedTrimFixture24",
+      "source": "97b3f30001849c9603b945af23f48f48a57790f86ddcde4a774df4492a41152b",
+      "object": "5a8129e429b1420558e5ae318ab3dae41b491dc11e35e63435eba8851d7d7854",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "CountWordFixture24",
+      "source": "9451ec3e5a6d1c62231a2aa307c0c7fa258c73a88599299498f2bff231eedb9f",
+      "object": "2cf3f93b99f4dc4c6b7eb069205bad4ade408b927c2407cdf2d53929cff8d17b",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ComparatorBinaryFixture24",
+      "source": "f79e32d6d6dbd5274ed8cd5285ea88cd409b72a48a182ac2a7c0040941b2b1f7",
+      "object": "f04eaa56305dd87be0a937c245ce767d8292782e1f56f01200b137c10d7b0085",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ComparatorCNFSpec",
+      "source": "9a179598d6b432fa23ab13b047f04b21ead4c1facd6e3b810652396612c5f749",
+      "object": "f9c789cc27fd9bc23821da47f8d8106cd307b7e6c7a5b6756fad3c4510da8f22",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ComparatorInputBridge",
+      "source": "27c7a21f64e709f545013ceb21b92832d2de295191b6a4de134194ee4ef2a2dd",
+      "object": "7517e021fe0c43f357fb740f3e1a31dc1bd1b85159a96970b9d8968a2adac4d4",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ComparatorInputOrder",
+      "source": "98148e8da55dca729a747c17bb443c23c12115019a43a852716cfc8e2857c1e8",
+      "object": "fde483f2ea89110c9f109b744d2d2fee6c37de84d83ae6770805e1b3c1a9131e",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "ComparatorInputEndpoint",
+      "source": "6bbad62695c8f2cef71c071fd670511ad52836f88e56da489deacdf50a11e394",
+      "object": "aa237dd0d28db51ee72596501224f41370d2db07d4b7d29ad13571aeab475ff1",
+      "log": "bfb0eafc5de772c34d239a74c091190d1bc54cf28a01d702aaebae4072fbde18"
+    },
+    {
+      "module": "MachineCrosswalk",
+      "source": "23541c2fee0c811c8cdc3a8822e9b0bc330c560205546e1e5e740ab9c2e0656b",
+      "object": "f9b1f0b76e89528f6eca403740a32e675e60fec0e1af544c75ee7f2ba8cf3169",
+      "log": "4d83aa21977f1ba52c67a4f5537911ad453be84e099c04265e8410ab80f6bdca"
+    },
+    {
+      "module": "NativeRunBridge",
+      "source": "06244ab59bb561fe7e28c444eda897d7c863f1e73a847fec2016411c7626f771",
+      "object": "d5c7d956220a2a618786a50a95dd7cea2c19635e719b9f535690a89da3b475f5",
+      "log": "b448f7c18493e3c5345709714e1026fe9ed50d919c2a4ee67c4a5097b121374f"
+    },
+    {
+      "module": "FileCallMiddle",
+      "source": "2f962889ccd3928095d0c1c026106b026a5e765d3e125e689bb11b5aa0c58304",
+      "object": "60fb28b1d79de29a07ae1e27d09adb8494db297b7b7a9faf63fac7777f4b74ac",
+      "log": "2b394aaff13ce0383caf3499c431134246b4b9a26e901cf31d3fe4a8fc648521"
+    },
+    {
+      "module": "FileCallHalt",
+      "source": "53f2441dad389e173ae2b1423d34cba84da589ccbf20f7d96178ac9630d5b645",
+      "object": "f11510350c38f94e35e852f2680c962e105aba1c496c30199b403acbec20b63e",
+      "log": "337c90a35c6945ec3cf0ee9e8245cabc8947b06abed98876133a2137d5302bda"
+    },
+    {
+      "module": "InputSetup",
+      "source": "a59511203f666ceb7a868b47c48c49161f5029495d83f59925c6d65d9f3e5c12",
+      "object": "205bc965706f9382ab49cc23fd563d9b63e4d6bb8d0ed6408fc44db7dcb622e1",
+      "log": "1fd54b82d892562f020103af53b18718e128b30d62a908360534d3200ad24792"
+    },
+    {
+      "module": "NativeInputSetup",
+      "source": "62973b17cc315e9a688883de7a2900eade47755ad46d25d5a9d7656635ac18c2",
+      "object": "f1c4832020f97e76cd7d7d9867efb9a869e870a7f68035560eb6bc2837241b83",
+      "log": "e97d53df29058df7587567632f114508fe8da31a8eb91e358e00e9a8eba51fcf"
+    },
+    {
+      "module": "OutputFinish",
+      "source": "2ad1249e3d3c1e0a166caa22ae97c3d5d19e6e5dbe2fe4ce1f76d56aaa1c2b66",
+      "object": "a9994e0452276ddfe72fb54c2d9a0ca696b64a9aa64c4071cfb1e9a68e181c3f",
+      "log": "94cc61630272945fadf772d1573ab0447b6cb55d2fda3d755b073326a7f2df9e"
+    },
+    {
+      "module": "CrosswalkCountWord",
+      "source": "cc6c14a71ac253d4a66edb8fcc7bfe4838c94c22becaeee51a104314d1adad0a",
+      "object": "c6c178120967180bbf175258a6e95a8dcd217178415eabcb6c83d9a4fd6c62f5",
+      "log": "a86a5cb94bc8177a5a8a0a4ff0019675a7d6f50829736aa6f91fa44c54c6a8fe"
+    },
+    {
+      "module": "CrosswalkResources",
+      "source": "112770391e0577a8bccbf692fc14509e923659bc165ab7f56a9c97c71e759743",
+      "object": "effa2796caf69cec66fb19445deb28ddef1f74a238d0556fa7c291db1bb5fad3",
+      "log": "72aa07ac9da26418c5a9152cb116964b8379d47a7cb904584002a07441d272b9"
+    },
+    {
+      "module": "CrosswalkTime",
+      "source": "c27c2fade39e19e95915dfb6172e1cfd5b7a16693af3625346f68ef119edc8a9",
+      "object": "6cc80ab46f002292a7bf6810e8c412dd0020d1509b71a25b7a1d83a1966f0ac1",
+      "log": "89ddfae4cbc397740739f0779467b03105b1bbff25fe2e48f72d860e069b8e53"
+    },
+    {
+      "module": "CrosswalkNumeric",
+      "source": "8b06b5aee28a5219d733ba61bb7bb8a48d6c1b9f2ad73b80bd6d70642bbee5f5",
+      "object": "31a57af5bd06d6a6d3e90cc6281eafe3b9e423db0e54fc1d0624329e72748ace",
+      "log": "73ae81acf7200d83d3a310550b063faf45f0558db970c5ba440bf9c674d8282e"
+    },
+    {
+      "module": "CrosswalkStitch",
+      "source": "9b6479d109b9fcabda550541d0f3c18af97ae9d22b7e4b3480cc8bf3288bb704",
+      "object": "3fddd5d495bebed56fa16504f0cadd90bced92ddfc48a505fec31fa2547243b7",
+      "log": "d6fe8e86ae1cec4c77c2412a6161a5a38b5b795ad824538ea891622e99aa8c04"
+    },
+    {
+      "module": "CrosswalkLayout",
+      "source": "bd192cb8e1f54c26aff0936075f2946fbe26d85ef0ef42982004ff821f7ae4b1",
+      "object": "508bf4e206375ee3daa7ea9ffd68375011c81fa2c19fb7227174c75ca856ca79",
+      "log": "0bd9048122cc0a853ca72402c952ede386e2a1c360caa6cc9c70e1e523601e60"
+    },
+    {
+      "module": "CrosswalkFull",
+      "source": "b3648c3f5cfda870a798729fb614197289be7d122a2b76803119328fa96cb0f4",
+      "object": "135ef479dc966a4dff5b6bf400b0c5f5db7827a90a9d3ec12705b57b9298c6f7",
+      "log": "b3813d8b726e90318f578f258debc067121f65b9df0b87599d16f0f726d0c46d"
+    },
+    {
+      "module": "CrosswalkComparator",
+      "source": "05448f465ff899ff3bfd8c3dfd2bfad240935a7c11cb814778187cd2c0f2c8d7",
+      "object": "dd65d0a3c7ca85afc3b42ea874cdd81fc0ff912a692485c42504677df706d340",
+      "log": "deda4c75b7075ad519412bfcb1871c4c588b864291cb3ddb2904c1dbdf3ffa1f"
+    },
+    {
+      "module": "CombinedAudit",
+      "source": "cdf4a0b67b534b89537cbe0dd16bfc879236c03a5f8bfa835e30f5ca7307569a",
+      "object": "428031d71b77fef37cd9b7accff24da8fe061962743c3c08b05dab3a3d45e11f",
+      "log": "53b7e77a6683354509d07599fe01e82a510f2e92151e206885a11253949b9405"
+    }
+  ]
+}

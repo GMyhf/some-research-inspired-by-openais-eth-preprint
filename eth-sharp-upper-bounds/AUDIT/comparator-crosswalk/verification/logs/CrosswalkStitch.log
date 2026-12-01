@@ -1,0 +1,7 @@
+'SharpETH.Crosswalk.Stitch.lift_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Stitch.lift_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Stitch.initial_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Stitch.handoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Stitch.lift_left_framed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Stitch.lift_right_framed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpETH.Crosswalk.Stitch.stitched_run' depends on axioms: [propext, Classical.choice, Quot.sound]
